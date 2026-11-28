@@ -1,0 +1,533 @@
+{
+ "lang": "en",
+ "date": "2026-11-29",
+ "no": "T09",
+ "title": "영어 복습 테스트 T09",
+ "pass": 80,
+ "sections": [
+  {
+   "id": "A",
+   "title": "단어 뜻 고르기",
+   "guide": "영어 단어의 뜻을 고르세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "<b>distinctive</b>",
+     "from": "#032",
+     "choices": [
+      "독특한, 뚜렷이 구별되는",
+      "깊은 인상을 받은, 감명받은",
+      "압박, 부담",
+      "먹이를 찾아다니다"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>companion</b>",
+     "from": "#032",
+     "choices": [
+      "압박, 부담",
+      "동료, 함께 다니는 친구",
+      "재료, 성분",
+      "지느러미"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>consistent</b>",
+     "from": "#032",
+     "choices": [
+      "외교관",
+      "압박, 부담",
+      "관세",
+      "일관된, 한결같은"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>fertilizer</b>",
+     "from": "#033",
+     "choices": [
+      "비료",
+      "오래된, 오랜",
+      "(경제적·정신적) 부담, 압박감",
+      "동료, 함께 다니는 친구"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>strain</b>",
+     "from": "#033",
+     "choices": [
+      "(경제적·정신적) 부담, 압박감",
+      "관세",
+      "분석하다",
+      "비료"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>consumer</b>",
+     "from": "#033",
+     "choices": [
+      "빌리다",
+      "깊은 인상을 받은, 감명받은",
+      "소비자",
+      "일관된, 한결같은"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>diplomat</b>",
+     "from": "#034",
+     "choices": [
+      "관저, 주택",
+      "외교관",
+      "동료, 함께 다니는 친구",
+      "지느러미"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>residence</b>",
+     "from": "#034",
+     "choices": [
+      "(경제적·정신적) 부담, 압박감",
+      "홍보하다, 장려하다",
+      "관저, 주택",
+      "관세"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>longstanding</b>",
+     "from": "#034",
+     "choices": [
+      "확대하다, 넓히다",
+      "오래된, 오랜",
+      "비료",
+      "독특한, 뚜렷이 구별되는"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>impressed</b>",
+     "from": "#034",
+     "choices": [
+      "일관된, 한결같은",
+      "깊은 인상을 받은, 감명받은",
+      "(경제적·정신적) 부담, 압박감",
+      "독특한, 뚜렷이 구별되는"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "단어 쓰기",
+   "guide": "한국어 뜻에 맞는 영어 단어를 쓰세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "text",
+     "q": "분석하다",
+     "hint": "a… (7글자)",
+     "from": "#032",
+     "answer": "analyze",
+     "accept": [
+      "analyse"
+     ]
+    },
+    {
+     "kind": "text",
+     "q": "지느러미",
+     "hint": "f… (3글자)",
+     "from": "#032",
+     "answer": "fin"
+    },
+    {
+     "kind": "text",
+     "q": "먹이를 찾아다니다",
+     "hint": "f… (6글자)",
+     "from": "#032",
+     "answer": "forage"
+    },
+    {
+     "kind": "text",
+     "q": "관세",
+     "hint": "t… (6글자)",
+     "from": "#033",
+     "answer": "tariff"
+    },
+    {
+     "kind": "text",
+     "q": "빌리다",
+     "hint": "b… (6글자)",
+     "from": "#033",
+     "answer": "borrow"
+    },
+    {
+     "kind": "text",
+     "q": "압박, 부담",
+     "hint": "p… (8글자)",
+     "from": "#033",
+     "answer": "pressure"
+    },
+    {
+     "kind": "text",
+     "q": "홍보하다, 장려하다",
+     "hint": "p… (7글자)",
+     "from": "#034",
+     "answer": "promote"
+    },
+    {
+     "kind": "text",
+     "q": "재료, 성분",
+     "hint": "i… (10글자)",
+     "from": "#034",
+     "answer": "ingredient"
+    },
+    {
+     "kind": "text",
+     "q": "맛, 풍미",
+     "hint": "f… (6글자)",
+     "from": "#034",
+     "answer": "flavor",
+     "accept": [
+      "flavour"
+     ]
+    },
+    {
+     "kind": "text",
+     "q": "확대하다, 넓히다",
+     "hint": "e… (6글자)",
+     "from": "#034",
+     "answer": "expand"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "빈칸 채우기",
+   "guide": "보기에서 알맞은 단어를 고르세요. (남는 단어 있음)",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "Ibex spends most of her days with her ___ and looks for food.",
+     "from": "#032",
+     "choices": [
+      "fermented",
+      "observation",
+      "soar",
+      "calf",
+      "increase",
+      "analysis",
+      "thrive",
+      "fermentation"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "Dolphins ___ when they have friends who look out for each other.",
+     "from": "#032",
+     "choices": [
+      "fermented",
+      "observation",
+      "soar",
+      "calf",
+      "increase",
+      "analysis",
+      "thrive",
+      "fermentation"
+     ],
+     "answer": 6
+    },
+    {
+     "kind": "choice",
+     "q": "Many families stay home because airfares ___ during the holiday.",
+     "from": "#033",
+     "choices": [
+      "fermented",
+      "observation",
+      "soar",
+      "calf",
+      "increase",
+      "analysis",
+      "thrive",
+      "fermentation"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "The Farm Bureau expects a 6 percent ___ in the cost of the meal.",
+     "from": "#033",
+     "choices": [
+      "fermented",
+      "observation",
+      "soar",
+      "calf",
+      "increase",
+      "analysis",
+      "thrive",
+      "fermentation"
+     ],
+     "answer": 4
+    },
+    {
+     "kind": "choice",
+     "q": "Hooni Kim explained how ___ slowly changes the taste of kimchi.",
+     "from": "#034",
+     "choices": [
+      "fermented",
+      "observation",
+      "soar",
+      "calf",
+      "increase",
+      "analysis",
+      "thrive",
+      "fermentation"
+     ],
+     "answer": 7
+    },
+    {
+     "kind": "choice",
+     "q": "American interest in ___ foods like kimchi keeps growing.",
+     "from": "#034",
+     "choices": [
+      "fermented",
+      "observation",
+      "soar",
+      "calf",
+      "increase",
+      "analysis",
+      "thrive",
+      "fermentation"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "문법 고르기",
+   "guide": "빈칸에 알맞은 것을 고르세요.",
+   "each": 3,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "Dolphins ___ keep the same group size often live longer.",
+     "from": "#032",
+     "choices": [
+      "that",
+      "what",
+      "whose",
+      "where"
+     ],
+     "answer": 0,
+     "explain": "동물(Dolphins) + 바로 뒤에 동사(keep) → 주격 관계대명사 that"
+    },
+    {
+     "kind": "choice",
+     "q": "Older dolphins are more likely ___ set in their ways.",
+     "from": "#032",
+     "choices": [
+      "become",
+      "becoming",
+      "to become",
+      "became"
+     ],
+     "answer": 2,
+     "explain": "be (more) likely to + 동사원형 (~할 가능성이 더 높다)"
+    },
+    {
+     "kind": "choice",
+     "q": "Turkey costs more this year ___ it did last year.",
+     "from": "#033",
+     "choices": [
+      "then",
+      "as",
+      "that",
+      "than"
+     ],
+     "answer": 3,
+     "explain": "비교급(more) 뒤에는 than, than 뒤에 주어+동사(it did)도 올 수 있음"
+    },
+    {
+     "kind": "choice",
+     "q": "Some families are staying home instead of ___.",
+     "from": "#033",
+     "choices": [
+      "travel",
+      "traveling",
+      "to travel",
+      "traveled"
+     ],
+     "answer": 1,
+     "explain": "instead of는 전치사 → 뒤에 동명사(-ing)"
+    },
+    {
+     "kind": "choice",
+     "q": "The diplomats gathered in New York ___ how to make kimchi.",
+     "from": "#034",
+     "choices": [
+      "to learn",
+      "learned",
+      "learns",
+      "for learn"
+     ],
+     "answer": 0,
+     "explain": "목적(~하기 위해)의 to부정사 → to learn"
+    },
+    {
+     "kind": "choice",
+     "q": "Hooni Kim is a chef ___ runs two Korean restaurants.",
+     "from": "#034",
+     "choices": [
+      "which",
+      "whose",
+      "who",
+      "what"
+     ],
+     "answer": 2,
+     "explain": "사람(a chef) + 바로 뒤에 동사(runs) → 주격 관계대명사 who"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "문법 바꿔 쓰기",
+   "guide": "빈칸에 들어갈 말을 쓰세요.",
+   "each": 4,
+   "items": [
+    {
+     "kind": "text",
+     "q": "<span class='sub'>be likely to로 바꾸기</span>Dolphins with lifelong friends will probably live the longest.<br>→ Dolphins with lifelong friends ___ the longest.",
+     "from": "#032",
+     "answer": "are likely to live",
+     "accept": [
+      "are more likely to live"
+     ],
+     "explain": "be likely to + 동사원형, 주어가 복수 → are"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>instead of로 한 문장 만들기</span>Some people will not travel. They will stay home.<br>→ Some people will stay home ___.",
+     "from": "#033",
+     "answer": "instead of traveling",
+     "accept": [
+      "instead of travelling"
+     ],
+     "explain": "instead of + 동명사(-ing) — travel이 아니라 traveling"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>주격 관계대명사 who로 한 문장 만들기</span>I met a chef. He runs two Korean restaurants.<br>→ I met a chef ___ two Korean restaurants.",
+     "from": "#034",
+     "answer": "who runs",
+     "accept": [
+      "that runs"
+     ],
+     "explain": "사람 + who + 동사, 선행사가 단수 → runs (that runs도 정답)"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "기사 내용 O / X",
+   "guide": "맞으면 O, 틀리면 X",
+   "each": 1,
+   "items": [
+    {
+     "kind": "ox",
+     "q": "Scientists studied about 400 wild dolphins in Shark Bay.",
+     "from": "#032",
+     "answer": "O",
+     "explain": "약 400마리의 야생 돌고래"
+    },
+    {
+     "kind": "ox",
+     "q": "The oldest dolphin in the study is 35 years old.",
+     "from": "#032",
+     "answer": "X",
+     "explain": "35살이 아니라 53살"
+    },
+    {
+     "kind": "ox",
+     "q": "The team found one perfect group size for all dolphins.",
+     "from": "#032",
+     "answer": "X",
+     "explain": "완벽한 무리 크기는 없었음"
+    },
+    {
+     "kind": "ox",
+     "q": "Turkey costs about 26 percent more than last year.",
+     "from": "#033",
+     "answer": "O",
+     "explain": "칠면조 약 26% 상승"
+    },
+    {
+     "kind": "ox",
+     "q": "The Farm Bureau expects a bigger increase than 11 percent.",
+     "from": "#033",
+     "answer": "X",
+     "explain": "더 작은 6% 상승을 예상"
+    },
+    {
+     "kind": "ox",
+     "q": "Tariffs on steel have made canned food more expensive.",
+     "from": "#033",
+     "answer": "O",
+     "explain": "철강 관세로 통조림값 상승"
+    },
+    {
+     "kind": "ox",
+     "q": "The kimchi event was held at the ambassador's home in Seoul.",
+     "from": "#034",
+     "answer": "X",
+     "explain": "서울이 아니라 뉴욕의 대사 관저"
+    },
+    {
+     "kind": "ox",
+     "q": "One guest was impressed that kimchi's flavor changes over time.",
+     "from": "#034",
+     "answer": "O",
+     "explain": "시간이 지나며 맛이 변하는 점에 감명"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "한국어 → 영어",
+   "guide": "힌트 표현을 넣어 영작하고, 모범 답과 비교해 스스로 채점하세요.",
+   "each": 5,
+   "items": [
+    {
+     "kind": "self",
+     "q": "올해 사과는 작년보다 더 비싸다.",
+     "hint": "힌트: more expensive than",
+     "answer": "Apples are more expensive this year than (they were) last year."
+    },
+    {
+     "kind": "self",
+     "q": "그녀는 김치 만드는 법을 배우기 위해 수업에 갔다.",
+     "hint": "힌트: to부정사(목적) · how to make",
+     "answer": "She went to a class to learn how to make kimchi."
+    }
+   ]
+  }
+ ]
+}
