@@ -36,7 +36,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .brand{font-family:var(--display);font-size:26px;font-weight:700;letter-spacing:.02em;margin:0}
 .brand small{font-family:var(--ko);font-size:12.5px;font-weight:500;color:var(--muted);margin-left:8px;letter-spacing:0}
 .today{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:4px}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:4px}
 .tab{font:inherit;font-size:14.5px;font-weight:500;border:0;border-radius:9px;padding:9px 6px;background:transparent;color:var(--muted);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px}
 .tab[aria-selected="true"]{background:var(--ink);color:var(--paper)}
 .tab .pip{width:8px;height:8px;border-radius:50%}
@@ -187,6 +187,32 @@ mark.g1{background:var(--g1)} mark.g2{background:var(--g2)} mark.g3{background:v
 .ckn{flex:none;font-size:10px;font-weight:700;border-radius:4px;padding:0 3px;line-height:1.45;font-variant-numeric:tabular-nums;color:var(--muted);background:var(--sunk)} .ckn.all{color:#fff;background:var(--ok)}
 .cell .row .ckn{margin-left:auto} .cell .row .ckn+.recn{margin-left:2px}
 @media (max-width:560px){ .cell .ckn{font-size:0;width:7px;height:7px;padding:0;border-radius:50%;background:#e0a040} .cell .ckn.all{background:var(--ok)} }
+/* 학습 체크 페이지 */
+@media (max-width:420px){ .tab{font-size:13.5px;gap:4px;padding:9px 2px} .tab .pip{width:6px;height:6px} }
+.cksum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+@media (max-width:560px){ .cksum{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.cksum .cs{background:var(--sunk);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.cksum .cs b{font-size:22px;line-height:1.2;font-variant-numeric:tabular-nums} .cksum .cs span{font-size:12px;color:var(--muted)}
+.cksum .cs.warn b{color:#c06a10} .cksum .cs.good b{color:var(--ok)}
+.cksum .today2{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13.5px;background:color-mix(in srgb,var(--ok) 8%,var(--paper));border:1px solid color-mix(in srgb,var(--ok) 30%,var(--line));border-radius:10px;padding:9px 12px}
+.cksum .today2 b{font-size:13.5px} .cksum .today2 .btn{font-size:12.5px;padding:5px 10px}
+.ckbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.ckf{display:flex;gap:4px;background:var(--sunk);border-radius:10px;padding:3px}
+.ckf button{font:inherit;font-size:13px;border:0;background:transparent;color:var(--muted);border-radius:8px;padding:6px 11px;cursor:pointer}
+.ckf button.on{background:var(--paper);color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.cktg{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px;cursor:pointer}
+.cktab{display:flex;flex-direction:column;gap:8px}
+.ckhd,.ckr{display:grid;grid-template-columns:minmax(64px,1fr) repeat(4,40px) 44px;align-items:center;gap:4px}
+.ckhd{font-size:11.5px;color:var(--muted);text-align:center;padding:0 8px} .ckhd span:first-child{text-align:left}
+.ckday{border:1px solid var(--line);border-left:4px solid var(--line);border-radius:10px;padding:6px 8px;display:flex;flex-direction:column;gap:2px}
+.ckday.miss{border-left-color:#e0a040;background:color-mix(in srgb,#e0a040 5%,var(--paper))} .ckday.full{border-left-color:var(--ok)} .ckday.today{border-left-color:var(--ink)}
+.ckday .dt{font-size:12.5px;font-weight:700;display:flex;gap:8px;align-items:baseline} .ckday .dt small{font-weight:500;color:var(--muted);font-size:11.5px}
+.ckr .lb{display:flex;align-items:center;gap:6px;min-width:0;font-size:13px}
+.ckr .lb a{font-weight:700;text-decoration:none;color:var(--c)} .ckr .lb small{color:var(--muted);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ckb{width:40px;height:34px;border:1px solid var(--line);border-radius:8px;background:var(--paper);display:grid;place-items:center;cursor:pointer;font:inherit;font-size:15px;font-weight:800;color:transparent;padding:0}
+.ckb.on{background:var(--c);border-color:var(--c);color:#fff}
+.ckm{font-size:12px;text-align:center;color:var(--muted);font-variant-numeric:tabular-nums} .ckm.has{color:var(--c);font-weight:700}
+.ckempty{font-size:13.5px;color:var(--muted);padding:16px;text-align:center}
 .jvid{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px} .jvid .btn{font-size:13.5px;padding:7px 12px} .jvid .m{font-size:12px;color:var(--muted)}
 .player.ja{background:var(--ja-soft)} .player.ja .pl b{color:var(--ja)}
 #jaSheet .psay button{color:var(--ja)} #jaSheet .psay button:hover{background:var(--ja-soft)} #jaSheet .psay button.on{background:var(--ja);border-color:var(--ja);color:var(--paper)}
@@ -457,6 +483,7 @@ rt{font-family:var(--jaF);font-size:.45em;color:var(--muted)}
       <button class="tab" role="tab" id="t-en" data-view="en"><i class="pip" style="background:var(--en)"></i>영어</button>
       <button class="tab" role="tab" id="t-ja" data-view="ja"><i class="pip" style="background:var(--ja)"></i>일본어</button>
       <button class="tab" role="tab" id="t-tests" data-view="tests"><i class="pip" style="background:var(--test)"></i>테스트</button>
+      <button class="tab" role="tab" id="t-check" data-view="check"><i class="pip" style="background:var(--ok)"></i>체크</button>
     </nav>
   </div>
 
@@ -543,6 +570,18 @@ rt{font-family:var(--jaF);font-size:.45em;color:var(--muted)}
       <div class="tlist" id="testList"></div>
     </div>
     <div class="panel quiz" id="quizBox" hidden></div>
+  </section>
+  <!-- 학습 체크 -->
+  <section class="view" id="v-check" role="tabpanel" aria-labelledby="t-check" hidden>
+    <div class="panel" style="--c:var(--ok)">
+      <div class="ph"><h2>학습 체크</h2><span class="sub">출력 · 읽기 · 쓰기 · 심화 30분 · MP3 자동 기록</span></div>
+      <div class="cksum" id="ckSum"></div>
+    </div>
+    <div class="panel">
+      <div class="ckbar"><div class="ckf" id="ckRange" role="tablist" aria-label="기간"><button type="button" data-r="7">최근 7일</button><button type="button" data-r="month">이번 달</button><button type="button" data-r="all">전체</button></div>
+        <label class="cktg"><input type="checkbox" id="ckTodo"> 안 끝난 것만</label></div>
+      <div class="cktab" id="ckTable"></div>
+    </div>
   </section>
   <footer class="devno" aria-label="개발 번호">001</footer>
 </div>
@@ -837,6 +876,7 @@ function recSetup(L,e){
 
 /* ── 버전 정보 · 업데이트 기록 ── */
 const VERSIONS=[
+  {v:'1.21',d:'2026-11-30',items:['📋 체크 탭 추가 — 학습 체크를 한 페이지에서: 이번 주 완료율·밀린 학습지·연속 완료·MP3 횟수, 날짜별 표에서 바로 체크, 최근 7일/이번 달/전체, 안 끝난 것만 보기']},
   {v:'1.20',d:'2026-11-30',items:['학습 체크의 MP3 횟수 −1 버튼 없앰 (자동 기록만)']},
   {v:'1.19',d:'2026-11-30',items:['영어·일본어 학습지에 ✅ 학습 체크 — 출력·읽기(1쪽)·쓰기(2쪽)·심화 30분, MP3는 끝까지(70% 이상) 들으면 자동으로 횟수 기록 · 달력·이번 주에도 표시']},
   {v:'1.18',d:'2026-11-26',items:['일본어 학습지에 ▶ 관련 영상 링크 — 유튜브에서 작품·대사로 장면 찾기(모든 학습지), 확인된 공식 영상이 있으면 바로 열기 버튼']},
@@ -1030,7 +1070,7 @@ function vbBoard(L,box,V){
 vbLoad('en'); vbLoad('ja');
 
 /* ── 탭 ── */
-const VIEWS=['home','en','ja','tests'];
+const VIEWS=['home','en','ja','tests','check'];
 function show(view, date, opts){
   if(!VIEWS.includes(view)) view='home';
   VIEWS.forEach(v=>{ $('v-'+v).hidden=v!==view; $('t-'+v).setAttribute('aria-selected',String(v===view)); });
@@ -1038,6 +1078,7 @@ function show(view, date, opts){
   if(view==='en'||view==='ja') setSub(view, (opts&&opts.sub)||(date?'sheet':SUB[view]));
   if(view==='en'&&date) renderEN(date);
   if(view==='ja'&&date) renderJA(date);
+  if(view==='check') renderCheck();
   window.scrollTo({top:0});
 }
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.view));
@@ -1151,7 +1192,7 @@ function ckSave(k){ const o=CK.s[k]||{}; o.at=new Date().toISOString(); CK.s[k]=
 async function ckCloud(){ try{ const db=await window.claude?.use?.('db'), user=await window.claude?.use?.('user'); if(!db||!user) return; const uid=await user.id(); if(!uid) return; CKDB=db; CKUID=uid;
   const sn=await db.doc(`data/users/${uid}/checks`).get(); if(!sn.exists) return; const r=sn.data().s||{}; let ch=false;
   for(const k in r){ const a=CK.s[k]; if(!a||(r[k].at||'')>(a.at||'')){ CK.s[k]=r[k]; ch=true; } }
-  if(ch){ lsSet('sr-check',CK); renderHome(); renderCal(calSel); for(const L in CKCUR) ckPaint(L,CKCUR[L]); } }catch(e){} }
+  if(ch){ lsSet('sr-check',CK); ckRefreshAll(); } }catch(e){} }
 function ckHTML(L,e){ return `<div class="ck" id="${L}Ck" style="--c:var(--${L})"><div class="ckh"><b>✅ 학습 체크</b><span class="bar2"><i></i></span><span class="pr"></span></div><div class="items">${CK_ITEMS.map(([id,t,sub])=>`<button type="button" class="cki" data-ck="${id}" aria-pressed="false"><span class="bx">✓</span><span class="tx"><b>${t}</b><small>${sub}</small></span></button>`).join('')}</div>${e.mp3?`<div class="mp3n">🎧 MP3 들은 횟수 <b class="n">0회</b><span>· 끝까지(또는 70% 이상) 들으면 자동으로 1회</span></div>`:''}</div>`; }
 function ckPaint(L,e){ const box=$(L+'Ck'); if(!box) return; const k=L+'-'+e.date, o=ckOf(k), n=ckDone(k);
   box.querySelectorAll('[data-ck]').forEach(b=>{ const on=!!o[b.dataset.ck]; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); });
@@ -1159,7 +1200,7 @@ function ckPaint(L,e){ const box=$(L+'Ck'); if(!box) return; const k=L+'-'+e.dat
   const nb=box.querySelector('.mp3n .n'); if(nb) nb.textContent=(o.mp3||0)+'회'; }
 function ckSetup(L,e,audId){
   const box=$(L+'Ck'); if(!box) return; const k=L+'-'+e.date; CKCUR[L]=e;
-  box.querySelectorAll('[data-ck]').forEach(b=>b.onclick=()=>{ const o=CK.s[k]=CK.s[k]||{}; o[b.dataset.ck]=!o[b.dataset.ck]; ckSave(k); ckPaint(L,e); renderHome(); renderCal(calSel); });
+  box.querySelectorAll('[data-ck]').forEach(b=>b.onclick=()=>{ const o=CK.s[k]=CK.s[k]||{}; o[b.dataset.ck]=!o[b.dataset.ck]; ckSave(k); ckRefreshAll(); });
   ckPaint(L,e);
   const a=$(audId); if(!a) return;
   let heard=0, last=null, counted=false;
@@ -1171,6 +1212,48 @@ function ckSetup(L,e,audId){
   a.addEventListener('ended',()=>{ if(!counted&&heard>=5){ add(); } counted=false; heard=0; last=null; });
 }
 const ckBadge=(L,iso)=>{ const k=L+'-'+iso, n=ckDone(k), m=ckOf(k).mp3||0; if(!n&&!m) return ''; return `<span class="ckn ${n===4?'all':''}" title="학습 체크 ${n}/4${m?' · MP3 '+m+'회':''}">${n===4?'✓4':n+'/4'}</span>`; };
+
+/* ── 학습 체크 페이지 ── */
+let CKR=lsGet('sr-ckrange')||'7';
+function ckRefreshAll(){ renderHome(); renderCal(calSel); for(const L in CKCUR) ckPaint(L,CKCUR[L]); if(!$('v-check').hidden) renderCheck(); }
+function renderCheck(){
+  const E=enBy(), J=jaBy();
+  const dates=[...new Set([...D.en,...D.ja].map(x=>x.date))].filter(d=>d<=TODAY).sort().reverse();
+  const items=CK_ITEMS.map(x=>x[0]);
+  const sheetDone=(L,d)=>ckDone(L+'-'+d);
+  // 요약
+  const mon=addDays(TODAY,-((dowOf(TODAY)+6)%7));
+  let wk=0, wkMax=0, mp3w=0;
+  dates.filter(d=>d>=mon).forEach(d=>['en','ja'].forEach(L=>{ if((L==='en'?E:J)[d]){ wk+=sheetDone(L,d); wkMax+=4; mp3w+=ckOf(L+'-'+d).mp3||0; } }));
+  let miss=0; dates.filter(d=>d<TODAY&&d>addDays(TODAY,-8)).forEach(d=>['en','ja'].forEach(L=>{ if((L==='en'?E:J)[d]&&sheetDone(L,d)<4) miss++; }));
+  let streak=0; for(const d of dates){ const ok=['en','ja'].every(L=>!(L==='en'?E:J)[d]||sheetDone(L,d)===4); if(ok&&(E[d]||J[d])) streak++; else if(d===TODAY) continue; else break; }
+  const pct=wkMax?Math.round(wk/wkMax*100):0;
+  const tE=E[TODAY], tJ=J[TODAY];
+  const todayLine=(tE||tJ)?`<div class="today2"><b>오늘 ${md(TODAY)}</b>${tE?`<span>영어 ${sheetDone('en',TODAY)}/4</span>`:''}${tJ?`<span>일본어 ${sheetDone('ja',TODAY)}/4</span>`:''}${tE?`<button class="btn ghost-en" data-open="en" data-date="${TODAY}">영어 학습지</button>`:''}${tJ?`<button class="btn ghost-ja" data-open="ja" data-date="${TODAY}">일본어 학습지</button>`:''}</div>`:'';
+  $('ckSum').innerHTML=todayLine+[
+    [pct+'%','이번 주 완료율',pct>=80?'good':''],[miss,'밀린 학습지 (최근 7일)',miss?'warn':'good'],[streak+'일','4/4 연속 완료',''],[mp3w+'회','이번 주 MP3','']
+  ].map(([n,l,c])=>`<div class="cs ${c}"><b>${n}</b><span>${l}</span></div>`).join('');
+  bindJumps($('ckSum'));
+  // 기간
+  $('ckRange').querySelectorAll('button').forEach(b=>{ b.classList.toggle('on',b.dataset.r===CKR); b.onclick=()=>{ CKR=b.dataset.r; lsSet('sr-ckrange',CKR); renderCheck(); }; });
+  const todo=$('ckTodo'); todo.onchange=()=>renderCheck();
+  let list=dates;
+  if(CKR==='7') list=dates.filter(d=>d>addDays(TODAY,-7));
+  else if(CKR==='month') list=dates.filter(d=>d.slice(0,7)===TODAY.slice(0,7));
+  if(todo.checked) list=list.filter(d=>['en','ja'].some(L=>(L==='en'?E:J)[d]&&sheetDone(L,d)<4));
+  if(!list.length){ $('ckTable').innerHTML=`<div class="ckempty">${todo.checked?'이 기간에 안 끝난 학습지가 없어요 👏':'이 기간에 학습지가 없어요.'}</div>`; return; }
+  const row=(L,d,ent)=>{ const k=L+'-'+d, o=ckOf(k), m=o.mp3||0;
+    const sub=L==='en'?esc(ent.title||''):esc(ent.work_ko||'');
+    return `<div class="ckr" style="--c:var(--${L})"><span class="lb"><a href="#${L}-${tag(d)}" data-open="${L}" data-date="${d}">${L==='en'?'EN':'JA'}</a><small>${sub}</small></span>${items.map((id,i)=>`<button type="button" class="ckb ${o[id]?'on':''}" data-k="${k}" data-id="${id}" aria-pressed="${!!o[id]}" aria-label="${md(d)} ${L==='en'?'영어':'일본어'} ${CK_ITEMS[i][1]}">✓</button>`).join('')}<span class="ckm ${m?'has':''}">${ent.mp3?'🎧'+m:'–'}</span></div>`; };
+  $('ckTable').innerHTML=`<div class="ckhd"><span>날짜</span>${CK_ITEMS.map(x=>`<span>${x[1].replace(' 30분','')}</span>`).join('')}<span>MP3</span></div>`+list.map(d=>{
+    const ls=['en','ja'].filter(L=>(L==='en'?E:J)[d]);
+    const full=ls.every(L=>sheetDone(L,d)===4), cls=d===TODAY?(full?'full':'today'):(full?'full':'miss');
+    const tot=ls.reduce((a,L)=>a+sheetDone(L,d),0);
+    return `<div class="ckday ${cls}"><div class="dt">${md(d)} (${DOW[dowOf(d)]})<small>${d===TODAY?'오늘 · ':''}${tot}/${ls.length*4}${full?' 완료 ✓':''}</small></div>${ls.map(L=>row(L,d,(L==='en'?E:J)[d])).join('')}</div>`;
+  }).join('');
+  $('ckTable').querySelectorAll('.ckb').forEach(b=>b.onclick=()=>{ const k=b.dataset.k, o=CK.s[k]=CK.s[k]||{}; o[b.dataset.id]=!o[b.dataset.id]; ckSave(k); ckRefreshAll(); });
+  $('ckTable').querySelectorAll('a[data-open]').forEach(a=>a.onclick=ev=>{ ev.preventDefault(); show(a.dataset.open,a.dataset.date); });
+}
 
 /* 녹음 횟수 (이 기기에 저장된 내 녹음) */
 let RECN={};
