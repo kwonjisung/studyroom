@@ -20447,5 +20447,572 @@
     ]
    ]
   }
+ },
+ {
+  "no": "036",
+  "date": "2026-12-01",
+  "date_display": "2026. 12. 01",
+  "weekday": "화요일 · TUE",
+  "title": "Coast Guard Ship Carries 1,200 Christmas Trees to Chicago",
+  "title_ko": "해안경비대 배, 크리스마스트리 1,200그루를 싣고 시카고로",
+  "source": "CBS News (Nicholas Lentz · CBS Detroit)",
+  "published_display": "2026년 11월 29일",
+  "url": "https://www.cbsnews.com/detroit/news/coast-guard-christmas-trees-michigan-chicago/",
+  "image": "img/2026-12-01.png",
+  "passage": [
+   "About 1,200 Christmas trees <mark class=\"g1\">are being <u>transported</u></mark> across Lake Michigan this week. The trees were loaded onto the Coast Guard Cutter Mackinaw in Cheboygan, a small town in northern Michigan, and a <u>sendoff</u> for the crew was held there on Saturday. The ship will travel about 350 miles to Chicago, and the trees will be handed out to people around the city.",
+   "The trip is a yearly <u>tribute</u> to the Rouse Simmons, <mark class=\"g2\">which sank in a storm in 1912</mark>. The old sailing <u>schooner</u> was carrying Christmas trees from northern Michigan to Chicago when it went down. Each year's <u>voyage</u> <u>honors</u> that famous \"Christmas Tree Ship\" and keeps its holiday spirit alive.",
+   "The journey has a practical side, too. Along the route, large <u>buoys</u> <mark class=\"g1\">are being replaced</mark> with smaller, more <u>durable</u> ones before the lakes <u>freeze</u>. This annual job, <mark class=\"g2\">which is called Operation Fall Retrieve</mark>, helps keep the Great Lakes safe in winter. The Mackinaw is expected to reach Chicago on December 5 for a holiday <u>celebration</u>."
+  ],
+  "vocab": [
+   {
+    "word": "transport",
+    "ipa": "[trænspɔ́ːrt]",
+    "pos": "v.",
+    "meaning": "운송하다, 실어 나르다"
+   },
+   {
+    "word": "sendoff",
+    "ipa": "[séndɔ̀ːf]",
+    "pos": "n.",
+    "meaning": "환송(회), 배웅 행사"
+   },
+   {
+    "word": "tribute",
+    "ipa": "[tríbjuːt]",
+    "pos": "n.",
+    "meaning": "헌사, 기리는 행사"
+   },
+   {
+    "word": "schooner",
+    "ipa": "[skúːnər]",
+    "pos": "n.",
+    "meaning": "스쿠너(돛대가 둘 이상인 범선)"
+   },
+   {
+    "word": "voyage",
+    "ipa": "[vɔ́ɪɪdʒ]",
+    "pos": "n.",
+    "meaning": "항해, (배로 하는) 긴 여행"
+   },
+   {
+    "word": "honor",
+    "ipa": "[ɑ́nər]",
+    "pos": "v.",
+    "meaning": "기리다, 경의를 표하다"
+   },
+   {
+    "word": "buoy",
+    "ipa": "[búːi]",
+    "pos": "n.",
+    "meaning": "부표"
+   },
+   {
+    "word": "durable",
+    "ipa": "[dʊ́rəbl]",
+    "pos": "adj.",
+    "meaning": "튼튼한, 오래가는"
+   },
+   {
+    "word": "freeze",
+    "ipa": "[friːz]",
+    "pos": "v.",
+    "meaning": "얼다, 얼어붙다"
+   },
+   {
+    "word": "celebration",
+    "ipa": "[sèləbréɪʃən]",
+    "pos": "n.",
+    "meaning": "기념행사, 축하"
+   }
+  ],
+  "grammar": [
+   {
+    "name": "현재진행 수동태 (am/is/are being + p.p.)",
+    "explain": "지금 '~되고 있는 중'인 일을 나타냅니다. 행동하는 사람보다 행동을 받는 대상이 더 중요할 때 씁니다.",
+    "examples": [
+     {
+      "en": "The old bridge <mark class=\"g1\">is being repaired</mark> this month.",
+      "ko": "그 오래된 다리는 이번 달에 수리되고 있다."
+     },
+     {
+      "en": "Thousands of gifts <mark class=\"g1\">are being wrapped</mark> for the holiday.",
+      "ko": "명절을 위해 수천 개의 선물이 포장되고 있다."
+     }
+    ]
+   },
+   {
+    "name": "계속적 용법 관계대명사 (, which ~)",
+    "explain": "콤마 뒤의 which는 앞에 나온 명사에 정보를 덧붙입니다. '그런데 그것은 ~'으로 풀거나, 앞 명사를 꾸미듯 해석합니다.",
+    "examples": [
+     {
+      "en": "We visited Gyeongbokgung, <mark class=\"g2\">which was built in 1395</mark>.",
+      "ko": "우리는 1395년에 지어진 경복궁을 방문했다."
+     },
+     {
+      "en": "My grandfather gave me this watch, <mark class=\"g2\">which was made in 1950</mark>.",
+      "ko": "할아버지께서 1950년에 만들어진 이 시계를 내게 주셨다."
+     }
+    ]
+   }
+  ],
+  "translation": [
+   "약 1,200그루의 크리스마스트리가 이번 주 미시간호를 건너 운송되고 있다. 나무들은 미시간주 북부의 작은 마을 셰보이건에서 해안경비대 경비함 매키노호에 실렸고, 토요일에 그곳에서 승무원들을 위한 환송 행사가 열렸다. 배는 약 350마일(약 560km)을 항해해 시카고로 가며, 나무들은 시카고 곳곳의 사람들에게 나누어질 것이다.",
+   "이 항해는 1912년 폭풍 속에 침몰한 루스 시먼스호를 기리는 해마다의 헌정 행사다. 이 오래된 범선은 미시간 북부에서 시카고로 크리스마스트리를 싣고 가다가 가라앉았다. 해마다 이어지는 이 항해는 그 유명한 '크리스마스트리 배'를 기리고 그 명절 정신을 이어 간다.",
+   "이 여정에는 실용적인 면도 있다. 항로를 따라 호수가 얼기 전에 큰 부표들이 더 작고 튼튼한 것으로 교체되고 있다. '가을 회수 작전'이라고 불리는 이 연례 작업은 겨울 동안 오대호를 안전하게 지키는 데 도움이 된다. 매키노호는 12월 5일 명절 기념행사에 맞춰 시카고에 도착할 예정이다."
+  ],
+  "translation_marked": [
+   "약 1,200그루의 크리스마스트리가 이번 주 미시간호를 건너 <mark class=\"g1\"><u>운송되고</u> 있다</mark>. 나무들은 미시간주 북부의 작은 마을 셰보이건에서 해안경비대 경비함 매키노호에 실렸고, 토요일에 그곳에서 승무원들을 위한 <u>환송 행사</u>가 열렸다. 배는 약 350마일(약 560km)을 항해해 시카고로 가며, 나무들은 시카고 곳곳의 사람들에게 나누어질 것이다.",
+   "이 항해는 <mark class=\"g2\">1912년 폭풍 속에 침몰한</mark> 루스 시먼스호를 기리는 해마다의 <u>헌정 행사</u>다. 이 오래된 <u>범선</u>은 미시간 북부에서 시카고로 크리스마스트리를 싣고 가다가 가라앉았다. 해마다 이어지는 이 <u>항해</u>는 그 유명한 '크리스마스트리 배'를 <u>기리고</u> 그 명절 정신을 이어 간다.",
+   "이 여정에는 실용적인 면도 있다. 항로를 따라 호수가 <u>얼기</u> 전에 큰 <u>부표</u>들이 더 작고 <u>튼튼한</u> 것으로 <mark class=\"g1\">교체되고 있다</mark>. <mark class=\"g2\">'가을 회수 작전'이라고 불리는</mark> 이 연례 작업은 겨울 동안 오대호를 안전하게 지키는 데 도움이 된다. 매키노호는 12월 5일 명절 <u>기념행사</u>에 맞춰 시카고에 도착할 예정이다."
+  ],
+  "workbook": {
+   "cloze": {
+    "bank": [
+     "tribute",
+     "freeze",
+     "transported",
+     "celebration",
+     "schooner",
+     "voyage",
+     "durable"
+    ],
+    "items": [
+     "About 1,200 Christmas trees are being ___ across Lake Michigan.",
+     "The trip is a yearly ___ to the Rouse Simmons.",
+     "The old sailing ___ was carrying Christmas trees when it sank.",
+     "Large buoys are replaced with smaller, more ___ ones.",
+     "The ship will reach Chicago on December 5 for a holiday ___."
+    ],
+    "answers": [
+     "transported",
+     "tribute",
+     "schooner",
+     "durable",
+     "celebration"
+    ]
+   },
+   "transform": [
+    {
+     "g": 1,
+     "task": "현재진행 수동태로 바꾸기",
+     "given": "The crew is replacing large buoys.",
+     "template": "Large buoys ___ by the crew.",
+     "answer": "are being replaced"
+    },
+    {
+     "g": 2,
+     "task": "계속적 용법 which로 한 문장 만들기",
+     "given": "The trees came from Cheboygan. Cheboygan is a small town in Michigan.",
+     "template": "The trees came from Cheboygan, ___.",
+     "answer": "which is a small town in Michigan"
+    }
+   ],
+   "ko2en": [
+    {
+     "ko": "크리스마스트리들이 배로 운송되고 있다.",
+     "hint": "are being transported",
+     "answer": "Christmas trees are being transported by ship."
+    },
+    {
+     "ko": "우리는 루스 시먼스호를 기렸는데, 그 배는 1912년에 침몰했다.",
+     "hint": ", which",
+     "answer": "We honored the Rouse Simmons, which sank in 1912."
+    }
+   ]
+  },
+  "pdf": "pdf/2026-12-01.pdf",
+  "mp3": "audio/2026-12-01.mp3",
+  "mp3_normal_at": "1:41",
+  "mp3_marks": {
+   "slow": [
+    [
+     8.17,
+     40.67
+    ],
+    [
+     41.63,
+     67.89
+    ],
+    [
+     68.85,
+     98.45
+    ]
+   ],
+   "normal": [
+    [
+     107.55,
+     131.71
+    ],
+    [
+     132.27,
+     151.64
+    ],
+    [
+     152.2,
+     174.03
+    ]
+   ],
+   "title": [
+    [
+     0.28,
+     7.11
+    ],
+    [
+     101.41,
+     106.49
+    ]
+   ]
+  },
+  "mp3_words": {
+   "slow": [
+    [
+     8.29,
+     8.88,
+     9.37,
+     10.32,
+     10.91,
+     11.31,
+     11.9,
+     13.03,
+     13.71,
+     14.2,
+     15.06,
+     15.56,
+     17.04,
+     17.37,
+     17.85,
+     18.26,
+     18.81,
+     19.22,
+     19.55,
+     20.03,
+     20.51,
+     21.06,
+     21.76,
+     22.02,
+     23.02,
+     23.2,
+     23.68,
+     24.09,
+     24.35,
+     25.05,
+     25.97,
+     26.3,
+     26.49,
+     27.12,
+     27.45,
+     27.78,
+     28.19,
+     28.52,
+     28.93,
+     29.41,
+     29.66,
+     31.35,
+     31.69,
+     32.11,
+     32.53,
+     33.1,
+     33.6,
+     33.94,
+     34.44,
+     34.71,
+     35.59,
+     35.93,
+     36.27,
+     36.77,
+     37.19,
+     37.46,
+     38.03,
+     38.37,
+     38.64,
+     39.21,
+     39.79,
+     40.13
+    ],
+    [
+     41.75,
+     42.15,
+     42.63,
+     42.94,
+     43.16,
+     43.82,
+     44.57,
+     44.88,
+     45.28,
+     45.85,
+     46.86,
+     47.44,
+     47.92,
+     48.23,
+     48.45,
+     49.02,
+     49.33,
+     50.67,
+     50.98,
+     51.29,
+     51.88,
+     52.53,
+     52.84,
+     53.5,
+     54.23,
+     54.68,
+     55.06,
+     55.71,
+     56.37,
+     56.61,
+     57.2,
+     57.58,
+     57.82,
+     58.2,
+     59.56,
+     60.01,
+     60.55,
+     61.17,
+     61.79,
+     62.24,
+     62.86,
+     63.73,
+     64.18,
+     64.63,
+     65.01,
+     65.54,
+     65.91,
+     66.61,
+     67.23
+    ],
+    [
+     68.97,
+     69.29,
+     69.9,
+     70.22,
+     70.4,
+     71.15,
+     71.76,
+     72.93,
+     73.38,
+     73.7,
+     74.36,
+     74.81,
+     75.26,
+     75.57,
+     76.03,
+     76.69,
+     77.07,
+     77.87,
+     78.25,
+     78.84,
+     79.23,
+     79.75,
+     80.06,
+     80.51,
+     81.93,
+     82.34,
+     82.89,
+     83.44,
+     83.92,
+     84.18,
+     84.73,
+     85.5,
+     85.9,
+     86.82,
+     87.3,
+     87.71,
+     88.04,
+     88.52,
+     89.0,
+     89.4,
+     89.66,
+     91.13,
+     91.5,
+     92.26,
+     92.55,
+     93.32,
+     93.6,
+     94.12,
+     94.81,
+     95.09,
+     95.86,
+     96.07,
+     96.43,
+     96.63,
+     97.32
+    ]
+   ],
+   "normal": [
+    [
+     107.67,
+     108.09,
+     108.45,
+     109.13,
+     109.55,
+     109.84,
+     110.26,
+     111.07,
+     111.56,
+     111.92,
+     112.53,
+     112.89,
+     114.02,
+     114.27,
+     114.62,
+     114.92,
+     115.33,
+     115.63,
+     115.88,
+     116.23,
+     116.59,
+     117.0,
+     117.52,
+     117.71,
+     118.45,
+     118.58,
+     118.94,
+     119.24,
+     119.43,
+     119.95,
+     120.63,
+     120.88,
+     121.01,
+     121.48,
+     121.72,
+     121.97,
+     122.27,
+     122.51,
+     122.81,
+     123.17,
+     123.36,
+     124.62,
+     124.88,
+     125.2,
+     125.52,
+     125.95,
+     126.33,
+     126.59,
+     126.96,
+     127.17,
+     127.83,
+     128.09,
+     128.35,
+     128.73,
+     129.05,
+     129.25,
+     129.68,
+     129.94,
+     130.14,
+     130.58,
+     131.01,
+     131.27
+    ],
+    [
+     132.39,
+     132.69,
+     133.05,
+     133.28,
+     133.44,
+     133.94,
+     134.5,
+     134.73,
+     135.02,
+     135.45,
+     136.21,
+     136.64,
+     137.0,
+     137.23,
+     137.39,
+     137.82,
+     138.05,
+     139.09,
+     139.32,
+     139.54,
+     139.96,
+     140.43,
+     140.65,
+     141.12,
+     141.64,
+     141.97,
+     142.24,
+     142.71,
+     143.18,
+     143.35,
+     143.77,
+     144.05,
+     144.22,
+     144.49,
+     145.52,
+     145.85,
+     146.24,
+     146.7,
+     147.15,
+     147.48,
+     147.93,
+     148.57,
+     148.9,
+     149.23,
+     149.5,
+     149.89,
+     150.16,
+     150.68,
+     151.13
+    ],
+    [
+     152.32,
+     152.54,
+     152.95,
+     153.17,
+     153.29,
+     153.8,
+     154.21,
+     155.06,
+     155.4,
+     155.64,
+     156.14,
+     156.48,
+     156.82,
+     157.06,
+     157.4,
+     157.9,
+     158.19,
+     158.79,
+     159.08,
+     159.52,
+     159.81,
+     160.21,
+     160.44,
+     160.78,
+     161.85,
+     162.15,
+     162.56,
+     162.96,
+     163.31,
+     163.5,
+     163.91,
+     164.48,
+     164.78,
+     165.45,
+     165.81,
+     166.1,
+     166.35,
+     166.7,
+     167.05,
+     167.35,
+     167.54,
+     168.67,
+     168.94,
+     169.5,
+     169.7,
+     170.26,
+     170.47,
+     170.85,
+     171.35,
+     171.56,
+     172.12,
+     172.26,
+     172.53,
+     172.67,
+     173.17
+    ]
+   ]
+  }
  }
 ]
