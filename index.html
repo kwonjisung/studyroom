@@ -881,6 +881,7 @@ function recSetup(L,e){
 
 /* ── 버전 정보 · 업데이트 기록 ── */
 const VERSIONS=[
+  {v:'1.23',d:'2026-11-30',items:['기기 동기화에 영어·일본어 단어장 별표(★)와 외움 상자도 포함']},
   {v:'1.22',d:'2026-11-30',items:['🔄 기기 동기화 — 체크 탭에서 동기화 코드를 노트북·휴대폰에 한 번씩 넣으면 학습 체크·MP3 횟수가 자동으로 맞춰짐 (스터디룸 사이트)']},
   {v:'1.21',d:'2026-11-30',items:['📋 체크 탭 추가 — 학습 체크를 한 페이지에서: 이번 주 완료율·밀린 학습지·연속 완료·MP3 횟수, 날짜별 표에서 바로 체크, 최근 7일/이번 달/전체, 안 끝난 것만 보기']},
   {v:'1.20',d:'2026-11-30',items:['학습 체크의 MP3 횟수 −1 버튼 없앰 (자동 기록만)']},
@@ -944,7 +945,7 @@ document.querySelectorAll('.subsw button').forEach(b=>b.onclick=()=>{ setSub(b.d
 function vbLoad(L){ const o=lsGet(vbKey(L)); if(o){ const S=VB[L]; S.star=o.star||[]; S.box=o.box||{}; S.mode=o.mode||'list'; } }
 async function vbCloud(L){ try{ const db=await window.claude?.use?.('db'), user=await window.claude?.use?.('user'); if(!db||!user) return; const uid=await user.id(); if(!uid) return; const S=VB[L]; S.db=db; S.uid=uid;
   const sn=await db.doc(`data/users/${uid}/${vbDoc(L)}`).get(); if(sn.exists){ const o=sn.data(); if((o.at||'')>(lsGet(vbKey(L))?.at||'')){ S.star=o.star||[]; S.box=o.box||{}; lsSet(vbKey(L),{star:S.star,box:S.box,mode:S.mode,at:o.at}); if(SUB[L]==='words'&&!$('v-'+L).hidden) renderWords(L); } } }catch(e){} }
-function vbSave(L){ const S=VB[L], at=new Date().toISOString(); lsSet(vbKey(L),{star:S.star,box:S.box,mode:S.mode,at}); clearTimeout(S.t);
+function vbSave(L){ const S=VB[L], at=new Date().toISOString(); lsSet(vbKey(L),{star:S.star,box:S.box,mode:S.mode,at}); syncSoon(); clearTimeout(S.t);
   S.t=setTimeout(()=>{ try{ if(S.db&&S.uid) S.db.doc(`data/users/${S.uid}/${vbDoc(L)}`).set({star:S.star,box:S.box,at}); }catch(e){} },600); }
 /* 단어 목록 만들기: {k 고유키, w 표시(HTML), plain, i 발음, p 품사, m 뜻, d 날짜, n 번호, t 제목, x 예문(HTML), s 조각[[글자,뜻]], c 풀이, sort 정렬키} */
 function vbData(L){ const S=VB[L], src=L==='en'?D.en:D.ja; if(S.data&&S.data.n===src.length) return S.data.list;
@@ -1224,13 +1225,15 @@ const SYNC_API=/netlify\.app$/.test(location.hostname)?'/api/sync':null;
 let SY=lsGet('sr-sync')||{}, syT=0, syBusy=false, syErr='';
 async function syHash(code){ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('studyroom:'+code.trim())); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''); }
 function syApply(remote){ let ch=false; for(const [k,v] of Object.entries(remote||{})){ const a=CK.s[k]; if(!a||(v.at||'')>(a.at||'')){ CK.s[k]=v; ch=true; } } if(ch){ lsSet('sr-check',CK); ckRefreshAll(); } return ch; }
+function syDocs(){ const d={}; ['en','ja'].forEach(L=>{ const o=lsGet(vbKey(L)); if(o&&o.at) d[vbDoc(L)]={star:o.star||[],box:o.box||{},at:o.at}; }); return d; }
+function syApplyDocs(docs){ ['en','ja'].forEach(L=>{ const r=(docs||{})[vbDoc(L)]; if(!r) return; const loc=lsGet(vbKey(L))||{}; if((r.at||'')<=(loc.at||'')) return; const S=VB[L]; S.star=r.star||[]; S.box=r.box||{}; lsSet(vbKey(L),{star:S.star,box:S.box,mode:S.mode||loc.mode||'list',at:r.at}); if(SUB[L]==='words'&&!$('v-'+L).hidden) renderWords(L); }); }
 async function syRun(push){
   if(!SYNC_API||!SY.k||syBusy) return; syBusy=true; syErr='';
   try{
-    const r=push? await fetch(SYNC_API,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({k:SY.k,checks:CK.s})})
+    const r=push? await fetch(SYNC_API,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({k:SY.k,checks:CK.s,docs:syDocs()})})
                 : await fetch(SYNC_API+'?k='+SY.k,{cache:'no-store'});
     if(!r.ok) throw new Error('HTTP '+r.status);
-    const d=await r.json(); syApply(d.checks); SY.last=new Date().toISOString(); lsSet('sr-sync',SY);
+    const d=await r.json(); syApply(d.checks); syApplyDocs(d.docs); SY.last=new Date().toISOString(); lsSet('sr-sync',SY);
   }catch(e){ syErr='동기화하지 못했어요. 인터넷 연결을 확인해 주세요.'; }
   syBusy=false; syPaint();
 }
@@ -1239,7 +1242,7 @@ function syPaint(){
   const box=$('syncBox'); if(!box) return;
   if(!SYNC_API){ box.innerHTML=`<b>🔄 기기 동기화</b><span class="m">${CKDB?'claude.ai에서는 내 계정으로 자동 동기화돼요.':'기기 간 동기화는 스터디룸 사이트(jsstudyroom.netlify.app)에서 쓸 수 있어요.'}</span>`; return; }
   if(!SY.k){
-    box.innerHTML=`<b>🔄 기기 동기화</b><span class="m">노트북·휴대폰에 같은 코드를 한 번씩 넣으면 체크가 자동으로 맞춰져요.</span><input id="syCode" type="password" autocomplete="off" placeholder="나만 아는 동기화 코드 (6자 이상)" aria-label="동기화 코드"><button class="btn" id="syGo">연결</button>${syErr?`<span class="err">${esc(syErr)}</span>`:''}`;
+    box.innerHTML=`<b>🔄 기기 동기화</b><span class="m">노트북·휴대폰에 같은 코드를 한 번씩 넣으면 학습 체크와 단어장 별표가 자동으로 맞춰져요.</span><input id="syCode" type="password" autocomplete="off" placeholder="나만 아는 동기화 코드 (6자 이상)" aria-label="동기화 코드"><button class="btn" id="syGo">연결</button>${syErr?`<span class="err">${esc(syErr)}</span>`:''}`;
     const go=async()=>{ const c=$('syCode').value.trim(); if(c.length<6){ syErr='코드는 6자 이상으로 정해 주세요.'; syPaint(); return; } SY={k:await syHash(c)}; lsSet('sr-sync',SY); await syRun(true); };
     $('syGo').onclick=go; $('syCode').onkeydown=ev=>{ if(ev.key==='Enter') go(); };
     return;
