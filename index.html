@@ -187,6 +187,10 @@ mark.g1{background:var(--g1)} mark.g2{background:var(--g2)} mark.g3{background:v
 .ckn{flex:none;font-size:10px;font-weight:700;border-radius:4px;padding:0 3px;line-height:1.45;font-variant-numeric:tabular-nums;color:var(--muted);background:var(--sunk)} .ckn.all{color:#fff;background:var(--ok)}
 .cell .row .ckn{margin-left:auto} .cell .row .ckn+.recn{margin-left:2px}
 @media (max-width:560px){ .cell .ckn{font-size:0;width:7px;height:7px;padding:0;border-radius:50%;background:#e0a040} .cell .ckn.all{background:var(--ok)} }
+.sync{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;border-top:1px dashed var(--line);padding-top:10px;font-size:13px}
+.sync b{font-size:13.5px} .sync .m{color:var(--muted);font-size:12.5px} .sync .ok{color:var(--ok);font-weight:600}
+.sync input{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:var(--paper);color:var(--ink);min-width:0;flex:1 1 160px;max-width:240px}
+.sync .btn{font-size:13px;padding:6px 12px} .sync .err{color:#c0392b;font-size:12.5px;flex-basis:100%}
 /* 학습 체크 페이지 */
 @media (max-width:420px){ .tab{font-size:13.5px;gap:4px;padding:9px 2px} .tab .pip{width:6px;height:6px} }
 .cksum{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
@@ -576,6 +580,7 @@ rt{font-family:var(--jaF);font-size:.45em;color:var(--muted)}
     <div class="panel" style="--c:var(--ok)">
       <div class="ph"><h2>학습 체크</h2><span class="sub">출력 · 읽기 · 쓰기 · 심화 30분 · MP3 자동 기록</span></div>
       <div class="cksum" id="ckSum"></div>
+      <div class="sync" id="syncBox"></div>
     </div>
     <div class="panel">
       <div class="ckbar"><div class="ckf" id="ckRange" role="tablist" aria-label="기간"><button type="button" data-r="7">최근 7일</button><button type="button" data-r="month">이번 달</button><button type="button" data-r="all">전체</button></div>
@@ -876,6 +881,7 @@ function recSetup(L,e){
 
 /* ── 버전 정보 · 업데이트 기록 ── */
 const VERSIONS=[
+  {v:'1.22',d:'2026-11-30',items:['🔄 기기 동기화 — 체크 탭에서 동기화 코드를 노트북·휴대폰에 한 번씩 넣으면 학습 체크·MP3 횟수가 자동으로 맞춰짐 (스터디룸 사이트)']},
   {v:'1.21',d:'2026-11-30',items:['📋 체크 탭 추가 — 학습 체크를 한 페이지에서: 이번 주 완료율·밀린 학습지·연속 완료·MP3 횟수, 날짜별 표에서 바로 체크, 최근 7일/이번 달/전체, 안 끝난 것만 보기']},
   {v:'1.20',d:'2026-11-30',items:['학습 체크의 MP3 횟수 −1 버튼 없앰 (자동 기록만)']},
   {v:'1.19',d:'2026-11-30',items:['영어·일본어 학습지에 ✅ 학습 체크 — 출력·읽기(1쪽)·쓰기(2쪽)·심화 30분, MP3는 끝까지(70% 이상) 들으면 자동으로 횟수 기록 · 달력·이번 주에도 표시']},
@@ -1187,7 +1193,7 @@ let CK=lsGet('sr-check')||{s:{}}; if(!CK.s) CK={s:{}};
 const ckOf=k=>CK.s[k]||{};
 const ckDone=k=>CK_ITEMS.filter(([id])=>ckOf(k)[id]).length;
 let CKDB=null, CKUID=null, ckT=0; const CKCUR={};
-function ckSave(k){ const o=CK.s[k]||{}; o.at=new Date().toISOString(); CK.s[k]=o; lsSet('sr-check',CK); clearTimeout(ckT);
+function ckSave(k){ const o=CK.s[k]||{}; o.at=new Date().toISOString(); CK.s[k]=o; lsSet('sr-check',CK); syncSoon(); clearTimeout(ckT);
   ckT=setTimeout(()=>{ try{ if(CKDB&&CKUID) CKDB.doc(`data/users/${CKUID}/checks`).set({s:CK.s,at:new Date().toISOString()}); }catch(e){} },600); }
 async function ckCloud(){ try{ const db=await window.claude?.use?.('db'), user=await window.claude?.use?.('user'); if(!db||!user) return; const uid=await user.id(); if(!uid) return; CKDB=db; CKUID=uid;
   const sn=await db.doc(`data/users/${uid}/checks`).get(); if(!sn.exists) return; const r=sn.data().s||{}; let ch=false;
@@ -1213,6 +1219,39 @@ function ckSetup(L,e,audId){
 }
 const ckBadge=(L,iso)=>{ const k=L+'-'+iso, n=ckDone(k), m=ckOf(k).mp3||0; if(!n&&!m) return ''; return `<span class="ckn ${n===4?'all':''}" title="학습 체크 ${n}/4${m?' · MP3 '+m+'회':''}">${n===4?'✓4':n+'/4'}</span>`; };
 
+/* ── 기기 동기화 (Netlify 사이트: 동기화 코드 / claude.ai: 계정) ── */
+const SYNC_API=/netlify\.app$/.test(location.hostname)?'/api/sync':null;
+let SY=lsGet('sr-sync')||{}, syT=0, syBusy=false, syErr='';
+async function syHash(code){ const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('studyroom:'+code.trim())); return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''); }
+function syApply(remote){ let ch=false; for(const [k,v] of Object.entries(remote||{})){ const a=CK.s[k]; if(!a||(v.at||'')>(a.at||'')){ CK.s[k]=v; ch=true; } } if(ch){ lsSet('sr-check',CK); ckRefreshAll(); } return ch; }
+async function syRun(push){
+  if(!SYNC_API||!SY.k||syBusy) return; syBusy=true; syErr='';
+  try{
+    const r=push? await fetch(SYNC_API,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({k:SY.k,checks:CK.s})})
+                : await fetch(SYNC_API+'?k='+SY.k,{cache:'no-store'});
+    if(!r.ok) throw new Error('HTTP '+r.status);
+    const d=await r.json(); syApply(d.checks); SY.last=new Date().toISOString(); lsSet('sr-sync',SY);
+  }catch(e){ syErr='동기화하지 못했어요. 인터넷 연결을 확인해 주세요.'; }
+  syBusy=false; syPaint();
+}
+function syncSoon(){ if(!SYNC_API||!SY.k) return; clearTimeout(syT); syT=setTimeout(()=>syRun(true),800); }
+function syPaint(){
+  const box=$('syncBox'); if(!box) return;
+  if(!SYNC_API){ box.innerHTML=`<b>🔄 기기 동기화</b><span class="m">${CKDB?'claude.ai에서는 내 계정으로 자동 동기화돼요.':'기기 간 동기화는 스터디룸 사이트(jsstudyroom.netlify.app)에서 쓸 수 있어요.'}</span>`; return; }
+  if(!SY.k){
+    box.innerHTML=`<b>🔄 기기 동기화</b><span class="m">노트북·휴대폰에 같은 코드를 한 번씩 넣으면 체크가 자동으로 맞춰져요.</span><input id="syCode" type="password" autocomplete="off" placeholder="나만 아는 동기화 코드 (6자 이상)" aria-label="동기화 코드"><button class="btn" id="syGo">연결</button>${syErr?`<span class="err">${esc(syErr)}</span>`:''}`;
+    const go=async()=>{ const c=$('syCode').value.trim(); if(c.length<6){ syErr='코드는 6자 이상으로 정해 주세요.'; syPaint(); return; } SY={k:await syHash(c)}; lsSet('sr-sync',SY); await syRun(true); };
+    $('syGo').onclick=go; $('syCode').onkeydown=ev=>{ if(ev.key==='Enter') go(); };
+    return;
+  }
+  const t=SY.last?new Date(SY.last):null;
+  box.innerHTML=`<b>🔄 기기 동기화</b><span class="ok">● 연결됨</span><span class="m">${syBusy?'동기화 중…':t?`마지막 동기화 ${t.getMonth()+1}/${t.getDate()} ${String(t.getHours()).padStart(2,'0')}:${String(t.getMinutes()).padStart(2,'0')}`:''}</span><button class="btn" id="syNow">지금 동기화</button><button class="btn" id="syOff">연결 해제</button>${syErr?`<span class="err">${esc(syErr)}</span>`:''}`;
+  $('syNow').onclick=()=>syRun(true);
+  $('syOff').onclick=()=>{ const b=$('syOff'); if(b.dataset.ok!=='1'){ b.dataset.ok='1'; b.textContent='한 번 더 누르면 해제'; setTimeout(()=>{ if(b.isConnected){ b.dataset.ok=''; b.textContent='연결 해제'; } },3000); return; } SY={}; lsSet('sr-sync',SY); syPaint(); };
+}
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible') syRun(false); });
+setInterval(()=>{ if(document.visibilityState==='visible') syRun(false); },120000);
+
 /* ── 학습 체크 페이지 ── */
 let CKR=lsGet('sr-ckrange')||'7';
 function ckRefreshAll(){ renderHome(); renderCal(calSel); for(const L in CKCUR) ckPaint(L,CKCUR[L]); if(!$('v-check').hidden) renderCheck(); }
@@ -1233,7 +1272,7 @@ function renderCheck(){
   $('ckSum').innerHTML=todayLine+[
     [pct+'%','이번 주 완료율',pct>=80?'good':''],[miss,'밀린 학습지 (최근 7일)',miss?'warn':'good'],[streak+'일','4/4 연속 완료',''],[mp3w+'회','이번 주 MP3','']
   ].map(([n,l,c])=>`<div class="cs ${c}"><b>${n}</b><span>${l}</span></div>`).join('');
-  bindJumps($('ckSum'));
+  bindJumps($('ckSum')); syPaint();
   // 기간
   $('ckRange').querySelectorAll('button').forEach(b=>{ b.classList.toggle('on',b.dataset.r===CKR); b.onclick=()=>{ CKR=b.dataset.r; lsSet('sr-ckrange',CKR); renderCheck(); }; });
   const todo=$('ckTodo'); todo.onchange=()=>renderCheck();
@@ -1604,7 +1643,7 @@ function renderTests(){
   D.en=en||[]; D.ja=ja||[]; D.enT=enT||[]; D.jaT=jaT||[]; D.sched=sched;
   START=[...D.en,...D.ja].map(x=>x.date).sort()[0]||TODAY;
   loadLocalResults();
-  renderHome(); renderCal(TODAY); renderEN(); renderJA(); renderJAPlan(); renderTests(); recCountAll(); ckCloud();
+  renderHome(); renderCal(TODAY); renderEN(); renderJA(); renderJAPlan(); renderTests(); recCountAll(); ckCloud(); syRun(false);
   loadCloudResults(); vbCloud('en'); vbCloud('ja');
   const h=(location.hash||'').slice(1);
   const m=h.match(/^(en|ja)-(\d{8})$/);
