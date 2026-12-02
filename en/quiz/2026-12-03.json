@@ -1,0 +1,523 @@
+{
+ "lang": "en",
+ "date": "2026-12-03",
+ "no": "T10",
+ "title": "영어 복습 테스트 T10",
+ "pass": 80,
+ "sections": [
+  {
+   "id": "A",
+   "title": "단어 뜻 고르기",
+   "guide": "영어 단어의 뜻을 고르세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "<b>bizarre</b>",
+     "from": "#035",
+     "choices": [
+      "스쿠너(돛대가 둘 이상인 범선)",
+      "기이한, 특이한",
+      "보급품, 물자",
+      "초식 동물"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>independently</b>",
+     "from": "#035",
+     "choices": [
+      "독립적으로, 각자 따로",
+      "붙잡다, 포획하다",
+      "대기, 대기권",
+      "튼튼한, 오래가는"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>herbivore</b>",
+     "from": "#035",
+     "choices": [
+      "독립적으로, 각자 따로",
+      "대기, 대기권",
+      "초식 동물",
+      "튼튼한, 오래가는"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>tribute</b>",
+     "from": "#036",
+     "choices": [
+      "튼튼한, 오래가는",
+      "헌사, 기리는 행사",
+      "화물",
+      "스쿠너(돛대가 둘 이상인 범선)"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>schooner</b>",
+     "from": "#036",
+     "choices": [
+      "헌사, 기리는 행사",
+      "스쿠너(돛대가 둘 이상인 범선)",
+      "기이한, 특이한",
+      "화물"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>durable</b>",
+     "from": "#036",
+     "choices": [
+      "보급품, 물자",
+      "초식 동물",
+      "대기, 대기권",
+      "튼튼한, 오래가는"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>supplies</b>",
+     "from": "#037",
+     "choices": [
+      "화물",
+      "스쿠너(돛대가 둘 이상인 범선)",
+      "보급품, 물자",
+      "튼튼한, 오래가는"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>capture</b>",
+     "from": "#037",
+     "choices": [
+      "튼튼한, 오래가는",
+      "화물",
+      "붙잡다, 포획하다",
+      "보급품, 물자"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>cargo</b>",
+     "from": "#037",
+     "choices": [
+      "대기, 대기권",
+      "화물",
+      "기이한, 특이한",
+      "보급품, 물자"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>atmosphere</b>",
+     "from": "#037",
+     "choices": [
+      "대기, 대기권",
+      "기이한, 특이한",
+      "튼튼한, 오래가는",
+      "스쿠너(돛대가 둘 이상인 범선)"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "단어 쓰기",
+   "guide": "한국어 뜻에 맞는 영어 단어를 쓰세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "text",
+     "q": "앞으로 나아가게 하다",
+     "hint": "p… (6글자)",
+     "from": "#035",
+     "answer": "propel"
+    },
+    {
+     "kind": "text",
+     "q": "진화하다",
+     "hint": "e… (6글자)",
+     "from": "#035",
+     "answer": "evolve"
+    },
+    {
+     "kind": "text",
+     "q": "(곤충의) 떼, 무리",
+     "hint": "s… (5글자)",
+     "from": "#035",
+     "answer": "swarm"
+    },
+    {
+     "kind": "text",
+     "q": "운송하다, 실어 나르다",
+     "hint": "t… (9글자)",
+     "from": "#036",
+     "answer": "transport"
+    },
+    {
+     "kind": "text",
+     "q": "항해, (배로 하는) 긴 여행",
+     "hint": "v… (6글자)",
+     "from": "#036",
+     "answer": "voyage"
+    },
+    {
+     "kind": "text",
+     "q": "기리다, 경의를 표하다",
+     "hint": "h… (5글자)",
+     "from": "#036",
+     "answer": "honor"
+    },
+    {
+     "kind": "text",
+     "q": "기념행사, 축하",
+     "hint": "c… (11글자)",
+     "from": "#036",
+     "answer": "celebration"
+    },
+    {
+     "kind": "text",
+     "q": "발사되다, 발사하다",
+     "hint": "l… (6글자)",
+     "from": "#037",
+     "answer": "launch"
+    },
+    {
+     "kind": "text",
+     "q": "실험",
+     "hint": "e… (10글자)",
+     "from": "#037",
+     "answer": "experiment"
+    },
+    {
+     "kind": "text",
+     "q": "임무, (우주) 비행 임무",
+     "hint": "m… (7글자)",
+     "from": "#037",
+     "answer": "mission"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "빈칸 채우기",
+   "guide": "보기에서 알맞은 단어를 고르세요. (남는 단어 있음)",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "Scientists found nine of the grasshoppers inside one piece of ___.",
+     "from": "#035",
+     "choices": [
+      "freeze",
+      "paddles",
+      "reused",
+      "amber",
+      "sendoff",
+      "buoys",
+      "unload",
+      "repelled"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "Because its front legs ___ water, the insect could stand on the surface.",
+     "from": "#035",
+     "choices": [
+      "freeze",
+      "paddles",
+      "reused",
+      "amber",
+      "sendoff",
+      "buoys",
+      "unload",
+      "repelled"
+     ],
+     "answer": 7
+    },
+    {
+     "kind": "choice",
+     "q": "Large ___ along the route are being replaced with smaller ones.",
+     "from": "#036",
+     "choices": [
+      "freeze",
+      "paddles",
+      "reused",
+      "amber",
+      "sendoff",
+      "buoys",
+      "unload",
+      "repelled"
+     ],
+     "answer": 5
+    },
+    {
+     "kind": "choice",
+     "q": "The buoy work must be finished before the lakes ___ in winter.",
+     "from": "#036",
+     "choices": [
+      "freeze",
+      "paddles",
+      "reused",
+      "amber",
+      "sendoff",
+      "buoys",
+      "unload",
+      "repelled"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "After the ship arrives, the crew will ___ the food and supplies.",
+     "from": "#037",
+     "choices": [
+      "freeze",
+      "paddles",
+      "reused",
+      "amber",
+      "sendoff",
+      "buoys",
+      "unload",
+      "repelled"
+     ],
+     "answer": 6
+    },
+    {
+     "kind": "choice",
+     "q": "Unlike SpaceX's Dragon capsule, Cygnus cannot be ___.",
+     "from": "#037",
+     "choices": [
+      "freeze",
+      "paddles",
+      "reused",
+      "amber",
+      "sendoff",
+      "buoys",
+      "unload",
+      "repelled"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "문법 고르기",
+   "guide": "빈칸에 알맞은 것을 고르세요.",
+   "each": 3,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "The grasshoppers ___ in amber about 99 million years ago.",
+     "from": "#035",
+     "choices": [
+      "trapped",
+      "were trapped",
+      "have trapped",
+      "are trapping"
+     ],
+     "answer": 1,
+     "explain": "과거(99 million years ago) + '갇혔다'는 수동 → were + p.p."
+    },
+    {
+     "kind": "choice",
+     "q": "Its back legs ended in flat paddles ___ it forward.",
+     "from": "#035",
+     "choices": [
+      "who propelled",
+      "what propelled",
+      "where propelled",
+      "that propelled"
+     ],
+     "answer": 3,
+     "explain": "사물(paddles) 뒤에서 동사를 이끄는 주격 관계대명사 that"
+    },
+    {
+     "kind": "choice",
+     "q": "Right now, about 1,200 trees ___ across Lake Michigan.",
+     "from": "#036",
+     "choices": [
+      "are being transported",
+      "are transporting",
+      "have transported",
+      "is being transported"
+     ],
+     "answer": 0,
+     "explain": "지금 '운송되는 중' + 복수 주어 → are being + p.p."
+    },
+    {
+     "kind": "choice",
+     "q": "The trip honors the Rouse Simmons, ___ sank in a storm in 1912.",
+     "from": "#036",
+     "choices": [
+      "that",
+      "who",
+      "which",
+      "what"
+     ],
+     "answer": 2,
+     "explain": "콤마 뒤 사물(배) 설명 → , which (콤마 뒤에는 that을 쓰지 않음)"
+    },
+    {
+     "kind": "choice",
+     "q": "Next May, the ship ___ from the station.",
+     "from": "#037",
+     "choices": [
+      "releases",
+      "will release",
+      "is releasing",
+      "will be released"
+     ],
+     "answer": 3,
+     "explain": "미래 + 배가 '분리되는' 수동 → will be + p.p."
+    },
+    {
+     "kind": "choice",
+     "q": "The ship is named after Jim Lovell, ___ was the commander of Apollo 13.",
+     "from": "#037",
+     "choices": [
+      "who",
+      "which",
+      "that",
+      "whom"
+     ],
+     "answer": 0,
+     "explain": "콤마 뒤 사람 설명 + 뒤에 동사 → , who"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "문법 바꿔 쓰기",
+   "guide": "빈칸에 들어갈 말을 쓰세요.",
+   "each": 4,
+   "items": [
+    {
+     "kind": "text",
+     "q": "<span class='sub'>관계대명사 that으로 한 문장 만들기</span>The insect had tiny hairs. The hairs kept water away.<br>→ The insect had tiny hairs ___ water away.",
+     "from": "#035",
+     "answer": "that kept",
+     "accept": [
+      "which kept"
+     ],
+     "explain": "사물 선행사 + 주격 관계대명사 that(which) + 동사"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>현재진행 수동태로 바꾸기</span>The Coast Guard is carrying the trees to Chicago.<br>→ The trees ___ to Chicago by the Coast Guard.",
+     "from": "#036",
+     "answer": "are being carried",
+     "accept": [],
+     "explain": "is carrying → 복수 주어 trees + are being + p.p."
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>will be + p.p.로 바꾸기</span>The crew will attach the ship to the Unity module.<br>→ The ship ___ to the Unity module.",
+     "from": "#037",
+     "answer": "will be attached",
+     "accept": [],
+     "explain": "will + 동사원형 → will be + p.p. (부착될 것이다)"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "기사 내용 O / X",
+   "guide": "맞으면 O, 틀리면 X",
+   "each": 1,
+   "items": [
+    {
+     "kind": "ox",
+     "q": "The grasshoppers had long wings and short legs.",
+     "from": "#035",
+     "answer": "X",
+     "explain": "날개가 없었고 다리는 매우 길었음"
+    },
+    {
+     "kind": "ox",
+     "q": "One piece of amber held nine of the grasshoppers.",
+     "from": "#035",
+     "answer": "O",
+     "explain": "호박 한 조각에 9마리"
+    },
+    {
+     "kind": "ox",
+     "q": "Modern pond skaters row with their back legs.",
+     "from": "#035",
+     "answer": "X",
+     "explain": "뒷다리가 아니라 가운뎃다리"
+    },
+    {
+     "kind": "ox",
+     "q": "The Rouse Simmons sank in a storm in 1912.",
+     "from": "#036",
+     "answer": "O",
+     "explain": "1912년 폭풍 속 침몰"
+    },
+    {
+     "kind": "ox",
+     "q": "The Mackinaw will travel about 350 miles to Chicago.",
+     "from": "#036",
+     "answer": "O",
+     "explain": "약 350마일 항해"
+    },
+    {
+     "kind": "ox",
+     "q": "Small buoys are being replaced with bigger ones.",
+     "from": "#036",
+     "answer": "X",
+     "explain": "큰 부표를 더 작고 튼튼한 것으로 교체"
+    },
+    {
+     "kind": "ox",
+     "q": "The cargo ship launched from Florida on a SpaceX rocket.",
+     "from": "#037",
+     "answer": "O",
+     "explain": "플로리다에서 스페이스X 로켓으로 발사"
+    },
+    {
+     "kind": "ox",
+     "q": "Like the Dragon capsule, Cygnus can be used again.",
+     "from": "#037",
+     "answer": "X",
+     "explain": "드래건과 달리 재사용 불가"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "한국어 → 영어",
+   "guide": "힌트 표현을 넣어 영작하고, 모범 답과 비교해 스스로 채점하세요.",
+   "each": 5,
+   "items": [
+    {
+     "kind": "self",
+     "q": "그 화물은 내일 내려질 것이다.",
+     "hint": "힌트: will be unloaded",
+     "answer": "The cargo will be unloaded tomorrow."
+    },
+    {
+     "kind": "self",
+     "q": "나는 물을 밀어내는 재킷을 샀다.",
+     "hint": "힌트: that repels",
+     "answer": "I bought a jacket that repels water."
+    }
+   ]
+  }
+ ]
+}
