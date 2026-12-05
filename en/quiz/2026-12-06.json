@@ -1,0 +1,521 @@
+{
+ "lang": "en",
+ "date": "2026-12-06",
+ "no": "T11",
+ "title": "영어 복습 테스트 T11",
+ "pass": 80,
+ "sections": [
+  {
+   "id": "A",
+   "title": "단어 뜻 고르기",
+   "guide": "영어 단어의 뜻을 고르세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "<b>performer</b>",
+     "from": "#038",
+     "choices": [
+      "활동을 멈춘, 휴면 상태의",
+      "배우, 연기자, 공연자",
+      "차원; 크기",
+      "지표, 징후"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>intertwined</b>",
+     "from": "#038",
+     "choices": [
+      "차원; 크기",
+      "영향력 있는",
+      "서로 얽힌, 뒤엉킨",
+      "지표, 징후"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>influential</b>",
+     "from": "#038",
+     "choices": [
+      "목록, 카탈로그",
+      "관측, 관찰",
+      "차원; 크기",
+      "영향력 있는"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>indicator</b>",
+     "from": "#038",
+     "choices": [
+      "차원; 크기",
+      "관측, 관찰",
+      "지표, 징후",
+      "영향력 있는"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>nomination</b>",
+     "from": "#038",
+     "choices": [
+      "(후보) 지명, 노미네이트",
+      "영향력 있는",
+      "목록, 카탈로그",
+      "관측, 관찰"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>catalog</b>",
+     "from": "#039",
+     "choices": [
+      "목록, 카탈로그",
+      "서로 얽힌, 뒤엉킨",
+      "(후보) 지명, 노미네이트",
+      "관측, 관찰"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>dimension</b>",
+     "from": "#039",
+     "choices": [
+      "서로 얽힌, 뒤엉킨",
+      "차원; 크기",
+      "소행성",
+      "영향력 있는"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>observation</b>",
+     "from": "#039",
+     "choices": [
+      "활동을 멈춘, 휴면 상태의",
+      "관측, 관찰",
+      "목록, 카탈로그",
+      "(후보) 지명, 노미네이트"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>dormant</b>",
+     "from": "#039",
+     "choices": [
+      "배우, 연기자, 공연자",
+      "(후보) 지명, 노미네이트",
+      "활동을 멈춘, 휴면 상태의",
+      "목록, 카탈로그"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>asteroid</b>",
+     "from": "#039",
+     "choices": [
+      "소행성",
+      "차원; 크기",
+      "관측, 관찰",
+      "(후보) 지명, 노미네이트"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "단어 쓰기",
+   "guide": "한국어 뜻에 맞는 영어 단어를 쓰세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "text",
+     "q": "영예, 영광",
+     "hint": "h… (5글자)",
+     "from": "#038",
+     "answer": "honor"
+    },
+    {
+     "kind": "text",
+     "q": "영화 각본, 시나리오",
+     "hint": "s… (10글자)",
+     "from": "#038",
+     "answer": "screenplay"
+    },
+    {
+     "kind": "text",
+     "q": "애쓰다, 분투하다",
+     "hint": "s… (8글자)",
+     "from": "#038",
+     "answer": "struggle"
+    },
+    {
+     "kind": "text",
+     "q": "비평가, 평론가",
+     "hint": "c… (6글자)",
+     "from": "#038",
+     "answer": "critic"
+    },
+    {
+     "kind": "text",
+     "q": "보장하다, 확실하게 하다",
+     "hint": "g… (9글자)",
+     "from": "#038",
+     "answer": "guarantee"
+    },
+    {
+     "kind": "text",
+     "q": "움직임, 운동",
+     "hint": "m… (6글자)",
+     "from": "#039",
+     "answer": "motion"
+    },
+    {
+     "kind": "text",
+     "q": "(궤도를) 돌다; 궤도",
+     "hint": "o… (5글자)",
+     "from": "#039",
+     "answer": "orbit"
+    },
+    {
+     "kind": "text",
+     "q": "확인하다, 확정하다",
+     "hint": "c… (7글자)",
+     "from": "#039",
+     "answer": "confirm"
+    },
+    {
+     "kind": "text",
+     "q": "충돌하다, 부딪치다",
+     "hint": "c… (7글자)",
+     "from": "#039",
+     "answer": "collide"
+    },
+    {
+     "kind": "text",
+     "q": "은하, 은하계",
+     "hint": "g… (6글자)",
+     "from": "#039",
+     "answer": "galaxy"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "빈칸 채우기",
+   "guide": "보기에서 알맞은 단어를 고르세요. (남는 단어 있음)",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "Winning early awards does not ___ an Oscar nomination.",
+     "from": "#038",
+     "choices": [
+      "observations",
+      "guarantee",
+      "honor",
+      "orbiting",
+      "influential",
+      "collide",
+      "nomination",
+      "motion"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "On January 21, fans will find out whether Jeon got a ___.",
+     "from": "#038",
+     "choices": [
+      "observations",
+      "guarantee",
+      "honor",
+      "orbiting",
+      "influential",
+      "collide",
+      "nomination",
+      "motion"
+     ],
+     "answer": 6
+    },
+    {
+     "kind": "choice",
+     "q": "Founded in 1935, the circle is an ___ group of film critics.",
+     "from": "#038",
+     "choices": [
+      "observations",
+      "guarantee",
+      "honor",
+      "orbiting",
+      "influential",
+      "collide",
+      "nomination",
+      "motion"
+     ],
+     "answer": 4
+    },
+    {
+     "kind": "choice",
+     "q": "The catalog is based on more than 1.5 trillion ___ made by Gaia.",
+     "from": "#039",
+     "choices": [
+      "observations",
+      "guarantee",
+      "honor",
+      "orbiting",
+      "influential",
+      "collide",
+      "nomination",
+      "motion"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "Most of the possible planets ___ other stars are bigger than Jupiter.",
+     "from": "#039",
+     "choices": [
+      "observations",
+      "guarantee",
+      "honor",
+      "orbiting",
+      "influential",
+      "collide",
+      "nomination",
+      "motion"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "The map shows each star's position, distance and ___ in 3D.",
+     "from": "#039",
+     "choices": [
+      "observations",
+      "guarantee",
+      "honor",
+      "orbiting",
+      "influential",
+      "collide",
+      "nomination",
+      "motion"
+     ],
+     "answer": 7
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "문법 고르기",
+   "guide": "빈칸에 알맞은 것을 고르세요.",
+   "each": 3,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "She became the first Asian performer ___ the best actress prize.",
+     "from": "#038",
+     "choices": [
+      "win",
+      "to win",
+      "wins",
+      "has won"
+     ],
+     "answer": 1,
+     "explain": "the first + 명사 + to부정사: '~한 최초의 …' → to win"
+    },
+    {
+     "kind": "choice",
+     "q": "Jeon plays a woman ___ struggles to hold her family together.",
+     "from": "#038",
+     "choices": [
+      "what",
+      "whom",
+      "which",
+      "who"
+     ],
+     "answer": 3,
+     "explain": "사람(a woman) + 동사(struggles) 앞 → 주격 관계대명사 who"
+    },
+    {
+     "kind": "choice",
+     "q": "Fans who ___ to see Jeon at the Oscars will learn the result in January.",
+     "from": "#038",
+     "choices": [
+      "hope",
+      "hopes",
+      "hoping",
+      "to hope"
+     ],
+     "answer": 0,
+     "explain": "who 뒤 동사는 앞 명사(Fans, 복수)에 맞춤 → hope"
+    },
+    {
+     "kind": "choice",
+     "q": "Scientists ___ the most detailed map of the Milky Way ever made.",
+     "from": "#039",
+     "choices": [
+      "has released",
+      "releasing",
+      "have released",
+      "have release"
+     ],
+     "answer": 2,
+     "explain": "복수 주어 + 현재완료 → have + p.p.(released)"
+    },
+    {
+     "kind": "choice",
+     "q": "Gaia was switched off after ___ low on fuel.",
+     "from": "#039",
+     "choices": [
+      "ran",
+      "running",
+      "run",
+      "runs"
+     ],
+     "answer": 1,
+     "explain": "after 뒤에 동사가 오면 -ing(동명사) → running"
+    },
+    {
+     "kind": "choice",
+     "q": "Gaia ___ found hundreds of thousands of asteroids in our solar system.",
+     "from": "#039",
+     "choices": [
+      "have",
+      "is",
+      "are",
+      "has"
+     ],
+     "answer": 3,
+     "explain": "단수 주어(Gaia) + 현재완료 → has + p.p."
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "문법 바꿔 쓰기",
+   "guide": "빈칸에 들어갈 말을 쓰세요.",
+   "each": 4,
+   "items": [
+    {
+     "kind": "text",
+     "q": "<span class='sub'>to부정사로 명사 꾸미기</span>Fans will have a chance. They can learn the result on January 21.<br>→ Fans will have a chance ___ the result on January 21.",
+     "from": "#038",
+     "answer": "to learn",
+     "accept": [],
+     "explain": "a chance + to부정사 (~할 기회)"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>관계대명사 who로 한 문장 만들기</span>Lee Chang-dong is a director. He made “Burning” in 2018.<br>→ Lee Chang-dong is the director ___ “Burning” in 2018.",
+     "from": "#038",
+     "answer": "who made",
+     "accept": [],
+     "explain": "사람(the director) + who + 동사, He는 빼기"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>after + -ing로 한 문장 만들기</span>Scientists studied Gaia's data. Then they released a new map.<br>→ ___, scientists released a new map.",
+     "from": "#039",
+     "answer": "After studying Gaia's data",
+     "accept": [],
+     "explain": "두 동작의 주어가 같으므로 After + 동사-ing로 줄임"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "기사 내용 O / X",
+   "guide": "맞으면 O, 틀리면 X",
+   "each": 1,
+   "items": [
+    {
+     "kind": "ox",
+     "q": "Jeon is the first Asian performer to win the circle's best actress prize.",
+     "from": "#038",
+     "answer": "O",
+     "explain": "최초의 아시아 배우"
+    },
+    {
+     "kind": "ox",
+     "q": "In the film, Jeon plays a woman whose husband becomes very rich.",
+     "from": "#038",
+     "answer": "X",
+     "explain": "남편이 일자리를 잃음"
+    },
+    {
+     "kind": "ox",
+     "q": "“Possible Love” is Lee Chang-dong's first feature in eight years.",
+     "from": "#038",
+     "answer": "O",
+     "explain": "2018년 '버닝' 이후 8년 만"
+    },
+    {
+     "kind": "ox",
+     "q": "The Oscar nominees will be announced in December.",
+     "from": "#038",
+     "answer": "X",
+     "explain": "1월 21일 발표"
+    },
+    {
+     "kind": "ox",
+     "q": "The new map shows nearly two billion stars in three dimensions.",
+     "from": "#039",
+     "answer": "O",
+     "explain": "20억 개 가까운 별, 3차원"
+    },
+    {
+     "kind": "ox",
+     "q": "All of the 8,200 possible planets have already been confirmed.",
+     "from": "#039",
+     "answer": "X",
+     "explain": "아직 확인이 필요함"
+    },
+    {
+     "kind": "ox",
+     "q": "Most of the possible planets are smaller than Jupiter.",
+     "from": "#039",
+     "answer": "X",
+     "explain": "거의 모두 목성보다 큼"
+    },
+    {
+     "kind": "ox",
+     "q": "Gaia was moved into a safe orbit so it could never collide with Earth.",
+     "from": "#039",
+     "answer": "O",
+     "explain": "태양 주위 안전 궤도로 옮겨짐"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "한국어 → 영어",
+   "guide": "힌트 표현을 넣어 영작하고, 모범 답과 비교해 스스로 채점하세요.",
+   "each": 5,
+   "items": [
+    {
+     "kind": "self",
+     "q": "그녀는 영향력 있는 비평가가 된 최초의 한국 여성이다.",
+     "hint": "힌트: the first ~ to become · influential",
+     "answer": "She is the first Korean woman to become an influential critic."
+    },
+    {
+     "kind": "self",
+     "q": "과학자들이 새로운 소행성 하나를 막 발견했다.",
+     "hint": "힌트: have just found · asteroid",
+     "answer": "Scientists have just found a new asteroid."
+    }
+   ]
+  }
+ ]
+}
