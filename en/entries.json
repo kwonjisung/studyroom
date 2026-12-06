@@ -22815,5 +22815,566 @@
     ]
    ]
   }
+ },
+ {
+  "no": "040",
+  "date_display": "2026. 12. 07",
+  "weekday": "월요일 · MON",
+  "title": "A Cosy New Pride and Prejudice Divides Fans and Critics",
+  "title_ko": "포근한 새 '오만과 편견', 팬과 비평가의 의견을 가르다",
+  "source": "ABC News Australia (Vyshnavee Wijekumar · ABC Arts)",
+  "published_display": "2026년 12월 6일",
+  "url": "https://www.abc.net.au/news/2026-12-06/pride-and-prejudice-2026-emma-corrin-jack-lowden/107463064",
+  "image": "img/2026-12-07.png",
+  "passage": [
+   "Netflix has released a new series of six episodes based on Jane Austen's classic novel Pride and Prejudice. The series <mark class=\"g1\">was written by</mark> author Dolly Alderton and <mark class=\"g1\">was filmed in</mark> Hertfordshire, the English county where the story takes place. Emma Corrin stars as Elizabeth Bennet, and Jack Lowden plays Mr Darcy.",
+   "The new <u>adaptation</u> stays <u>faithful</u> to Austen's original words, but it gives more space to the Bennet family. Olivia Colman's Mrs Bennet is <mark class=\"g2\">much more <u>likeable</u> than in earlier versions</mark>, and the quiet sister Mary is shown with more <u>sympathy</u>. Instead of a big orchestral <u>score</u>, viewers mostly hear nature and the sounds of daily life.",
+   "Reactions are <u>divided</u>. Some critics <u>praised</u> its modern <u>feminist</u> view, while others felt it tried too hard to make Austen <u>relatable</u>. Many fans say Lowden's Darcy is shy rather than <u>haughty</u>, and the extra family stories leave less time for the couple's romance. Still, one of Austen's relatives says the writer is <mark class=\"g2\">more popular than ever</mark>."
+  ],
+  "vocab": [
+   {
+    "word": "adaptation",
+    "ipa": "[æ̀dæptéɪʃən]",
+    "pos": "n.",
+    "meaning": "각색, 각색 작품"
+   },
+   {
+    "word": "faithful",
+    "ipa": "[féɪθfəl]",
+    "pos": "adj.",
+    "meaning": "(원작에) 충실한"
+   },
+   {
+    "word": "likeable",
+    "ipa": "[láɪkəbl]",
+    "pos": "adj.",
+    "meaning": "호감이 가는"
+   },
+   {
+    "word": "sympathy",
+    "ipa": "[sɪ́mpəθi]",
+    "pos": "n.",
+    "meaning": "공감, 동정"
+   },
+   {
+    "word": "score",
+    "ipa": "[skɔːr]",
+    "pos": "n.",
+    "meaning": "(영화·드라마의) 배경 음악"
+   },
+   {
+    "word": "divided",
+    "ipa": "[dɪváɪdɪd]",
+    "pos": "adj.",
+    "meaning": "(의견이) 엇갈린, 나뉜"
+   },
+   {
+    "word": "praise",
+    "ipa": "[preɪz]",
+    "pos": "v.",
+    "meaning": "칭찬하다"
+   },
+   {
+    "word": "feminist",
+    "ipa": "[fémənɪst]",
+    "pos": "adj.",
+    "meaning": "페미니즘의, 여성주의의"
+   },
+   {
+    "word": "relatable",
+    "ipa": "[rɪléɪtəbl]",
+    "pos": "adj.",
+    "meaning": "공감할 수 있는, 친근한"
+   },
+   {
+    "word": "haughty",
+    "ipa": "[hɔ́ːti]",
+    "pos": "adj.",
+    "meaning": "거만한, 오만한"
+   }
+  ],
+  "grammar": [
+   {
+    "name": "과거 수동태 (was/were + p.p. + by)",
+    "explain": "주어가 어떤 일을 '당한/받은' 쪽일 때 씁니다. '~되었다, ~에 의해 …되었다'로 해석하고, 행동한 사람은 by 뒤에 둡니다.",
+    "examples": [
+     {
+      "en": "The novel <mark class=\"g1\">was published</mark> in 1813.",
+      "ko": "그 소설은 1813년에 출판되었다."
+     },
+     {
+      "en": "This song <mark class=\"g1\">was written by</mark> a teenager.",
+      "ko": "이 노래는 한 십 대가 썼다."
+     }
+    ]
+   },
+   {
+    "name": "비교급 (much + 비교급 + than / 비교급 + than ever)",
+    "explain": "두 대상을 비교할 때 '-er/more + than'을 씁니다. much는 '훨씬'으로 비교급을 강조하고, than ever는 '그 어느 때보다'라는 뜻입니다.",
+    "examples": [
+     {
+      "en": "This phone is <mark class=\"g2\">much lighter than</mark> the old one.",
+      "ko": "이 휴대전화는 예전 것보다 훨씬 가볍다."
+     },
+     {
+      "en": "The city is <mark class=\"g2\">busier than ever</mark> this winter.",
+      "ko": "그 도시는 이번 겨울 그 어느 때보다 붐빈다."
+     }
+    ]
+   }
+  ],
+  "translation": [
+   "넷플릭스가 제인 오스틴의 고전 소설 '오만과 편견'을 바탕으로 한 6부작 새 시리즈를 공개했다. 이 시리즈는 작가 돌리 앨더턴이 각본을 썼고, 이야기의 배경인 잉글랜드 하트퍼드셔에서 촬영되었다. 에마 코린이 엘리자베스 베넷을, 잭 로든이 다아시를 연기한다.",
+   "새 각색 작품은 오스틴의 원래 문장에 충실하지만, 베넷 가족에게 더 많은 비중을 둔다. 올리비아 콜먼이 연기한 베넷 부인은 이전 작품들보다 훨씬 더 호감이 가고, 조용한 여동생 메리는 더 많은 공감을 담아 그려진다. 웅장한 관현악 배경 음악 대신, 시청자들은 주로 자연과 일상의 소리를 듣게 된다.",
+   "반응은 엇갈린다. 일부 비평가들은 현대적인 페미니즘 시각을 칭찬했지만, 다른 이들은 오스틴을 친근하게 느끼게 하려고 너무 애썼다고 보았다. 많은 팬들은 로든의 다아시가 거만하기보다는 수줍어하며, 늘어난 가족 이야기 때문에 두 주인공의 로맨스에 쓸 시간이 줄었다고 말한다. 그래도 오스틴의 한 친척은 이 작가가 그 어느 때보다 인기가 많다고 말한다."
+  ],
+  "translation_marked": [
+   "넷플릭스가 제인 오스틴의 고전 소설 '오만과 편견'을 바탕으로 한 6부작 새 시리즈를 공개했다. 이 시리즈는 <mark class=\"g1\">작가 돌리 앨더턴이 각본을 썼고</mark>, 이야기의 배경인 잉글랜드 <mark class=\"g1\">하트퍼드셔에서 촬영되었다</mark>. 에마 코린이 엘리자베스 베넷을, 잭 로든이 다아시를 연기한다.",
+   "새 <u>각색 작품</u>은 오스틴의 원래 문장에 <u>충실하지만</u>, 베넷 가족에게 더 많은 비중을 둔다. 올리비아 콜먼이 연기한 베넷 부인은 <mark class=\"g2\">이전 작품들보다 훨씬 더 <u>호감이 가고</u></mark>, 조용한 여동생 메리는 더 많은 <u>공감</u>을 담아 그려진다. 웅장한 관현악 <u>배경 음악</u> 대신, 시청자들은 주로 자연과 일상의 소리를 듣게 된다.",
+   "반응은 <u>엇갈린다</u>. 일부 비평가들은 현대적인 <u>페미니즘</u> 시각을 <u>칭찬했지만</u>, 다른 이들은 오스틴을 <u>친근하게</u> 느끼게 하려고 너무 애썼다고 보았다. 많은 팬들은 로든의 다아시가 <u>거만하기</u>보다는 수줍어하며, 늘어난 가족 이야기 때문에 두 주인공의 로맨스에 쓸 시간이 줄었다고 말한다. 그래도 오스틴의 한 친척은 이 작가가 <mark class=\"g2\">그 어느 때보다 인기가 많다</mark>고 말한다."
+  ],
+  "workbook": {
+   "cloze": {
+    "bank": [
+     "faithful",
+     "praised",
+     "score",
+     "relatable",
+     "adaptation",
+     "haughty",
+     "sympathy"
+    ],
+    "items": [
+     "The new series stays ___ to Austen's original words.",
+     "The quiet sister Mary is shown with more ___.",
+     "Instead of a big orchestral ___, viewers hear nature.",
+     "Some critics felt it tried too hard to make Austen ___.",
+     "Many fans say Lowden's Darcy is shy rather than ___."
+    ],
+    "answers": [
+     "faithful",
+     "sympathy",
+     "score",
+     "relatable",
+     "haughty"
+    ]
+   },
+   "transform": [
+    {
+     "g": 1,
+     "task": "과거 수동태로 바꾸기",
+     "given": "Euros Lyn directed the series.",
+     "template": "The series ___ Euros Lyn.",
+     "answer": "was directed by"
+    },
+    {
+     "g": 2,
+     "task": "much + 비교급으로 한 문장 만들기",
+     "given": "The new Mrs Bennet is very likeable. The old one was not so likeable.",
+     "template": "The new Mrs Bennet is ___ the old one.",
+     "answer": "much more likeable than"
+    }
+   ],
+   "ko2en": [
+    {
+     "ko": "그 영화는 원작 소설에 충실하다.",
+     "hint": "faithful to",
+     "answer": "The movie is faithful to the original novel."
+    },
+    {
+     "ko": "이 공원은 그 어느 때보다 인기가 많다.",
+     "hint": "more popular than ever",
+     "answer": "This park is more popular than ever."
+    }
+   ]
+  },
+  "date": "2026-12-07",
+  "pdf": "pdf/2026-12-07.pdf",
+  "mp3": "audio/2026-12-07.mp3",
+  "mp3_normal_at": "1:39",
+  "mp3_marks": {
+   "slow": [
+    [
+     6.79,
+     35.14
+    ],
+    [
+     36.1,
+     65.42
+    ],
+    [
+     66.38,
+     96.89
+    ]
+   ],
+   "normal": [
+    [
+     104.93,
+     126.05
+    ],
+    [
+     126.61,
+     148.19
+    ],
+    [
+     148.75,
+     171.32
+    ]
+   ],
+   "title": [
+    [
+     0.28,
+     5.73
+    ],
+    [
+     99.85,
+     103.87
+    ]
+   ]
+  },
+  "mp3_words": {
+   "slow": [
+    [
+     6.91,
+     7.63,
+     8.01,
+     8.81,
+     9.02,
+     9.4,
+     10.03,
+     10.32,
+     10.7,
+     11.51,
+     12.05,
+     12.35,
+     12.81,
+     13.53,
+     14.25,
+     14.79,
+     15.34,
+     15.72,
+     17.49,
+     17.81,
+     18.36,
+     18.68,
+     19.3,
+     19.55,
+     20.09,
+     20.56,
+     21.25,
+     21.58,
+     21.9,
+     22.44,
+     22.7,
+     23.96,
+     24.29,
+     24.9,
+     25.45,
+     25.92,
+     26.24,
+     26.71,
+     27.18,
+     28.71,
+     29.15,
+     29.76,
+     30.29,
+     30.57,
+     31.42,
+     32.27,
+     32.63,
+     33.08,
+     33.68,
+     34.21,
+     34.49
+    ],
+    [
+     36.22,
+     36.56,
+     36.9,
+     37.76,
+     38.25,
+     38.97,
+     39.23,
+     39.87,
+     40.58,
+     41.3,
+     41.64,
+     41.9,
+     42.39,
+     42.8,
+     43.29,
+     43.56,
+     43.9,
+     44.46,
+     46.02,
+     46.58,
+     47.21,
+     47.55,
+     48.11,
+     48.37,
+     48.78,
+     49.19,
+     49.9,
+     50.31,
+     50.57,
+     51.2,
+     52.14,
+     52.47,
+     52.81,
+     53.3,
+     53.86,
+     54.27,
+     54.53,
+     55.01,
+     55.42,
+     55.83,
+     57.53,
+     58.19,
+     58.46,
+     58.65,
+     59.0,
+     59.88,
+     60.61,
+     61.26,
+     61.84,
+     62.26,
+     62.84,
+     63.19,
+     63.53,
+     64.11,
+     64.38,
+     64.88
+    ],
+    [
+     66.5,
+     67.41,
+     67.79,
+     69.25,
+     69.65,
+     70.26,
+     70.87,
+     71.19,
+     71.73,
+     72.41,
+     73.02,
+     73.49,
+     74.03,
+     74.42,
+     74.67,
+     75.14,
+     75.46,
+     75.86,
+     76.11,
+     76.5,
+     77.04,
+     78.68,
+     79.11,
+     79.54,
+     79.89,
+     80.55,
+     81.05,
+     81.32,
+     81.67,
+     82.26,
+     82.68,
+     83.58,
+     83.93,
+     84.28,
+     84.78,
+     85.37,
+     86.03,
+     86.53,
+     86.96,
+     87.39,
+     87.74,
+     88.09,
+     88.75,
+     90.29,
+     91.03,
+     91.39,
+     91.66,
+     92.33,
+     93.15,
+     93.59,
+     93.94,
+     94.53,
+     94.81,
+     95.24,
+     95.91,
+     96.34
+    ]
+   ],
+   "normal": [
+    [
+     105.05,
+     105.57,
+     105.85,
+     106.44,
+     106.59,
+     106.87,
+     107.33,
+     107.54,
+     107.82,
+     108.41,
+     108.81,
+     109.02,
+     109.36,
+     109.88,
+     110.41,
+     110.81,
+     111.21,
+     111.49,
+     112.8,
+     113.04,
+     113.45,
+     113.69,
+     114.15,
+     114.33,
+     114.74,
+     115.09,
+     115.6,
+     115.84,
+     116.09,
+     116.49,
+     116.68,
+     117.62,
+     117.86,
+     118.32,
+     118.73,
+     119.08,
+     119.32,
+     119.67,
+     120.02,
+     121.18,
+     121.52,
+     121.97,
+     122.37,
+     122.58,
+     123.22,
+     123.86,
+     124.13,
+     124.47,
+     124.93,
+     125.32,
+     125.53
+    ],
+    [
+     126.73,
+     126.98,
+     127.22,
+     127.85,
+     128.2,
+     128.72,
+     128.91,
+     129.37,
+     129.89,
+     130.41,
+     130.65,
+     130.84,
+     131.2,
+     131.49,
+     131.85,
+     132.04,
+     132.28,
+     132.69,
+     133.85,
+     134.26,
+     134.72,
+     134.97,
+     135.38,
+     135.57,
+     135.87,
+     136.17,
+     136.69,
+     136.99,
+     137.18,
+     137.64,
+     138.33,
+     138.57,
+     138.82,
+     139.17,
+     139.58,
+     139.88,
+     140.07,
+     140.43,
+     140.73,
+     141.03,
+     142.31,
+     142.79,
+     142.99,
+     143.13,
+     143.39,
+     144.05,
+     144.59,
+     145.07,
+     145.5,
+     145.82,
+     146.24,
+     146.5,
+     146.76,
+     147.19,
+     147.39,
+     147.76
+    ],
+    [
+     148.87,
+     149.5,
+     149.77,
+     150.85,
+     151.14,
+     151.59,
+     152.04,
+     152.28,
+     152.67,
+     153.17,
+     153.62,
+     153.97,
+     154.36,
+     154.65,
+     154.84,
+     155.18,
+     155.42,
+     155.71,
+     155.9,
+     156.19,
+     156.58,
+     157.82,
+     158.14,
+     158.45,
+     158.71,
+     159.2,
+     159.58,
+     159.78,
+     160.04,
+     160.47,
+     160.79,
+     161.45,
+     161.71,
+     161.97,
+     162.34,
+     162.78,
+     163.27,
+     163.64,
+     163.96,
+     164.28,
+     164.54,
+     164.79,
+     165.28,
+     166.45,
+     166.99,
+     167.25,
+     167.45,
+     167.94,
+     168.55,
+     168.87,
+     169.13,
+     169.56,
+     169.76,
+     170.08,
+     170.57,
+     170.88
+    ]
+   ]
+  }
  }
 ]
