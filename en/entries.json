@@ -23376,5 +23376,559 @@
     ]
    ]
   }
+ },
+ {
+  "no": "041",
+  "date_display": "2026. 12. 08",
+  "weekday": "화요일 · TUE",
+  "title": "Cyberattack Halts Japan's Biggest IPO of the Year",
+  "title_ko": "사이버 공격으로 멈춰 선 일본 올해 최대 기업공개(IPO)",
+  "source": "Al Jazeera (John Power · Economy)",
+  "published_display": "2026년 12월 7일",
+  "url": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack",
+  "listen_url": "https://claude.ai/artifact/KowuZ7etgncTnpuZngJXUC#d20261208",
+  "image": "img/2026-12-08.png",
+  "passage": [
+   "A Tokyo software company has <u>suspended</u> <mark class=\"g2\">what would have been Japan's biggest stock market <u>debut</u> of the year</mark>. WHI Holdings, which makes human resources software, <mark class=\"g1\">had planned to list</mark> its shares on the Tokyo Stock Exchange on December 15. It hoped to raise about 105 billion yen, or $654 million, from <u>investors</u>.",
+   "The company said it needed to focus on a recent cyberattack. Last week, it revealed that hackers <mark class=\"g1\">had <u>breached</u></mark> a cloud storage service used by one of its <u>subsidiaries</u>. An <u>unauthorized</u> person downloaded 2,222 files linked to 10 customers. WHI said it would <u>assess</u> the situation fully before deciding when to restart the listing.",
+   "The <u>incident</u> <u>reflects</u> a wider problem in Japan. According to the security firm Trend Micro, the country recorded more cyber incidents in the first nine months of 2026 than in all of 2025. Experts say artificial intelligence is making it cheaper and easier for criminals to steal data, and that is <mark class=\"g2\">what worries many businesses</mark> now."
+  ],
+  "vocab": [
+   {
+    "word": "suspend",
+    "ipa": "[səspénd]",
+    "pos": "v.",
+    "meaning": "(일시) 중단하다, 보류하다"
+   },
+   {
+    "word": "debut",
+    "ipa": "[deɪbjúː]",
+    "pos": "n.",
+    "meaning": "첫 등장, 데뷔 (주식시장 첫 상장)"
+   },
+   {
+    "word": "investor",
+    "ipa": "[ɪnvéstər]",
+    "pos": "n.",
+    "meaning": "투자자"
+   },
+   {
+    "word": "breach",
+    "ipa": "[briːtʃ]",
+    "pos": "v.",
+    "meaning": "(보안·방어를) 뚫다, 침입하다"
+   },
+   {
+    "word": "subsidiary",
+    "ipa": "[səbsídièri]",
+    "pos": "n.",
+    "meaning": "자회사"
+   },
+   {
+    "word": "unauthorized",
+    "ipa": "[ʌnɔ́ːθəràɪzd]",
+    "pos": "adj.",
+    "meaning": "허가받지 않은, 무단의"
+   },
+   {
+    "word": "assess",
+    "ipa": "[əsés]",
+    "pos": "v.",
+    "meaning": "평가하다, 판단하다"
+   },
+   {
+    "word": "incident",
+    "ipa": "[ínsədənt]",
+    "pos": "n.",
+    "meaning": "사건, 사고"
+   },
+   {
+    "word": "reflect",
+    "ipa": "[rɪflékt]",
+    "pos": "v.",
+    "meaning": "반영하다, 보여주다"
+   }
+  ],
+  "grammar": [
+   {
+    "name": "과거완료 (had + p.p.)",
+    "explain": "과거의 어느 시점보다 더 먼저 일어난 일이나 그때까지 세워 둔 계획을 말할 때 씁니다. '(그 전에) ~했었다', '~할 계획이었다'로 해석합니다.",
+    "examples": [
+     {
+      "en": "When we arrived, the movie <mark class=\"g1\">had already started</mark>.",
+      "ko": "우리가 도착했을 때 영화는 이미 시작했었다."
+     },
+     {
+      "en": "She <mark class=\"g1\">had planned to visit</mark> Osaka, but the trip was canceled.",
+      "ko": "그녀는 오사카를 방문할 계획이었지만, 여행이 취소되었다."
+     }
+    ]
+   },
+   {
+    "name": "관계대명사 what (= the thing that)",
+    "explain": "what은 선행사를 품은 관계대명사로 '~하는 것'이라는 뜻의 명사 덩어리를 만듭니다. 문장에서 주어·목적어·보어 자리에 올 수 있습니다.",
+    "examples": [
+     {
+      "en": "This is <mark class=\"g2\">what I wanted for my birthday</mark>.",
+      "ko": "이것이 내가 생일 선물로 원했던 것이다."
+     },
+     {
+      "en": "<mark class=\"g2\">What surprised me</mark> was the low price.",
+      "ko": "나를 놀라게 한 것은 낮은 가격이었다."
+     }
+    ]
+   }
+  ],
+  "translation": [
+   "도쿄의 한 소프트웨어 회사가 올해 일본 최대 규모가 될 뻔했던 주식시장 데뷔를 중단했다. 인사관리 소프트웨어를 만드는 WHI 홀딩스는 12월 15일 도쿄증권거래소에 주식을 상장할 계획이었다. 이 회사는 투자자들로부터 약 1,050억 엔, 즉 6억 5,400만 달러를 모으기를 기대했다.",
+   "회사는 최근 일어난 사이버 공격에 집중해야 한다고 밝혔다. 지난주 이 회사는 해커들이 자회사 중 한 곳이 사용하는 클라우드 저장 서비스를 뚫었다고 공개했다. 허가받지 않은 사람이 고객 10곳과 관련된 파일 2,222개를 내려받았다. WHI는 상장을 언제 다시 시작할지 정하기 전에 상황을 충분히 평가하겠다고 말했다.",
+   "이번 사건은 일본의 더 큰 문제를 보여준다. 보안 업체 트렌드마이크로에 따르면, 일본에서는 2026년 첫 9개월 동안 2025년 한 해 전체보다 더 많은 사이버 사고가 기록되었다. 전문가들은 인공지능 덕분에 범죄자들이 데이터를 훔치기가 더 싸고 쉬워지고 있다고 말하며, 바로 그것이 지금 많은 기업이 걱정하는 점이다."
+  ],
+  "translation_marked": [
+   "도쿄의 한 소프트웨어 회사가 <mark class=\"g2\">올해 일본 최대 규모가 될 뻔했던 주식시장 <u>데뷔</u></mark>를 <u>중단했다</u>. 인사관리 소프트웨어를 만드는 WHI 홀딩스는 12월 15일 도쿄증권거래소에 주식을 <mark class=\"g1\">상장할 계획이었다</mark>. 이 회사는 <u>투자자들</u>로부터 약 1,050억 엔, 즉 6억 5,400만 달러를 모으기를 기대했다.",
+   "회사는 최근 일어난 사이버 공격에 집중해야 한다고 밝혔다. 지난주 이 회사는 해커들이 <u>자회사</u> 중 한 곳이 사용하는 클라우드 저장 서비스를 <mark class=\"g1\"><u>뚫었다</u></mark>고 공개했다. <u>허가받지 않은</u> 사람이 고객 10곳과 관련된 파일 2,222개를 내려받았다. WHI는 상장을 언제 다시 시작할지 정하기 전에 상황을 충분히 <u>평가하겠다</u>고 말했다.",
+   "이번 <u>사건</u>은 일본의 더 큰 문제를 <u>보여준다</u>. 보안 업체 트렌드마이크로에 따르면, 일본에서는 2026년 첫 9개월 동안 2025년 한 해 전체보다 더 많은 사이버 사고가 기록되었다. 전문가들은 인공지능 덕분에 범죄자들이 데이터를 훔치기가 더 싸고 쉬워지고 있다고 말하며, 바로 그것이 지금 <mark class=\"g2\">많은 기업이 걱정하는 점</mark>이다."
+  ],
+  "workbook": {
+   "cloze": {
+    "bank": [
+     "assess",
+     "investors",
+     "debut",
+     "incident",
+     "suspended",
+     "subsidiaries",
+     "breached"
+    ],
+    "items": [
+     "WHI Holdings has ___ its plan to list on the Tokyo Stock Exchange.",
+     "The listing would have been Japan's biggest stock market ___ of the year.",
+     "Hackers had ___ a cloud storage service used by a subsidiary.",
+     "WHI will ___ the situation before restarting the listing.",
+     "The ___ reflects a wider cybersecurity problem in Japan."
+    ],
+    "answers": [
+     "suspended",
+     "debut",
+     "breached",
+     "assess",
+     "incident"
+    ]
+   },
+   "transform": [
+    {
+     "g": 1,
+     "task": "과거완료로 바꾸기 (중단 전에 세운 계획)",
+     "given": "The company planned to list its shares. Then it suspended the IPO.",
+     "template": "The company ___ to list its shares before it suspended the IPO.",
+     "answer": "had planned"
+    },
+    {
+     "g": 2,
+     "task": "관계대명사 what으로 바꾸기",
+     "given": "Data theft is the thing that worries many businesses.",
+     "template": "Data theft is ___ many businesses.",
+     "answer": "what worries"
+    }
+   ],
+   "ko2en": [
+    {
+     "ko": "그 회사는 투자자들로부터 돈을 모으기를 바랐다.",
+     "hint": "investors",
+     "answer": "The company hoped to raise money from investors."
+    },
+    {
+     "ko": "내가 걱정하는 것은 데이터 유출이다.",
+     "hint": "What I worry about",
+     "answer": "What I worry about is data theft."
+    }
+   ]
+  },
+  "date": "2026-12-08",
+  "pdf": "pdf/2026-12-08.pdf",
+  "mp3": "audio/2026-12-08.mp3",
+  "mp3_normal_at": "1:47",
+  "mp3_marks": {
+   "slow": [
+    [
+     6.42,
+     38.09
+    ],
+    [
+     39.05,
+     72.01
+    ],
+    [
+     72.97,
+     104.87
+    ]
+   ],
+   "normal": [
+    [
+     112.61,
+     136.14
+    ],
+    [
+     136.7,
+     161.01
+    ],
+    [
+     161.57,
+     184.72
+    ]
+   ],
+   "title": [
+    [
+     0.28,
+     5.36
+    ],
+    [
+     107.83,
+     111.55
+    ]
+   ]
+  },
+  "mp3_words": {
+   "slow": [
+    [
+     6.54,
+     6.78,
+     7.41,
+     8.32,
+     9.14,
+     9.57,
+     10.58,
+     11.11,
+     11.73,
+     12.26,
+     12.79,
+     13.51,
+     14.33,
+     14.96,
+     15.68,
+     16.3,
+     16.64,
+     17.07,
+     18.05,
+     18.52,
+     19.83,
+     20.51,
+     21.19,
+     21.87,
+     22.96,
+     24.27,
+     24.74,
+     25.63,
+     26.0,
+     26.57,
+     27.04,
+     27.83,
+     28.2,
+     28.67,
+     29.35,
+     30.03,
+     31.02,
+     31.39,
+     32.38,
+     33.31,
+     33.51,
+     33.87,
+     34.07,
+     34.44,
+     34.81,
+     35.06,
+     35.54,
+     35.96,
+     36.16,
+     36.42,
+     37.07,
+     37.38
+    ],
+    [
+     39.17,
+     39.61,
+     40.44,
+     40.97,
+     41.31,
+     42.04,
+     42.38,
+     43.02,
+     43.36,
+     43.6,
+     44.33,
+     46.07,
+     46.43,
+     47.0,
+     47.23,
+     47.85,
+     48.22,
+     48.78,
+     49.07,
+     49.7,
+     49.87,
+     50.29,
+     50.86,
+     51.42,
+     51.78,
+     52.01,
+     52.31,
+     52.54,
+     52.83,
+     54.6,
+     55.02,
+     56.64,
+     57.54,
+     58.91,
+     59.57,
+     60.35,
+     61.25,
+     61.67,
+     62.09,
+     64.16,
+     64.52,
+     64.96,
+     65.24,
+     65.76,
+     66.36,
+     66.72,
+     67.56,
+     68.08,
+     68.68,
+     69.45,
+     69.89,
+     70.17,
+     70.85,
+     71.21
+    ],
+    [
+     73.09,
+     73.43,
+     74.15,
+     74.87,
+     75.06,
+     75.56,
+     76.2,
+     76.47,
+     77.91,
+     78.86,
+     79.17,
+     79.58,
+     80.44,
+     80.93,
+     81.52,
+     82.38,
+     82.79,
+     83.55,
+     84.41,
+     84.91,
+     85.5,
+     86.44,
+     86.76,
+     87.17,
+     87.75,
+     88.25,
+     88.93,
+     89.24,
+     89.74,
+     90.24,
+     90.55,
+     90.96,
+     91.27,
+     92.78,
+     93.44,
+     93.78,
+     94.67,
+     95.71,
+     95.98,
+     96.55,
+     96.82,
+     97.48,
+     97.82,
+     98.4,
+     98.75,
+     99.55,
+     99.82,
+     100.32,
+     100.98,
+     101.33,
+     101.75,
+     102.02,
+     102.44,
+     103.1,
+     103.52,
+     104.4
+    ]
+   ],
+   "normal": [
+    [
+     112.73,
+     112.91,
+     113.36,
+     114.03,
+     114.62,
+     114.94,
+     115.68,
+     116.06,
+     116.52,
+     116.9,
+     117.29,
+     117.81,
+     118.41,
+     118.87,
+     119.39,
+     119.85,
+     120.09,
+     120.41,
+     121.13,
+     121.48,
+     122.45,
+     122.96,
+     123.46,
+     123.97,
+     124.78,
+     125.75,
+     126.1,
+     126.76,
+     127.04,
+     127.46,
+     127.81,
+     128.39,
+     128.67,
+     129.02,
+     129.52,
+     130.03,
+     130.76,
+     131.03,
+     131.77,
+     132.49,
+     132.64,
+     132.92,
+     133.07,
+     133.35,
+     133.62,
+     133.82,
+     134.18,
+     134.5,
+     134.65,
+     134.84,
+     135.34,
+     135.57
+    ],
+    [
+     136.82,
+     137.14,
+     137.75,
+     138.14,
+     138.39,
+     138.93,
+     139.18,
+     139.64,
+     139.89,
+     140.07,
+     140.61,
+     141.89,
+     142.16,
+     142.57,
+     142.74,
+     143.2,
+     143.47,
+     143.88,
+     144.09,
+     144.55,
+     144.67,
+     144.99,
+     145.4,
+     145.81,
+     146.08,
+     146.25,
+     146.46,
+     146.63,
+     146.85,
+     148.16,
+     148.47,
+     149.65,
+     150.31,
+     151.31,
+     151.79,
+     152.36,
+     153.01,
+     153.32,
+     153.63,
+     155.17,
+     155.43,
+     155.76,
+     155.97,
+     156.35,
+     156.8,
+     157.06,
+     157.69,
+     158.07,
+     158.52,
+     159.08,
+     159.41,
+     159.61,
+     160.12,
+     160.39
+    ],
+    [
+     161.69,
+     161.93,
+     162.43,
+     162.93,
+     163.06,
+     163.4,
+     163.85,
+     164.03,
+     165.12,
+     165.8,
+     166.03,
+     166.33,
+     166.95,
+     167.31,
+     167.73,
+     168.35,
+     168.65,
+     169.2,
+     169.82,
+     170.18,
+     170.61,
+     171.29,
+     171.52,
+     171.82,
+     172.24,
+     172.6,
+     173.09,
+     173.32,
+     173.68,
+     174.04,
+     174.27,
+     174.56,
+     174.79,
+     175.93,
+     176.4,
+     176.65,
+     177.29,
+     178.04,
+     178.24,
+     178.66,
+     178.85,
+     179.33,
+     179.58,
+     180.0,
+     180.25,
+     180.83,
+     181.03,
+     181.39,
+     181.87,
+     182.12,
+     182.42,
+     182.62,
+     182.93,
+     183.4,
+     183.71,
+     184.35
+    ]
+   ]
+  }
  }
 ]
