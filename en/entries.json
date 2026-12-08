@@ -23930,5 +23930,581 @@
     ]
    ]
   }
+ },
+ {
+  "no": "042",
+  "date_display": "2026. 12. 09",
+  "weekday": "수요일 · WED",
+  "title": "Ancient Sailors May Have Carried Wallabies Across the Sea",
+  "title_ko": "고대 항해자들, 왈라비를 배에 태워 바다를 건넜을지도",
+  "image": "img/2026-12-09.png",
+  "source": "Science News (Jake Buehler · Archaeology)",
+  "published_display": "2026년 12월 3일",
+  "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
+  "listen_url": "https://claude.ai/artifact/KowuZ7etgncTnpuZngJXUC#d20261209",
+  "passage": [
+   "About 42,000 years ago, people in Southeast Asia <mark class=\"g1\">may have <u>transported</u></mark> wallabies across the sea by boat. Archaeologists digging on Fordata, a small island in eastern Indonesia, found hundreds of tiny bone <u>fragments</u> under a rock <u>overhang</u>. At first, the team thought the bones came from a goat.",
+   "However, tests showed that they <u>belonged</u> to two kinds of wallaby, <mark class=\"g2\">which have no recorded history on the island</mark>. Carbon dating placed the bones at around the time humans first arrived there. The nearest wallaby <u>population</u> lived about 100 kilometers away across open ocean, and wallabies are poor swimmers over long distances. So the researchers believe people <mark class=\"g1\">must have carried the animals</mark> over, probably as a <u>source</u> of food.",
+   "If the idea is correct, it pushes back the earliest known <u>overseas</u> movement of animals by people by about 20,000 years. Corey Bradshaw, <mark class=\"g2\">who works at Flinders University in Australia</mark>, says the find would point to advanced <u>watercraft</u>. But he also notes that <u>ancient</u> sea levels were lower, so the swim <mark class=\"g1\">might have been</mark> much shorter."
+  ],
+  "vocab": [
+   {
+    "word": "transport",
+    "ipa": "[trænspɔ́ːrt]",
+    "pos": "v.",
+    "meaning": "운반하다, 옮기다"
+   },
+   {
+    "word": "fragment",
+    "ipa": "[frǽɡmənt]",
+    "pos": "n.",
+    "meaning": "조각, 파편"
+   },
+   {
+    "word": "overhang",
+    "ipa": "[óʊvərhæ̀ŋ]",
+    "pos": "n.",
+    "meaning": "(바위 등의) 돌출부"
+   },
+   {
+    "word": "belong to",
+    "ipa": "[bɪlɔ́ːŋ tə]",
+    "pos": "v.",
+    "meaning": "~에 속하다, ~의 것이다"
+   },
+   {
+    "word": "population",
+    "ipa": "[pɑ̀pjəléɪʃən]",
+    "pos": "n.",
+    "meaning": "(동물의) 개체군, 서식 집단"
+   },
+   {
+    "word": "source",
+    "ipa": "[sɔːrs]",
+    "pos": "n.",
+    "meaning": "원천, 공급원"
+   },
+   {
+    "word": "overseas",
+    "ipa": "[òʊvərsíːz]",
+    "pos": "adj.",
+    "meaning": "바다 건너의, 해외의"
+   },
+   {
+    "word": "watercraft",
+    "ipa": "[wɔ́ːtərkræ̀ft]",
+    "pos": "n.",
+    "meaning": "배, 선박류"
+   },
+   {
+    "word": "ancient",
+    "ipa": "[éɪnʃənt]",
+    "pos": "adj.",
+    "meaning": "고대의, 아주 오래된"
+   }
+  ],
+  "grammar": [
+   {
+    "name": "조동사 + have p.p. (과거에 대한 추측)",
+    "explain": "과거 일을 추측할 때 씁니다. may/might have p.p.는 '~했을지도 모른다', must have p.p.는 '~했음에 틀림없다'로 확신이 더 강합니다.",
+    "examples": [
+     {
+      "en": "She <mark class=\"g1\">must have left</mark> early, because her coat is gone.",
+      "ko": "그녀의 코트가 없는 걸 보니 일찍 떠난 게 틀림없다."
+     },
+     {
+      "en": "The letter <mark class=\"g1\">may have been lost</mark> in the mail.",
+      "ko": "그 편지는 우편 배달 중에 분실되었을지도 모른다."
+     }
+    ]
+   },
+   {
+    "name": "관계대명사의 계속적 용법 (, which / , who)",
+    "explain": "콤마 뒤의 which(사물)·who(사람)가 앞 명사에 대한 정보를 덧붙입니다. '그런데 그것은/그 사람은 ~'처럼 해석하며, that은 쓸 수 없습니다.",
+    "examples": [
+     {
+      "en": "My uncle, <mark class=\"g2\">who lives in Busan</mark>, visited us last week.",
+      "ko": "부산에 사시는 삼촌이 지난주 우리를 찾아오셨다."
+     },
+     {
+      "en": "We visited Jeju, <mark class=\"g2\">which is famous for its volcanic rocks</mark>.",
+      "ko": "우리는 제주에 갔는데, 그곳은 화산암으로 유명하다."
+     }
+    ]
+   }
+  ],
+  "translation": [
+   "약 4만 2천 년 전, 동남아시아 사람들이 배로 왈라비를 바다 건너 옮겼을지도 모른다. 인도네시아 동부의 작은 섬 포르다타에서 발굴하던 고고학자들은 바위 돌출부 아래에서 수백 개의 작은 뼈 조각을 발견했다. 처음에 연구팀은 그 뼈가 염소의 것이라고 생각했다.",
+   "그러나 검사 결과 그 뼈는 두 종류의 왈라비에 속하는 것으로 밝혀졌는데, 이 왈라비들은 그 섬에 살았다는 기록이 전혀 없다. 탄소 연대 측정 결과 뼈는 인류가 처음 그 섬에 도착한 무렵의 것이었다. 가장 가까운 왈라비 서식 집단은 약 100킬로미터 떨어진 넓은 바다 건너편에 살았고, 왈라비는 먼 거리를 잘 헤엄치지 못한다. 그래서 연구진은 사람들이 아마도 식량 공급원으로 그 동물들을 데려온 것이 틀림없다고 본다.",
+   "이 견해가 맞다면, 인류가 바다 건너로 동물을 옮긴 가장 이른 기록이 약 2만 년 앞당겨진다. 호주 플린더스 대학교에서 일하는 코리 브래드쇼는 이 발견이 발전된 배가 있었음을 뜻할 것이라고 말한다. 하지만 그는 고대의 해수면이 더 낮았기 때문에 헤엄쳐야 할 거리가 훨씬 짧았을 수도 있다고 지적한다."
+  ],
+  "translation_marked": [
+   "약 4만 2천 년 전, 동남아시아 사람들이 배로 왈라비를 바다 건너 <mark class=\"g1\"><u>옮겼을지도 모른다</u></mark>. 인도네시아 동부의 작은 섬 포르다타에서 발굴하던 고고학자들은 바위 <u>돌출부</u> 아래에서 수백 개의 작은 뼈 <u>조각</u>을 발견했다. 처음에 연구팀은 그 뼈가 염소의 것이라고 생각했다.",
+   "그러나 검사 결과 그 뼈는 두 종류의 왈라비에 <u>속하는</u> 것으로 밝혀졌는데, <mark class=\"g2\">이 왈라비들은 그 섬에 살았다는 기록이 전혀 없다</mark>. 탄소 연대 측정 결과 뼈는 인류가 처음 그 섬에 도착한 무렵의 것이었다. 가장 가까운 왈라비 <u>서식 집단</u>은 약 100킬로미터 떨어진 넓은 바다 건너편에 살았고, 왈라비는 먼 거리를 잘 헤엄치지 못한다. 그래서 연구진은 사람들이 아마도 식량 <u>공급원</u>으로 <mark class=\"g1\">그 동물들을 데려온 것이 틀림없다</mark>고 본다.",
+   "이 견해가 맞다면, 인류가 <u>바다 건너로</u> 동물을 옮긴 가장 이른 기록이 약 2만 년 앞당겨진다. <mark class=\"g2\">호주 플린더스 대학교에서 일하는</mark> 코리 브래드쇼는 이 발견이 발전된 <u>배</u>가 있었음을 뜻할 것이라고 말한다. 하지만 그는 <u>고대의</u> 해수면이 더 낮았기 때문에 헤엄쳐야 할 거리가 훨씬 <mark class=\"g1\">짧았을 수도 있다</mark>고 지적한다."
+  ],
+  "workbook": {
+   "cloze": {
+    "bank": [
+     "source",
+     "ancient",
+     "fragments",
+     "watercraft",
+     "population",
+     "overhang",
+     "overseas"
+    ],
+    "items": [
+     "Archaeologists found hundreds of tiny bone ___ on Fordata Island.",
+     "The bones were discovered under a rock ___.",
+     "People probably brought the wallabies as a ___ of food.",
+     "The find pushes back the earliest known ___ movement of animals.",
+     "Bradshaw says the find would point to advanced ___."
+    ],
+    "answers": [
+     "fragments",
+     "overhang",
+     "source",
+     "overseas",
+     "watercraft"
+    ]
+   },
+   "transform": [
+    {
+     "g": 1,
+     "task": "조동사 + have p.p.로 바꾸기 (~했을지도 모른다)",
+     "given": "It is possible that people carried the wallabies by boat.",
+     "template": "People ___ the wallabies by boat.",
+     "answer": "may have carried"
+    },
+    {
+     "g": 2,
+     "task": "계속적 용법 관계대명사로 한 문장 만들기",
+     "given": "Fordata is a small island. It is in eastern Indonesia.",
+     "template": "Fordata, ___, is a small island.",
+     "answer": "which is in eastern Indonesia"
+    }
+   ],
+   "ko2en": [
+    {
+     "ko": "고대 사람들은 배를 타고 바다를 건넜을지도 모른다.",
+     "hint": "may have crossed",
+     "answer": "Ancient people may have crossed the sea by boat."
+    },
+    {
+     "ko": "그 뼈들은 두 종류의 왈라비의 것이었다.",
+     "hint": "belong to",
+     "answer": "The bones belonged to two kinds of wallaby."
+    }
+   ]
+  },
+  "date": "2026-12-09",
+  "pdf": "pdf/2026-12-09.pdf",
+  "mp3": "audio/2026-12-09.mp3",
+  "mp3_normal_at": "1:44",
+  "mp3_marks": {
+   "slow": [
+    [
+     6.23,
+     34.08
+    ],
+    [
+     35.04,
+     71.63
+    ],
+    [
+     72.59,
+     101.59
+    ]
+   ],
+   "normal": [
+    [
+     109.19,
+     129.51
+    ],
+    [
+     130.07,
+     157.04
+    ],
+    [
+     157.6,
+     179.05
+    ]
+   ],
+   "title": [
+    [
+     0.28,
+     5.17
+    ],
+    [
+     104.55,
+     108.13
+    ]
+   ]
+  },
+  "mp3_words": {
+   "slow": [
+    [
+     6.35,
+     6.88,
+     7.42,
+     7.95,
+     8.56,
+     9.18,
+     9.46,
+     10.32,
+     10.78,
+     11.14,
+     11.6,
+     12.62,
+     13.48,
+     14.09,
+     14.46,
+     14.83,
+     15.12,
+     16.5,
+     17.8,
+     18.51,
+     18.8,
+     19.77,
+     19.98,
+     20.52,
+     21.15,
+     21.45,
+     22.16,
+     23.29,
+     23.84,
+     24.63,
+     24.93,
+     25.39,
+     25.85,
+     26.73,
+     27.28,
+     27.49,
+     27.95,
+     29.71,
+     29.95,
+     30.61,
+     30.92,
+     31.3,
+     31.89,
+     32.2,
+     32.65,
+     33.03,
+     33.41,
+     33.58
+    ],
+    [
+     35.16,
+     35.92,
+     36.35,
+     36.84,
+     37.21,
+     37.57,
+     38.2,
+     38.43,
+     38.73,
+     39.15,
+     39.39,
+     40.14,
+     40.57,
+     40.94,
+     41.17,
+     41.8,
+     42.36,
+     42.59,
+     42.88,
+     44.29,
+     44.8,
+     45.32,
+     45.83,
+     46.14,
+     46.58,
+     46.82,
+     47.33,
+     47.64,
+     48.02,
+     48.53,
+     48.97,
+     49.56,
+     50.93,
+     51.31,
+     52.02,
+     52.74,
+     53.71,
+     54.26,
+     54.8,
+     55.18,
+     56.15,
+     56.61,
+     57.25,
+     57.71,
+     58.51,
+     58.89,
+     59.77,
+     60.15,
+     60.62,
+     61.42,
+     61.88,
+     62.34,
+     64.05,
+     64.28,
+     64.59,
+     65.44,
+     66.02,
+     66.53,
+     66.91,
+     67.28,
+     67.86,
+     68.17,
+     68.75,
+     69.33,
+     69.98,
+     70.21,
+     70.39,
+     70.9,
+     71.14
+    ],
+    [
+     72.71,
+     73.01,
+     73.39,
+     73.85,
+     74.15,
+     75.13,
+     75.42,
+     76.06,
+     76.52,
+     76.91,
+     77.71,
+     78.26,
+     79.07,
+     79.87,
+     80.17,
+     80.89,
+     81.19,
+     81.82,
+     82.12,
+     82.67,
+     83.22,
+     84.76,
+     85.24,
+     86.17,
+     86.5,
+     86.98,
+     87.24,
+     87.94,
+     88.8,
+     89.05,
+     90.05,
+     90.46,
+     90.8,
+     91.2,
+     91.68,
+     92.17,
+     92.42,
+     93.13,
+     94.81,
+     95.09,
+     95.31,
+     95.65,
+     96.06,
+     96.41,
+     96.94,
+     97.23,
+     97.7,
+     98.04,
+     98.64,
+     98.86,
+     99.14,
+     99.49,
+     99.9,
+     100.24,
+     100.59,
+     100.94
+    ]
+   ],
+   "normal": [
+    [
+     109.31,
+     109.7,
+     110.08,
+     110.47,
+     110.92,
+     111.36,
+     111.57,
+     112.19,
+     112.52,
+     112.79,
+     113.11,
+     113.86,
+     114.48,
+     114.93,
+     115.2,
+     115.46,
+     115.67,
+     116.72,
+     117.65,
+     118.17,
+     118.38,
+     119.08,
+     119.23,
+     119.62,
+     120.07,
+     120.29,
+     120.8,
+     121.62,
+     122.01,
+     122.58,
+     122.8,
+     123.13,
+     123.46,
+     124.1,
+     124.49,
+     124.64,
+     124.97,
+     126.28,
+     126.46,
+     126.94,
+     127.16,
+     127.44,
+     127.87,
+     128.1,
+     128.43,
+     128.71,
+     128.99,
+     129.11
+    ],
+    [
+     130.19,
+     130.74,
+     131.05,
+     131.41,
+     131.67,
+     131.94,
+     132.39,
+     132.56,
+     132.77,
+     133.09,
+     133.25,
+     133.8,
+     134.11,
+     134.38,
+     134.54,
+     135.0,
+     135.41,
+     135.57,
+     135.79,
+     136.87,
+     137.24,
+     137.62,
+     138.0,
+     138.22,
+     138.55,
+     138.72,
+     139.1,
+     139.33,
+     139.6,
+     139.98,
+     140.31,
+     140.73,
+     141.79,
+     142.07,
+     142.6,
+     143.13,
+     143.84,
+     144.25,
+     144.65,
+     144.93,
+     145.64,
+     145.99,
+     146.45,
+     146.79,
+     147.39,
+     147.67,
+     148.32,
+     148.6,
+     148.94,
+     149.53,
+     149.87,
+     150.21,
+     151.48,
+     151.65,
+     151.88,
+     152.5,
+     152.92,
+     153.29,
+     153.57,
+     153.84,
+     154.26,
+     154.49,
+     154.91,
+     155.33,
+     155.8,
+     155.98,
+     156.1,
+     156.47,
+     156.65
+    ],
+    [
+     157.72,
+     157.93,
+     158.21,
+     158.55,
+     158.76,
+     159.46,
+     159.68,
+     160.14,
+     160.47,
+     160.75,
+     161.33,
+     161.73,
+     162.31,
+     162.89,
+     163.11,
+     163.63,
+     163.84,
+     164.3,
+     164.51,
+     164.91,
+     165.31,
+     166.45,
+     166.8,
+     167.49,
+     167.73,
+     168.09,
+     168.28,
+     168.8,
+     169.43,
+     169.62,
+     170.36,
+     170.66,
+     170.91,
+     171.21,
+     171.57,
+     171.92,
+     172.11,
+     172.63,
+     173.9,
+     174.11,
+     174.28,
+     174.54,
+     174.85,
+     175.11,
+     175.51,
+     175.73,
+     176.08,
+     176.34,
+     176.79,
+     176.96,
+     177.17,
+     177.43,
+     177.74,
+     178.0,
+     178.27,
+     178.53
+    ]
+   ]
+  }
  }
 ]
