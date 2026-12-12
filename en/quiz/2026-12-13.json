@@ -1,0 +1,521 @@
+{
+ "lang": "en",
+ "date": "2026-12-13",
+ "no": "T13",
+ "title": "영어 복습 테스트 T13",
+ "pass": 80,
+ "sections": [
+  {
+   "id": "A",
+   "title": "단어 뜻 고르기",
+   "guide": "영어 단어의 뜻을 고르세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "<b>artistic</b>",
+     "from": "#043",
+     "choices": [
+      "예술적인",
+      "(목표를) 넘어서다, 초과하다",
+      "배출(량)",
+      "전념하는, 헌신하는"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>preserve</b>",
+     "from": "#043",
+     "choices": [
+      "보존하다, 지키다",
+      "배출(량)",
+      "예측, 예보",
+      "일시적인"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>documentary</b>",
+     "from": "#043",
+     "choices": [
+      "다큐멘터리, 기록 영화",
+      "일시적인",
+      "전념하는, 헌신하는",
+      "배출(량)"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>forecast</b>",
+     "from": "#044",
+     "choices": [
+      "전념하는, 헌신하는",
+      "예측, 예보",
+      "다큐멘터리, 기록 영화",
+      "예술적인"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>temporary</b>",
+     "from": "#044",
+     "choices": [
+      "일시적인",
+      "소송",
+      "장벽, 방벽",
+      "보존하다, 지키다"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>overshoot</b>",
+     "from": "#044",
+     "choices": [
+      "소송",
+      "(목표를) 넘어서다, 초과하다",
+      "장벽, 방벽",
+      "배출(량)"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>emission</b>",
+     "from": "#044",
+     "choices": [
+      "보존하다, 지키다",
+      "(목표를) 넘어서다, 초과하다",
+      "배출(량)",
+      "장벽, 방벽"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>barrier</b>",
+     "from": "#045",
+     "choices": [
+      "다큐멘터리, 기록 영화",
+      "전념하는, 헌신하는",
+      "예측, 예보",
+      "장벽, 방벽"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>lawsuit</b>",
+     "from": "#045",
+     "choices": [
+      "일시적인",
+      "소송",
+      "예측, 예보",
+      "보존하다, 지키다"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>committed</b>",
+     "from": "#045",
+     "choices": [
+      "전념하는, 헌신하는",
+      "장벽, 방벽",
+      "일시적인",
+      "소송"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "단어 쓰기",
+   "guide": "한국어 뜻에 맞는 영어 단어를 쓰세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "text",
+     "q": "소장품, 수집품(모음)",
+     "hint": "c… (10글자)",
+     "from": "#043",
+     "answer": "collection"
+    },
+    {
+     "kind": "text",
+     "q": "기리다, 예우하다",
+     "hint": "h… (5글자)",
+     "from": "#043",
+     "answer": "honor"
+    },
+    {
+     "kind": "text",
+     "q": "세대",
+     "hint": "g… (10글자)",
+     "from": "#043",
+     "answer": "generation"
+    },
+    {
+     "kind": "text",
+     "q": "선정작, 선택된 것",
+     "hint": "s… (9글자)",
+     "from": "#043",
+     "answer": "selection"
+    },
+    {
+     "kind": "text",
+     "q": "방출하다, 내뿜다",
+     "hint": "r… (7글자)",
+     "from": "#044",
+     "answer": "release"
+    },
+    {
+     "kind": "text",
+     "q": "패턴, (반복되는) 현상",
+     "hint": "p… (7글자)",
+     "from": "#044",
+     "answer": "pattern"
+    },
+    {
+     "kind": "text",
+     "q": "제한하다",
+     "hint": "l… (5글자)",
+     "from": "#044",
+     "answer": "limit"
+    },
+    {
+     "kind": "text",
+     "q": "불평하다, 불만을 제기하다",
+     "hint": "c… (8글자)",
+     "from": "#045",
+     "answer": "complain"
+    },
+    {
+     "kind": "text",
+     "q": "주민, 거주자",
+     "hint": "r… (8글자)",
+     "from": "#045",
+     "answer": "resident"
+    },
+    {
+     "kind": "text",
+     "q": "진동",
+     "hint": "v… (9글자)",
+     "from": "#045",
+     "answer": "vibration"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "빈칸 채우기",
+   "guide": "보기에서 알맞은 단어를 고르세요. (남는 단어 있음)",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "“Aladdin” and “Finding Nemo” are both ___ films.",
+     "from": "#043",
+     "choices": [
+      "turbines",
+      "complained",
+      "animated",
+      "fossil",
+      "releases",
+      "comedy",
+      "foundation",
+      "industrial"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "“9 to 5” is a ___ about three office workers and their unfair boss.",
+     "from": "#043",
+     "choices": [
+      "turbines",
+      "complained",
+      "animated",
+      "fossil",
+      "releases",
+      "comedy",
+      "foundation",
+      "industrial"
+     ],
+     "answer": 5
+    },
+    {
+     "kind": "choice",
+     "q": "Temperatures could reach 1.7 degrees above the level before the ___ age.",
+     "from": "#044",
+     "choices": [
+      "turbines",
+      "complained",
+      "animated",
+      "fossil",
+      "releases",
+      "comedy",
+      "foundation",
+      "industrial"
+     ],
+     "answer": 7
+    },
+    {
+     "kind": "choice",
+     "q": "Last month, UN climate talks ended without a deal on ___ fuels.",
+     "from": "#044",
+     "choices": [
+      "turbines",
+      "complained",
+      "animated",
+      "fossil",
+      "releases",
+      "comedy",
+      "foundation",
+      "industrial"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "SpaceX will work with a power provider to remove some of the noisy ___.",
+     "from": "#045",
+     "choices": [
+      "turbines",
+      "complained",
+      "animated",
+      "fossil",
+      "releases",
+      "comedy",
+      "foundation",
+      "industrial"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "Engineers will study the wall's ___ and how well it resists strong winds.",
+     "from": "#045",
+     "choices": [
+      "turbines",
+      "complained",
+      "animated",
+      "fossil",
+      "releases",
+      "comedy",
+      "foundation",
+      "industrial"
+     ],
+     "answer": 6
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "문법 고르기",
+   "guide": "빈칸에 알맞은 것을 고르세요.",
+   "each": 3,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "The oldest film on the list ___ by hand in 1906.",
+     "from": "#043",
+     "choices": [
+      "colored",
+      "was colored",
+      "has colored",
+      "was coloring"
+     ],
+     "answer": 1,
+     "explain": "영화는 색이 '입혀진' 쪽 → 과거 수동태 was + p.p."
+    },
+    {
+     "kind": "choice",
+     "q": "“9 to 5” is a comedy ___ three office workers fight back against their boss.",
+     "from": "#043",
+     "choices": [
+      "which",
+      "that",
+      "in which",
+      "what"
+     ],
+     "answer": 2,
+     "explain": "뒤 문장이 완전함 → 전치사 + 관계대명사 in which (그 영화 안에서)"
+    },
+    {
+     "kind": "choice",
+     "q": "Experts say the world is likely ___ the 1.5-degree goal soon.",
+     "from": "#044",
+     "choices": [
+      "overshooting",
+      "overshot",
+      "overshoot",
+      "to overshoot"
+     ],
+     "answer": 3,
+     "explain": "be likely to + 동사원형 (~할 가능성이 높다)"
+    },
+    {
+     "kind": "choice",
+     "q": "The effects of El Niño have already ___ more than a billion people.",
+     "from": "#044",
+     "choices": [
+      "reached",
+      "reach",
+      "reaching",
+      "to reach"
+     ],
+     "answer": 0,
+     "explain": "현재완료 have + p.p. → have already reached"
+    },
+    {
+     "kind": "choice",
+     "q": "SpaceX plans to build a giant wall ___ the noise.",
+     "from": "#045",
+     "choices": [
+      "block",
+      "blocked",
+      "to block",
+      "for block"
+     ],
+     "answer": 2,
+     "explain": "목적의 to부정사: to + 동사원형 (~하기 위해)"
+    },
+    {
+     "kind": "choice",
+     "q": "People ___ near the data center have complained about the noise.",
+     "from": "#045",
+     "choices": [
+      "live",
+      "lived",
+      "lives",
+      "living"
+     ],
+     "answer": 3,
+     "explain": "명사 + -ing (~하는 사람들) → people living near…"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "문법 바꿔 쓰기",
+   "guide": "빈칸에 들어갈 말을 쓰세요.",
+   "each": 4,
+   "items": [
+    {
+     "kind": "text",
+     "q": "<span class='sub'>수동태로 바꾸기</span>The Library of Congress chose 25 films this year.<br>→ 25 films ___ by the Library of Congress this year.",
+     "from": "#043",
+     "answer": "were chosen",
+     "accept": [],
+     "explain": "복수 주어 + 과거 → were + p.p. (choose-chose-chosen)"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>be likely to로 바꾸기</span>It is likely that 2027 will be the hottest year.<br>→ 2027 ___ the hottest year.",
+     "from": "#044",
+     "answer": "is likely to be",
+     "accept": [],
+     "explain": "It is likely that S + V → S + be likely to + 동사원형"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>현재분사 후치 수식으로 바꾸기</span>The man who lives next to the site filed a lawsuit.<br>→ The man ___ next to the site filed a lawsuit.",
+     "from": "#045",
+     "answer": "living",
+     "accept": [],
+     "explain": "who + 동사 → -ing로 줄여 명사 뒤에서 꾸밈"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "기사 내용 O / X",
+   "guide": "맞으면 O, 틀리면 X",
+   "each": 1,
+   "items": [
+    {
+     "kind": "ox",
+     "q": "The National Film Registry now has 950 titles.",
+     "from": "#043",
+     "answer": "O",
+     "explain": "25편 추가로 950편"
+    },
+    {
+     "kind": "ox",
+     "q": "The oldest film on this year's list is from 1926.",
+     "from": "#043",
+     "answer": "X",
+     "explain": "1926년이 아니라 1906년"
+    },
+    {
+     "kind": "ox",
+     "q": "Zora Neale Hurston's films show daily life in Black communities.",
+     "from": "#043",
+     "answer": "O",
+     "explain": "미국 남부 흑인 공동체의 일상"
+    },
+    {
+     "kind": "ox",
+     "q": "The Met Office says 2027 could be 1.7 degrees above pre-industrial levels.",
+     "from": "#044",
+     "answer": "O",
+     "explain": "산업화 이전보다 1.7도 높을 수 있음"
+    },
+    {
+     "kind": "ox",
+     "q": "Scientists say El Niño's effect is permanent.",
+     "from": "#044",
+     "answer": "X",
+     "explain": "영구적이 아니라 일시적(temporary)"
+    },
+    {
+     "kind": "ox",
+     "q": "Last month's UN climate talks reached a deal on fossil fuels.",
+     "from": "#044",
+     "answer": "X",
+     "explain": "화석 연료 합의 없이 끝남"
+    },
+    {
+     "kind": "ox",
+     "q": "The proposed wall would be shorter than the Great Wall of China.",
+     "from": "#045",
+     "answer": "X",
+     "explain": "만리장성 최고 지점보다 약 20피트 더 높음"
+    },
+    {
+     "kind": "ox",
+     "q": "SpaceX plans to hire about 700 more full-time workers in the area.",
+     "from": "#045",
+     "answer": "O",
+     "explain": "정규직 약 700명 추가 채용"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "한국어 → 영어",
+   "guide": "힌트 표현을 넣어 영작하고, 모범 답과 비교해 스스로 채점하세요.",
+   "each": 5,
+   "items": [
+    {
+     "kind": "self",
+     "q": "그 오래된 영화들은 미래 세대를 위해 보존되었다.",
+     "hint": "힌트: be + p.p. · preserve · future generations",
+     "answer": "The old films were preserved for future generations."
+    },
+    {
+     "kind": "self",
+     "q": "그 도시는 소음을 막기 위해 벽을 세울 것 같다.",
+     "hint": "힌트: be likely to · to block the noise",
+     "answer": "The city is likely to build a wall to block the noise."
+    }
+   ]
+  }
+ ]
+}
