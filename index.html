@@ -866,6 +866,7 @@ async function recStart(L,e){
     const blob=new Blob(chunks,{type});
     try{ await recPut({id:Date.now()+'-'+Math.random().toString(36).slice(2,7),sheet:L+'-'+e.date,lang:L,date:e.date,created:Date.now(),dur,mime:type,blob}); msg.textContent=`녹음 ${recFmt(dur)} 저장됨 — 아래에서 들어 보세요.`; }
     catch(err){ msg.textContent='녹음을 저장하지 못했습니다(저장 공간 부족 또는 사생활 보호 모드).'; }
+    if(dur>=30){ const k=L+'-'+e.date, o=CK.s[k]=CK.s[k]||{}; if(!o.r){ o.r=true; ckSave(k); ckRefreshAll(); msg.textContent+=' · 30초 넘게 읽어서 ‘읽기’ 자동 체크 ✓'; } }
     recRender(L,e); recCountAll(); };
   mr.start(1000); recUI(L,true); wakeOn(); msg.textContent='녹음 중… 다 읽으면 ‘정지’를 누르세요.';
   REC.timer=setInterval(()=>{ const t=$(L+'RecT'); if(t) t.textContent=recFmt((Date.now()-REC.t0)/1000); if(Date.now()-REC.t0>15*60*1000) recStop(); },250);
@@ -881,6 +882,7 @@ function recSetup(L,e){
 
 /* ── 버전 정보 · 업데이트 기록 ── */
 const VERSIONS=[
+  {v:'1.24',d:'2026-12-14',items:['녹음 1회가 30초 이상이면 학습 체크의 ‘읽기’ 자동 체크']},
   {v:'1.23',d:'2026-11-30',items:['기기 동기화에 영어·일본어 단어장 별표(★)와 외움 상자도 포함']},
   {v:'1.22',d:'2026-11-30',items:['🔄 기기 동기화 — 체크 탭에서 동기화 코드를 노트북·휴대폰에 한 번씩 넣으면 학습 체크·MP3 횟수가 자동으로 맞춰짐 (스터디룸 사이트)']},
   {v:'1.21',d:'2026-11-30',items:['📋 체크 탭 추가 — 학습 체크를 한 페이지에서: 이번 주 완료율·밀린 학습지·연속 완료·MP3 횟수, 날짜별 표에서 바로 체크, 최근 7일/이번 달/전체, 안 끝난 것만 보기']},
@@ -1189,7 +1191,7 @@ function bindJumps(root){
 }
 
 /* ── 학습 체크 (출력·읽기·쓰기·심화 + MP3 자동 횟수) ── */
-const CK_ITEMS=[['p','출력','PDF 인쇄'],['r','읽기','1쪽 학습'],['w','쓰기','2쪽 완료'],['d','심화 30분','복습·섀도잉']];
+const CK_ITEMS=[['p','출력','PDF 인쇄'],['r','읽기','1쪽 학습 · 녹음 30초↑ 자동'],['w','쓰기','2쪽 완료'],['d','심화 30분','복습·섀도잉']];
 let CK=lsGet('sr-check')||{s:{}}; if(!CK.s) CK={s:{}};
 const ckOf=k=>CK.s[k]||{};
 const ckDone=k=>CK_ITEMS.filter(([id])=>ckOf(k)[id]).length;
