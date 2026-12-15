@@ -27430,5 +27430,555 @@
     ]
    ]
   }
+ },
+ {
+  "no": "048",
+  "date_display": "2026. 12. 16",
+  "weekday": "수요일 · WED",
+  "title": "Korea's Late-Night Office Parties Are Fading",
+  "title_ko": "늦은 밤 회식 문화, 점점 사라지다",
+  "image": "img/2026-12-16.png",
+  "source": "The Korea Herald (Song Seung-hyun · Society)",
+  "published_display": "2026년 12월 14일",
+  "url": "https://www.koreaherald.com/article/10968906",
+  "listen_url": "https://claude.ai/artifact/KowuZ7etgncTnpuZngJXUC#d20261216",
+  "passage": [
+   "In South Korea, the traditional year-end company drinking party, called hoesik, is slowly fading. Many workplaces now choose daytime meals or shared activities <mark class=\"g2\">instead of <u>hosting</u> late-night parties</mark>. One game industry worker suggested a hotel buffet lunch, and his younger <u>colleagues</u> thanked him. A beauty startup in Seoul offers massages <mark class=\"g2\">instead of serving drinks</mark>, and some companies are <u>skipping</u> the event altogether.",
+   "Spending data shows the same trend. An <u>analysis</u> of 127 million card <u>transactions</u> by NH NongHyup Bank found that pub visits in the first half of 2026 fell 34 percent compared with 2023. <mark class=\"g1\">The later the hour, the <u>steeper</u> the <u>decline</u></mark>: weekday visits after 1 a.m. dropped by 43 percent.",
+   "However, a sociologist says the real problem is not alcohol but social <u>pressure</u> after work hours. Even at a buffet or a show, workers may feel they are being <u>judged</u>. Still, he expects companies to keep looking for a middle ground, because team <u>solidarity</u> matters."
+  ],
+  "vocab": [
+   {
+    "word": "host",
+    "ipa": "[hoʊst]",
+    "pos": "v.",
+    "meaning": "(행사를) 열다, 주최하다"
+   },
+   {
+    "word": "colleague",
+    "ipa": "[kɑ́liːɡ]",
+    "pos": "n.",
+    "meaning": "동료"
+   },
+   {
+    "word": "skip",
+    "ipa": "[skɪp]",
+    "pos": "v.",
+    "meaning": "건너뛰다, 거르다"
+   },
+   {
+    "word": "analysis",
+    "ipa": "[ənǽləsɪs]",
+    "pos": "n.",
+    "meaning": "분석"
+   },
+   {
+    "word": "transaction",
+    "ipa": "[trænzǽkʃən]",
+    "pos": "n.",
+    "meaning": "거래"
+   },
+   {
+    "word": "steep",
+    "ipa": "[stiːp]",
+    "pos": "adj.",
+    "meaning": "가파른, 급격한"
+   },
+   {
+    "word": "decline",
+    "ipa": "[dɪkláɪn]",
+    "pos": "n.",
+    "meaning": "감소, 하락"
+   },
+   {
+    "word": "pressure",
+    "ipa": "[préʃər]",
+    "pos": "n.",
+    "meaning": "압박, 압력"
+   },
+   {
+    "word": "judge",
+    "ipa": "[dʒʌdʒ]",
+    "pos": "v.",
+    "meaning": "평가하다, 판단하다"
+   },
+   {
+    "word": "solidarity",
+    "ipa": "[sɑ̀lədǽrəti]",
+    "pos": "n.",
+    "meaning": "결속, 연대"
+   }
+  ],
+  "grammar": [
+   {
+    "name": "The + 비교급, the + 비교급",
+    "explain": "'~할수록 더 …하다'라는 뜻으로, 두 가지가 함께 변하는 관계를 나타냅니다. 뜻이 분명하면 be동사를 생략하기도 합니다(The later the hour = The later the hour is).",
+    "examples": [
+     {
+      "en": "<mark class=\"g1\">The more you practice, the better you get</mark>.",
+      "ko": "연습을 많이 할수록 더 잘하게 된다."
+     },
+     {
+      "en": "<mark class=\"g1\">The sooner we leave, the earlier we will arrive</mark>.",
+      "ko": "빨리 출발할수록 더 일찍 도착할 것이다."
+     }
+    ]
+   },
+   {
+    "name": "instead of + 동명사(-ing)",
+    "explain": "'~하는 대신에'라는 뜻입니다. of는 전치사이므로 뒤에 동사가 올 때는 반드시 -ing 형태(동명사)로 씁니다.",
+    "examples": [
+     {
+      "en": "She walked to work <mark class=\"g2\">instead of taking the bus</mark>.",
+      "ko": "그녀는 버스를 타는 대신 걸어서 출근했다."
+     },
+     {
+      "en": "<mark class=\"g2\">Instead of watching TV,</mark> he read a book.",
+      "ko": "그는 TV를 보는 대신 책을 읽었다."
+     }
+    ]
+   }
+  ],
+  "translation": [
+   "한국에서는 '회식'이라 불리는 전통적인 연말 회사 술자리가 서서히 사라지고 있다. 이제 많은 직장이 늦은 밤 파티를 여는 대신 낮 식사나 함께하는 활동을 선택한다. 한 게임업계 직원은 호텔 뷔페 점심을 제안했고, 젊은 동료들은 그에게 고마워했다. 서울의 한 뷰티 스타트업은 술을 내는 대신 마사지를 제공하며, 어떤 회사들은 행사를 아예 건너뛰고 있다.",
+   "소비 데이터도 같은 흐름을 보여 준다. NH농협은행이 카드 거래 1억 2,700만 건을 분석한 결과, 2026년 상반기 술집 방문은 2023년에 비해 34% 줄었다. 시간이 늦을수록 감소 폭이 더 가팔랐다. 평일 새벽 1시 이후 방문은 43%나 감소했다.",
+   "하지만 한 사회학자는 진짜 문제는 술이 아니라 퇴근 후의 사회적 압박이라고 말한다. 뷔페나 공연 자리에서도 직원들은 자신이 평가받고 있다고 느낄 수 있다. 그래도 그는 팀의 결속이 중요하기 때문에 회사들이 계속 절충점을 찾을 것으로 예상한다."
+  ],
+  "translation_marked": [
+   "한국에서는 '회식'이라 불리는 전통적인 연말 회사 술자리가 서서히 사라지고 있다. 이제 많은 직장이 <mark class=\"g2\">늦은 밤 파티를 <u>여는</u> 대신</mark> 낮 식사나 함께하는 활동을 선택한다. 한 게임업계 직원은 호텔 뷔페 점심을 제안했고, 젊은 <u>동료들</u>은 그에게 고마워했다. 서울의 한 뷰티 스타트업은 <mark class=\"g2\">술을 내는 대신</mark> 마사지를 제공하며, 어떤 회사들은 행사를 아예 <u>건너뛰고</u> 있다.",
+   "소비 데이터도 같은 흐름을 보여 준다. NH농협은행이 카드 <u>거래</u> 1억 2,700만 건을 <u>분석</u>한 결과, 2026년 상반기 술집 방문은 2023년에 비해 34% 줄었다. <mark class=\"g1\">시간이 늦을수록 <u>감소</u> 폭이 더 <u>가팔랐다</u></mark>. 평일 새벽 1시 이후 방문은 43%나 감소했다.",
+   "하지만 한 사회학자는 진짜 문제는 술이 아니라 퇴근 후의 사회적 <u>압박</u>이라고 말한다. 뷔페나 공연 자리에서도 직원들은 자신이 <u>평가받고</u> 있다고 느낄 수 있다. 그래도 그는 팀의 <u>결속</u>이 중요하기 때문에 회사들이 계속 절충점을 찾을 것으로 예상한다."
+  ],
+  "workbook": {
+   "cloze": {
+    "bank": [
+     "steeper",
+     "skipping",
+     "colleagues",
+     "solidarity",
+     "transactions",
+     "analysis",
+     "pressure"
+    ],
+    "items": [
+     "His younger ___ thanked him for suggesting a buffet lunch.",
+     "An ___ of 127 million card payments showed a clear trend.",
+     "The later the hour, the ___ the decline in pub visits.",
+     "A sociologist says the real problem is social ___ after work.",
+     "Companies still look for a middle ground because team ___ matters."
+    ],
+    "answers": [
+     "colleagues",
+     "analysis",
+     "steeper",
+     "pressure",
+     "solidarity"
+    ]
+   },
+   "transform": [
+    {
+     "g": 1,
+     "task": "'The + 비교급, the + 비교급'으로 바꾸기",
+     "given": "As the hour gets later, the decline becomes steeper.",
+     "template": "The later the hour, ___ the decline.",
+     "answer": "the steeper"
+    },
+    {
+     "g": 2,
+     "task": "instead of를 써서 한 문장 만들기",
+     "given": "Many workplaces choose lunches. They don't host late-night parties.",
+     "template": "Many workplaces choose lunches ___ late-night parties.",
+     "answer": "instead of hosting"
+    }
+   ],
+   "ko2en": [
+    {
+     "ko": "우리 팀은 술을 마시는 대신 뷔페 점심을 먹었다.",
+     "hint": "instead of",
+     "answer": "Our team had a buffet lunch instead of drinking."
+    },
+    {
+     "ko": "연습을 많이 할수록 영어 실력이 더 좋아진다.",
+     "hint": "The more ..., the better",
+     "answer": "The more you practice, the better your English gets."
+    }
+   ]
+  },
+  "date": "2026-12-16",
+  "pdf": "pdf/2026-12-16.pdf",
+  "mp3": "audio/2026-12-16.mp3",
+  "mp3_normal_at": "1:45",
+  "mp3_marks": {
+   "slow": [
+    [
+     5.44,
+     42.82
+    ],
+    [
+     43.78,
+     75.94
+    ],
+    [
+     76.9,
+     101.93
+    ]
+   ],
+   "normal": [
+    [
+     109.0,
+     136.7
+    ],
+    [
+     137.26,
+     161.2
+    ],
+    [
+     161.76,
+     180.15
+    ]
+   ],
+   "title": [
+    [
+     0.28,
+     4.38
+    ],
+    [
+     104.89,
+     107.94
+    ]
+   ]
+  },
+  "mp3_words": {
+   "slow": [
+    [
+     5.56,
+     5.84,
+     6.36,
+     7.12,
+     7.49,
+     8.49,
+     9.17,
+     9.85,
+     10.61,
+     11.38,
+     11.98,
+     12.82,
+     13.1,
+     13.7,
+     15.12,
+     15.57,
+     16.49,
+     16.85,
+     17.46,
+     18.14,
+     18.66,
+     18.94,
+     19.55,
+     20.47,
+     21.16,
+     21.44,
+     22.12,
+     22.97,
+     24.5,
+     24.83,
+     25.22,
+     25.9,
+     26.44,
+     27.19,
+     27.37,
+     27.84,
+     28.38,
+     29.06,
+     29.38,
+     29.71,
+     30.32,
+     31.14,
+     31.75,
+     33.01,
+     33.19,
+     33.74,
+     34.35,
+     34.61,
+     35.08,
+     35.62,
+     36.31,
+     36.93,
+     37.18,
+     37.8,
+     38.56,
+     38.89,
+     39.29,
+     40.05,
+     40.38,
+     41.07,
+     41.39,
+     41.87
+    ],
+    [
+     43.9,
+     44.62,
+     45.04,
+     45.54,
+     45.88,
+     46.3,
+     47.63,
+     48.01,
+     49.04,
+     49.42,
+     49.9,
+     50.82,
+     51.41,
+     52.87,
+     53.25,
+     53.63,
+     54.65,
+     55.25,
+     55.95,
+     56.54,
+     57.03,
+     57.84,
+     58.22,
+     58.7,
+     59.41,
+     60.0,
+     60.38,
+     60.97,
+     61.57,
+     61.94,
+     62.86,
+     63.89,
+     64.48,
+     66.02,
+     66.43,
+     67.04,
+     67.46,
+     68.25,
+     68.66,
+     69.45,
+     69.87,
+     70.94,
+     71.73,
+     72.43,
+     73.03,
+     73.26,
+     73.59,
+     74.38,
+     74.7,
+     75.03
+    ],
+    [
+     77.02,
+     77.96,
+     78.16,
+     79.18,
+     79.63,
+     80.0,
+     80.45,
+     81.14,
+     81.42,
+     81.79,
+     82.49,
+     82.85,
+     83.46,
+     84.24,
+     84.77,
+     85.22,
+     86.59,
+     87.02,
+     87.29,
+     87.48,
+     88.07,
+     88.34,
+     88.53,
+     89.19,
+     89.85,
+     90.2,
+     90.63,
+     91.06,
+     91.41,
+     91.91,
+     93.37,
+     94.11,
+     94.38,
+     95.04,
+     95.86,
+     96.13,
+     96.56,
+     97.22,
+     97.57,
+     97.77,
+     98.35,
+     99.17,
+     99.83,
+     100.25,
+     101.15
+    ]
+   ],
+   "normal": [
+    [
+     109.12,
+     109.33,
+     109.72,
+     110.28,
+     110.55,
+     111.29,
+     111.8,
+     112.3,
+     112.87,
+     113.43,
+     113.88,
+     114.51,
+     114.71,
+     115.16,
+     116.23,
+     116.56,
+     117.24,
+     117.5,
+     117.95,
+     118.45,
+     118.83,
+     119.04,
+     119.48,
+     120.16,
+     120.67,
+     120.87,
+     121.38,
+     122.0,
+     123.16,
+     123.39,
+     123.68,
+     124.17,
+     124.56,
+     125.11,
+     125.24,
+     125.57,
+     125.96,
+     126.46,
+     126.69,
+     126.92,
+     127.37,
+     127.96,
+     128.41,
+     129.35,
+     129.48,
+     129.89,
+     130.35,
+     130.54,
+     130.89,
+     131.3,
+     131.81,
+     132.27,
+     132.46,
+     132.92,
+     133.49,
+     133.74,
+     134.03,
+     134.6,
+     134.85,
+     135.36,
+     135.61,
+     135.96
+    ],
+    [
+     137.38,
+     137.91,
+     138.22,
+     138.59,
+     138.84,
+     139.15,
+     140.16,
+     140.43,
+     141.18,
+     141.46,
+     141.81,
+     142.48,
+     142.91,
+     143.98,
+     144.25,
+     144.53,
+     145.28,
+     145.71,
+     146.22,
+     146.66,
+     147.01,
+     147.6,
+     147.88,
+     148.23,
+     148.75,
+     149.18,
+     149.45,
+     149.89,
+     150.32,
+     150.6,
+     151.27,
+     152.02,
+     152.45,
+     153.62,
+     153.94,
+     154.4,
+     154.72,
+     155.32,
+     155.64,
+     156.24,
+     156.56,
+     157.37,
+     157.97,
+     158.5,
+     158.96,
+     159.14,
+     159.38,
+     159.98,
+     160.23,
+     160.48
+    ],
+    [
+     161.88,
+     162.56,
+     162.71,
+     163.44,
+     163.77,
+     164.03,
+     164.36,
+     164.86,
+     165.06,
+     165.33,
+     165.83,
+     166.09,
+     166.54,
+     167.1,
+     167.48,
+     167.8,
+     168.81,
+     169.13,
+     169.33,
+     169.47,
+     169.9,
+     170.1,
+     170.24,
+     170.73,
+     171.22,
+     171.47,
+     171.79,
+     172.1,
+     172.36,
+     172.73,
+     173.83,
+     174.37,
+     174.57,
+     175.06,
+     175.66,
+     175.86,
+     176.17,
+     176.66,
+     176.91,
+     177.06,
+     177.49,
+     178.09,
+     178.57,
+     178.89,
+     179.54
+    ]
+   ]
+  }
  }
 ]
