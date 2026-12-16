@@ -27980,5 +27980,581 @@
     ]
    ]
   }
+ },
+ {
+  "no": "049",
+  "date_display": "2026. 12. 17",
+  "weekday": "목요일 · THU",
+  "title": "A Ship Lost in 1880 Is Found Intact in Lake Superior",
+  "title_ko": "1880년에 사라진 배, 슈피리어호에서 온전한 모습으로 발견되다",
+  "image": "img/2026-12-17.png",
+  "source": "CBS News (Karma Sabbah · CBS Detroit)",
+  "published_display": "2026년 12월 16일",
+  "url": "https://www.cbsnews.com/detroit/news/1880-tom-boy-shipwreck-found-lake-superior/",
+  "listen_url": "https://claude.ai/artifact/KowuZ7etgncTnpuZngJXUC#d20261217",
+  "passage": [
+   "A small wooden ship that <u>vanished</u> beneath Lake Superior in 1880 has finally been found, nearly 150 years later. The Great Lakes Shipwreck Historical Society announced this week that it had located the <u>schooner</u> Tom Boy. <mark class=\"g1\">Although the team was searching for a lost Air Force jet</mark>, its <u>sonar</u> spotted the old ship instead.",
+   "The Tom Boy <mark class=\"g2\">used to carry</mark> black powder from Marquette, Michigan, to mines around the lake. On August 1, 1880, strong winds hit while it was loaded with more than 2,000 <u>kegs</u>. Captain Martin Daniels, who <mark class=\"g2\">used to sail</mark> the Mediterranean, had already <u>survived</u> several shipwrecks. He and a teenage crewman pumped water for nearly five hours, but the ship sank. Both escaped in a small boat and were <u>rescued</u> by a passing steamboat.",
+   "An underwater robot later <u>confirmed</u> the ship's identity. <mark class=\"g1\">Although it has rested in the lake for almost 150 years</mark>, the wreck is in <u>remarkably</u> good condition. It sits <u>upright</u> on the lakebed with both masts still standing, and some of its paint is still visible."
+  ],
+  "vocab": [
+   {
+    "word": "vanish",
+    "ipa": "[vǽnɪʃ]",
+    "pos": "v.",
+    "meaning": "사라지다, 자취를 감추다"
+   },
+   {
+    "word": "schooner",
+    "ipa": "[skúːnər]",
+    "pos": "n.",
+    "meaning": "스쿠너(돛대가 두 개 이상인 범선)"
+   },
+   {
+    "word": "sonar",
+    "ipa": "[sóʊnɑːr]",
+    "pos": "n.",
+    "meaning": "음파 탐지기"
+   },
+   {
+    "word": "keg",
+    "ipa": "[keɡ]",
+    "pos": "n.",
+    "meaning": "작은 통"
+   },
+   {
+    "word": "survive",
+    "ipa": "[sərváɪv]",
+    "pos": "v.",
+    "meaning": "(사고 등에서) 살아남다"
+   },
+   {
+    "word": "rescue",
+    "ipa": "[réskjuː]",
+    "pos": "v.",
+    "meaning": "구조하다"
+   },
+   {
+    "word": "confirm",
+    "ipa": "[kənfə́ːrm]",
+    "pos": "v.",
+    "meaning": "확인하다"
+   },
+   {
+    "word": "remarkably",
+    "ipa": "[rɪmɑ́ːrkəbli]",
+    "pos": "adv.",
+    "meaning": "놀라울 만큼, 현저히"
+   },
+   {
+    "word": "upright",
+    "ipa": "[ʌ́pràɪt]",
+    "pos": "adv.",
+    "meaning": "똑바로 (선 채로)"
+   }
+  ],
+  "grammar": [
+   {
+    "name": "양보의 접속사 although (비록 ~지만)",
+    "explain": "although 뒤에는 '주어 + 동사'가 오며, 예상과 다른 결과를 말할 때 씁니다. though와 바꿔 쓸 수 있지만, despite 뒤에는 명사가 옵니다.",
+    "examples": [
+     {
+      "en": "<mark class=\"g1\">Although it rained all day</mark>, the festival went on.",
+      "ko": "하루 종일 비가 왔지만, 축제는 계속되었다."
+     },
+     {
+      "en": "<mark class=\"g1\">Although she was tired</mark>, she finished the report.",
+      "ko": "그녀는 피곤했지만, 보고서를 끝냈다."
+     }
+    ]
+   },
+   {
+    "name": "used to + 동사원형 (과거의 습관·상태: ~하곤 했다)",
+    "explain": "예전에는 했지만 지금은 하지 않는 습관이나 상태를 말합니다. be used to + 동명사(~에 익숙하다)와 헷갈리지 않도록 주의하세요.",
+    "examples": [
+     {
+      "en": "My grandfather <mark class=\"g2\">used to fish</mark> in this lake every summer.",
+      "ko": "할아버지는 여름마다 이 호수에서 낚시를 하곤 하셨다."
+     },
+     {
+      "en": "There <mark class=\"g2\">used to be</mark> a small harbor here.",
+      "ko": "예전에 이곳에는 작은 항구가 있었다."
+     }
+    ]
+   }
+  ],
+  "translation": [
+   "1880년 슈피리어호 아래로 사라진 작은 목조선이 약 150년 만에 마침내 발견되었다. 오대호 난파선 역사학회는 이번 주 범선 '톰 보이'호를 찾아냈다고 발표했다. 연구팀은 실종된 공군 제트기를 찾고 있었지만, 음파 탐지기는 대신 이 오래된 배를 포착했다.",
+   "톰 보이호는 미시간주 마켓에서 호수 주변의 광산들로 흑색 화약을 실어 나르곤 했다. 1880년 8월 1일, 배에 2,000개가 넘는 통이 실려 있을 때 강풍이 덮쳤다. 한때 지중해를 항해하곤 했던 마틴 대니얼스 선장은 이미 여러 번의 난파에서 살아남은 사람이었다. 그와 10대 선원은 거의 다섯 시간 동안 물을 퍼냈지만, 배는 가라앉았다. 두 사람은 작은 보트로 탈출해 지나가던 증기선에 구조되었다.",
+   "이후 수중 로봇이 배의 정체를 확인했다. 거의 150년 동안 호수 속에 잠겨 있었지만, 난파선은 놀라울 만큼 좋은 상태이다. 배는 두 돛대가 여전히 선 채로 호수 바닥에 똑바로 놓여 있고, 페인트 일부도 아직 보인다."
+  ],
+  "translation_marked": [
+   "1880년 슈피리어호 아래로 <u>사라진</u> 작은 목조선이 약 150년 만에 마침내 발견되었다. 오대호 난파선 역사학회는 이번 주 <u>범선</u> '톰 보이'호를 찾아냈다고 발표했다. <mark class=\"g1\">연구팀은 실종된 공군 제트기를 찾고 있었지만</mark>, <u>음파 탐지기</u>는 대신 이 오래된 배를 포착했다.",
+   "톰 보이호는 미시간주 마켓에서 호수 주변의 광산들로 흑색 화약을 <mark class=\"g2\">실어 나르곤 했다</mark>. 1880년 8월 1일, 배에 2,000개가 넘는 <u>통</u>이 실려 있을 때 강풍이 덮쳤다. <mark class=\"g2\">한때 지중해를 항해하곤 했던</mark> 마틴 대니얼스 선장은 이미 여러 번의 난파에서 <u>살아남은</u> 사람이었다. 그와 10대 선원은 거의 다섯 시간 동안 물을 퍼냈지만, 배는 가라앉았다. 두 사람은 작은 보트로 탈출해 지나가던 증기선에 <u>구조되었다</u>.",
+   "이후 수중 로봇이 배의 정체를 <u>확인했다</u>. <mark class=\"g1\">거의 150년 동안 호수 속에 잠겨 있었지만</mark>, 난파선은 <u>놀라울 만큼</u> 좋은 상태이다. 배는 두 돛대가 여전히 선 채로 호수 바닥에 <u>똑바로</u> 놓여 있고, 페인트 일부도 아직 보인다."
+  ],
+  "workbook": {
+   "cloze": {
+    "bank": [
+     "rescued",
+     "upright",
+     "confirmed",
+     "vanished",
+     "kegs",
+     "remarkably",
+     "sonar"
+    ],
+    "items": [
+     "The Tom Boy ___ beneath Lake Superior in 1880.",
+     "The team's ___ spotted the ship while they were looking for a jet.",
+     "The ship was carrying more than 2,000 ___ of black powder.",
+     "A passing steamboat ___ the captain and his crewman.",
+     "The wreck sits ___ on the lakebed with both masts standing."
+    ],
+    "answers": [
+     "vanished",
+     "sonar",
+     "kegs",
+     "rescued",
+     "upright"
+    ]
+   },
+   "transform": [
+    {
+     "g": 1,
+     "task": "although를 써서 한 문장으로 만들기",
+     "given": "The ship sank in 1880. It is still in good condition.",
+     "template": "___, it is still in good condition.",
+     "answer": "Although the ship sank in 1880"
+    },
+    {
+     "g": 2,
+     "task": "used to를 써서 바꾸기",
+     "given": "In the past, the captain often sailed the Mediterranean. He doesn't anymore.",
+     "template": "The captain ___ the Mediterranean.",
+     "answer": "used to sail"
+    }
+   ],
+   "ko2en": [
+    {
+     "ko": "그 배는 오래전에 사라졌지만, 마침내 발견되었다.",
+     "hint": "Although, vanished",
+     "answer": "Although the ship vanished long ago, it was finally found."
+    },
+    {
+     "ko": "나는 어렸을 때 이 호수에서 수영하곤 했다.",
+     "hint": "used to",
+     "answer": "I used to swim in this lake when I was young."
+    }
+   ]
+  },
+  "date": "2026-12-17",
+  "pdf": "pdf/2026-12-17.pdf",
+  "mp3": "audio/2026-12-17.mp3",
+  "mp3_normal_at": "1:45",
+  "mp3_marks": {
+   "slow": [
+    [
+     8.96,
+     40.03
+    ],
+    [
+     40.99,
+     77.81
+    ],
+    [
+     78.77,
+     102.03
+    ]
+   ],
+   "normal": [
+    [
+     111.63,
+     134.59
+    ],
+    [
+     135.15,
+     162.46
+    ],
+    [
+     163.02,
+     179.94
+    ]
+   ],
+   "title": [
+    [
+     0.28,
+     7.9
+    ],
+    [
+     104.99,
+     110.57
+    ]
+   ]
+  },
+  "mp3_words": {
+   "slow": [
+    [
+     9.08,
+     9.27,
+     9.77,
+     10.34,
+     10.77,
+     11.19,
+     11.92,
+     12.57,
+     12.99,
+     13.72,
+     13.99,
+     14.41,
+     14.75,
+     15.4,
+     15.82,
+     16.55,
+     17.13,
+     17.47,
+     17.97,
+     19.06,
+     19.52,
+     20.2,
+     20.87,
+     21.96,
+     23.16,
+     24.04,
+     25.13,
+     25.7,
+     26.28,
+     26.85,
+     27.21,
+     27.68,
+     28.56,
+     29.03,
+     30.02,
+     30.48,
+     31.84,
+     32.55,
+     32.88,
+     33.29,
+     33.63,
+     34.42,
+     34.75,
+     34.94,
+     35.35,
+     35.69,
+     36.17,
+     36.73,
+     37.07,
+     37.56,
+     38.19,
+     38.53,
+     38.86,
+     39.27
+    ],
+    [
+     41.11,
+     41.47,
+     41.83,
+     42.19,
+     42.63,
+     42.91,
+     43.44,
+     43.96,
+     44.56,
+     45.0,
+     46.08,
+     47.08,
+     47.36,
+     47.89,
+     48.49,
+     48.85,
+     49.64,
+     49.9,
+     50.48,
+     50.9,
+     51.54,
+     52.12,
+     52.61,
+     52.96,
+     53.45,
+     53.72,
+     54.06,
+     54.64,
+     55.06,
+     55.48,
+     55.89,
+     56.31,
+     57.52,
+     58.08,
+     58.57,
+     59.33,
+     59.62,
+     59.98,
+     60.21,
+     60.57,
+     60.86,
+     62.01,
+     62.31,
+     62.86,
+     63.49,
+     64.04,
+     65.5,
+     65.74,
+     66.05,
+     66.23,
+     66.82,
+     67.41,
+     67.93,
+     68.38,
+     68.69,
+     69.21,
+     69.59,
+     70.25,
+     70.56,
+     70.87,
+     71.25,
+     72.44,
+     72.83,
+     73.42,
+     73.66,
+     73.83,
+     74.28,
+     74.67,
+     74.98,
+     75.36,
+     75.95,
+     76.2,
+     76.37,
+     76.96
+    ],
+    [
+     78.89,
+     79.16,
+     80.05,
+     80.56,
+     81.06,
+     81.87,
+     82.22,
+     82.73,
+     84.38,
+     85.11,
+     85.38,
+     85.73,
+     86.3,
+     86.57,
+     86.92,
+     87.34,
+     87.69,
+     88.26,
+     88.61,
+     89.34,
+     89.68,
+     90.18,
+     90.45,
+     90.72,
+     91.6,
+     92.02,
+     93.73,
+     93.98,
+     94.38,
+     94.99,
+     95.24,
+     95.57,
+     96.18,
+     96.58,
+     96.97,
+     97.44,
+     97.91,
+     98.81,
+     99.13,
+     99.53,
+     99.78,
+     100.11,
+     100.58,
+     100.83,
+     101.3
+    ]
+   ],
+   "normal": [
+    [
+     111.75,
+     111.94,
+     112.43,
+     112.99,
+     113.4,
+     113.81,
+     114.53,
+     115.17,
+     115.58,
+     116.29,
+     116.55,
+     116.97,
+     117.31,
+     117.94,
+     118.36,
+     119.07,
+     119.63,
+     119.97,
+     120.46,
+     121.75,
+     121.99,
+     122.34,
+     122.7,
+     123.26,
+     123.89,
+     124.34,
+     124.91,
+     125.21,
+     125.51,
+     125.8,
+     125.99,
+     126.24,
+     126.7,
+     126.94,
+     127.45,
+     127.7,
+     128.61,
+     129.12,
+     129.37,
+     129.67,
+     129.91,
+     130.48,
+     130.72,
+     130.86,
+     131.16,
+     131.4,
+     131.76,
+     132.16,
+     132.41,
+     132.76,
+     133.22,
+     133.47,
+     133.71,
+     134.01
+    ],
+    [
+     135.27,
+     135.47,
+     135.68,
+     135.88,
+     136.13,
+     136.29,
+     136.58,
+     136.87,
+     137.21,
+     137.46,
+     138.07,
+     138.63,
+     138.79,
+     139.08,
+     139.42,
+     139.62,
+     140.48,
+     140.72,
+     141.23,
+     141.61,
+     142.19,
+     142.7,
+     143.14,
+     143.45,
+     143.9,
+     144.13,
+     144.44,
+     144.95,
+     145.33,
+     145.71,
+     146.08,
+     146.46,
+     147.43,
+     147.84,
+     148.2,
+     148.76,
+     148.97,
+     149.24,
+     149.41,
+     149.67,
+     149.89,
+     150.73,
+     150.95,
+     151.36,
+     151.82,
+     152.22,
+     153.32,
+     153.5,
+     153.73,
+     153.86,
+     154.3,
+     154.73,
+     155.12,
+     155.45,
+     155.68,
+     156.07,
+     156.35,
+     156.83,
+     157.06,
+     157.3,
+     157.58,
+     158.5,
+     158.78,
+     159.21,
+     159.39,
+     159.52,
+     159.85,
+     160.13,
+     160.36,
+     160.64,
+     161.07,
+     161.25,
+     161.37,
+     161.81
+    ],
+    [
+     163.14,
+     163.33,
+     163.97,
+     164.34,
+     164.7,
+     165.28,
+     165.53,
+     165.89,
+     167.12,
+     167.65,
+     167.84,
+     168.09,
+     168.5,
+     168.7,
+     168.95,
+     169.25,
+     169.5,
+     169.91,
+     170.16,
+     170.69,
+     170.94,
+     171.3,
+     171.49,
+     171.68,
+     172.32,
+     172.62,
+     173.91,
+     174.09,
+     174.38,
+     174.82,
+     175.0,
+     175.24,
+     175.68,
+     175.97,
+     176.25,
+     176.59,
+     176.93,
+     177.58,
+     177.81,
+     178.1,
+     178.28,
+     178.52,
+     178.86,
+     179.04,
+     179.38
+    ]
+   ]
+  }
  }
 ]

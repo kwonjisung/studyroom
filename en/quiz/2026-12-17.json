@@ -1,0 +1,523 @@
+{
+ "lang": "en",
+ "date": "2026-12-17",
+ "no": "T14",
+ "title": "영어 복습 테스트 T14",
+ "pass": 80,
+ "sections": [
+  {
+   "id": "A",
+   "title": "단어 뜻 고르기",
+   "guide": "영어 단어의 뜻을 고르세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "<b>spontaneously</b>",
+     "from": "#046",
+     "choices": [
+      "저절로, 자발적으로",
+      "건너뛰다, 거르다",
+      "동료",
+      "예비의, 초기 단계의"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>trait</b>",
+     "from": "#046",
+     "choices": [
+      "동료",
+      "(유전적) 특성, 형질",
+      "결함, 결점",
+      "전망, 예측"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>preliminary</b>",
+     "from": "#046",
+     "choices": [
+      "결함, 결점",
+      "저절로, 자발적으로",
+      "압박, 압력",
+      "예비의, 초기 단계의"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>surplus</b>",
+     "from": "#047",
+     "choices": [
+      "결함, 결점",
+      "과잉, 남는 양",
+      "평가하다, 판단하다",
+      "저절로, 자발적으로"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>cautious</b>",
+     "from": "#047",
+     "choices": [
+      "신중한, 조심스러운",
+      "감소, 하락",
+      "결속, 연대",
+      "수입국, 수입업자"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>outlook</b>",
+     "from": "#047",
+     "choices": [
+      "감소, 하락",
+      "전망, 예측",
+      "방해하다, 혼란에 빠뜨리다",
+      "예비의, 초기 단계의"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>colleague</b>",
+     "from": "#048",
+     "choices": [
+      "결속, 연대",
+      "동료",
+      "감소, 하락",
+      "돌연변이"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>transaction</b>",
+     "from": "#048",
+     "choices": [
+      "압박, 압력",
+      "감소, 하락",
+      "거래",
+      "예비의, 초기 단계의"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>decline</b>",
+     "from": "#048",
+     "choices": [
+      "신중한, 조심스러운",
+      "저절로, 자발적으로",
+      "예비의, 초기 단계의",
+      "감소, 하락"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>solidarity</b>",
+     "from": "#048",
+     "choices": [
+      "결함, 결점",
+      "과잉, 남는 양",
+      "결정하다, 좌우하다",
+      "결속, 연대"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "단어 쓰기",
+   "guide": "한국어 뜻에 맞는 영어 단어를 쓰세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "text",
+     "q": "돌연변이",
+     "hint": "m… (8글자)",
+     "from": "#046",
+     "answer": "mutation"
+    },
+    {
+     "kind": "text",
+     "q": "결함, 결점",
+     "hint": "d… (6글자)",
+     "from": "#046",
+     "answer": "defect"
+    },
+    {
+     "kind": "text",
+     "q": "결정하다, 좌우하다",
+     "hint": "d… (9글자)",
+     "from": "#046",
+     "answer": "determine"
+    },
+    {
+     "kind": "text",
+     "q": "(동물의) 품종",
+     "hint": "b… (5글자)",
+     "from": "#046",
+     "answer": "breed"
+    },
+    {
+     "kind": "text",
+     "q": "예측하다, 예상하다",
+     "hint": "p… (7글자)",
+     "from": "#047",
+     "answer": "predict"
+    },
+    {
+     "kind": "text",
+     "q": "방해하다, 혼란에 빠뜨리다",
+     "hint": "d… (7글자)",
+     "from": "#047",
+     "answer": "disrupt"
+    },
+    {
+     "kind": "text",
+     "q": "수입국, 수입업자",
+     "hint": "i… (8글자)",
+     "from": "#047",
+     "answer": "importer"
+    },
+    {
+     "kind": "text",
+     "q": "건너뛰다, 거르다",
+     "hint": "s… (4글자)",
+     "from": "#048",
+     "answer": "skip"
+    },
+    {
+     "kind": "text",
+     "q": "압박, 압력",
+     "hint": "p… (8글자)",
+     "from": "#048",
+     "answer": "pressure"
+    },
+    {
+     "kind": "text",
+     "q": "평가하다, 판단하다",
+     "hint": "j… (5글자)",
+     "from": "#048",
+     "answer": "judge"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "빈칸 채우기",
+   "guide": "보기에서 알맞은 단어를 고르세요. (남는 단어 있음)",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "Roller pigeons can turn ___ backward in the air without any training.",
+     "from": "#046",
+     "choices": [
+      "haven",
+      "steeper",
+      "defects",
+      "somersaults",
+      "hosting",
+      "analysis",
+      "surge",
+      "swollen"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "Scientists saw ___ mitochondria in the brains of the rolling birds.",
+     "from": "#046",
+     "choices": [
+      "haven",
+      "steeper",
+      "defects",
+      "somersaults",
+      "hosting",
+      "analysis",
+      "surge",
+      "swollen"
+     ],
+     "answer": 7
+    },
+    {
+     "kind": "choice",
+     "q": "When shipping through the Strait of Hormuz was disrupted, oil prices began to ___.",
+     "from": "#047",
+     "choices": [
+      "haven",
+      "steeper",
+      "defects",
+      "somersaults",
+      "hosting",
+      "analysis",
+      "surge",
+      "swollen"
+     ],
+     "answer": 6
+    },
+    {
+     "kind": "choice",
+     "q": "When markets get scary, many investors buy dollars as a safe ___.",
+     "from": "#047",
+     "choices": [
+      "haven",
+      "steeper",
+      "defects",
+      "somersaults",
+      "hosting",
+      "analysis",
+      "surge",
+      "swollen"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "Some companies are now ___ daytime lunches for their workers.",
+     "from": "#048",
+     "choices": [
+      "haven",
+      "steeper",
+      "defects",
+      "somersaults",
+      "hosting",
+      "analysis",
+      "surge",
+      "swollen"
+     ],
+     "answer": 4
+    },
+    {
+     "kind": "choice",
+     "q": "Pub visits after 1 a.m. showed a ___ drop than visits earlier in the evening.",
+     "from": "#048",
+     "choices": [
+      "haven",
+      "steeper",
+      "defects",
+      "somersaults",
+      "hosting",
+      "analysis",
+      "surge",
+      "swollen"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "문법 고르기",
+   "guide": "빈칸에 알맞은 것을 고르세요.",
+   "each": 3,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "Scientists ___ study pigeon DNA found a broken gene.",
+     "from": "#046",
+     "choices": [
+      "which",
+      "who",
+      "whose",
+      "what"
+     ],
+     "answer": 1,
+     "explain": "사람(Scientists)을 꾸미고 뒤에 동사 study → 주격 관계대명사 who"
+    },
+    {
+     "kind": "choice",
+     "q": "Normal mice crossed the open water, ___ the mice without the gene swam in circles.",
+     "from": "#046",
+     "choices": [
+      "while",
+      "because",
+      "so",
+      "if"
+     ],
+     "answer": 0,
+     "explain": "두 쥐의 차이를 대조 → while (~인 반면)"
+    },
+    {
+     "kind": "choice",
+     "q": "Before the war started in February, gold ___ a record high.",
+     "from": "#047",
+     "choices": [
+      "reaches",
+      "has reached",
+      "will reach",
+      "had reached"
+     ],
+     "answer": 3,
+     "explain": "과거(2월)보다 더 이전(1월)의 일 → 과거완료 had + p.p."
+    },
+    {
+     "kind": "choice",
+     "q": "Oil prices doubled, ___ inflation higher.",
+     "from": "#047",
+     "choices": [
+      "push",
+      "pushed",
+      "pushing",
+      "to pushing"
+     ],
+     "answer": 2,
+     "explain": "콤마 뒤 결과의 분사구문 → -ing (그 결과 ~하게 했다)"
+    },
+    {
+     "kind": "choice",
+     "q": "The later the party ends, ___ workers feel the next day.",
+     "from": "#048",
+     "choices": [
+      "tired",
+      "the more tired",
+      "more tired",
+      "the most tired"
+     ],
+     "answer": 1,
+     "explain": "The + 비교급, the + 비교급 (~할수록 더 …하다)"
+    },
+    {
+     "kind": "choice",
+     "q": "Some teams went to a show instead of ___ drinks.",
+     "from": "#048",
+     "choices": [
+      "have",
+      "had",
+      "to have",
+      "having"
+     ],
+     "answer": 3,
+     "explain": "instead of는 전치사 → 뒤에 동명사(-ing)"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "문법 바꿔 쓰기",
+   "guide": "빈칸에 들어갈 말을 쓰세요.",
+   "each": 4,
+   "items": [
+    {
+     "kind": "text",
+     "q": "<span class='sub'>관계대명사 which로 한 문장 만들기</span>The gene normally protects mitochondria. It is broken in rolling birds.<br>→ The gene ___ is broken in rolling birds.",
+     "from": "#046",
+     "answer": "which normally protects mitochondria",
+     "accept": [
+      "that normally protects mitochondria"
+     ],
+     "explain": "사물(The gene) + which + 동사 (that도 가능)"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>과거완료(had + p.p.)로 바꾸기</span>Few experts expected the war. Then it happened in February.<br>→ When the war happened in February, few experts ___ it.",
+     "from": "#047",
+     "answer": "had expected",
+     "accept": [],
+     "explain": "2월(과거)보다 앞선 예상 → had + p.p."
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>instead of를 써서 한 문장 만들기</span>Our team didn't drink at night. We went to a hotel buffet.<br>→ Our team went to a hotel buffet ___ at night.",
+     "from": "#048",
+     "answer": "instead of drinking",
+     "accept": [],
+     "explain": "instead of + 동명사(-ing): ~하는 대신에"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "기사 내용 O / X",
+   "guide": "맞으면 O, 틀리면 X",
+   "each": 1,
+   "items": [
+    {
+     "kind": "ox",
+     "q": "Roller pigeons learn their backflips by copying older birds.",
+     "from": "#046",
+     "answer": "X",
+     "explain": "저절로 함 — 유전자 결함이 원인으로 추정"
+    },
+    {
+     "kind": "ox",
+     "q": "The study suggests the backflipping trait appeared only once and then spread.",
+     "from": "#046",
+     "answer": "O",
+     "explain": "한 번 생긴 뒤 퍼짐"
+    },
+    {
+     "kind": "ox",
+     "q": "Other scientists have already reviewed and confirmed the study.",
+     "from": "#046",
+     "answer": "X",
+     "explain": "아직 예비 단계, 검토 전"
+    },
+    {
+     "kind": "ox",
+     "q": "At the start of 2026, major banks expected inflation to cool.",
+     "from": "#047",
+     "answer": "O",
+     "explain": "물가 둔화·금리 인하를 예상"
+    },
+    {
+     "kind": "ox",
+     "q": "Brent oil fell to about $60 a barrel by late April.",
+     "from": "#047",
+     "answer": "X",
+     "explain": "약 두 배인 120달러로 상승"
+    },
+    {
+     "kind": "ox",
+     "q": "The Federal Reserve raised interest rates twice instead of cutting them.",
+     "from": "#047",
+     "answer": "O",
+     "explain": "인하 대신 두 번 인상"
+    },
+    {
+     "kind": "ox",
+     "q": "Pub visits in the first half of 2026 fell 34 percent compared with 2023.",
+     "from": "#048",
+     "answer": "O",
+     "explain": "2023년 대비 34% 감소"
+    },
+    {
+     "kind": "ox",
+     "q": "The sociologist says alcohol itself is the real problem.",
+     "from": "#048",
+     "answer": "X",
+     "explain": "술이 아니라 퇴근 후 사회적 압박"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "한국어 → 영어",
+   "guide": "힌트 표현을 넣어 영작하고, 모범 답과 비교해 스스로 채점하세요.",
+   "each": 5,
+   "items": [
+    {
+     "kind": "self",
+     "q": "그 회사는 회식을 여는 대신 직원들에게 마사지를 제공했다.",
+     "hint": "힌트: instead of · host · offer",
+     "answer": "The company offered its workers massages instead of hosting a drinking party."
+    },
+    {
+     "kind": "self",
+     "q": "내가 그 뉴스를 들었을 때, 유가는 이미 급등했었다.",
+     "hint": "힌트: had + p.p. · surge",
+     "answer": "When I heard the news, oil prices had already surged."
+    }
+   ]
+  }
+ ]
+}
