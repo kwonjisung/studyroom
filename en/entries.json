@@ -29094,5 +29094,549 @@
     ]
    ]
   }
+ },
+ {
+  "no": "051",
+  "date_display": "2026. 12. 19",
+  "weekday": "토요일 · SAT",
+  "title": "UNICEF Turns 80 as Needs Grow and Funding Falls",
+  "title_ko": "유니세프 80주년, 도움이 필요한 아이는 늘고 지원금은 줄어",
+  "image": "img/2026-12-19.png",
+  "source": "PBS NewsHour (Amna Nawaz · World)",
+  "published_display": "2026년 12월 17일",
+  "url": "https://www.pbs.org/newshour/show/unicef-marks-80-years-as-childrens-needs-grow-and-aid-budgets-shrink",
+  "listen_url": "https://claude.ai/artifact/KowuZ7etgncTnpuZngJXUC#d20261219",
+  "passage": [
+   "This month, UNICEF, the United Nations Children's Fund, is marking its 80th <u>anniversary</u>. The agency <mark class=\"g1\">was created</mark> in December 1946 to <u>provide</u> food and medicine to children in countries <u>devastated</u> by World War II. Over time, its work has grown to include vaccines, clean water and schooling for children around the world.",
+   "This long effort has made a real difference. Working with many partners, UNICEF <mark class=\"g2\">has helped cut child deaths by 60 percent</mark> since 1990. However, the agency now faces a serious <u>shortage</u> of money. Last year, its <u>funding</u> from donor governments dropped by 23 percent, the largest fall on record.",
+   "At the same time, needs are <u>soaring</u>. More than 200 million children <mark class=\"g1\">are expected to need</mark> <u>humanitarian</u> aid next year. In an interview with PBS NewsHour, UNICEF chief Catherine Russell looked back on eight <u>decades</u> of work and the <u>urgent</u> problems that remain. The agency's goal has not changed: to <mark class=\"g2\">help every child survive and grow</mark>."
+  ],
+  "vocab": [
+   {
+    "word": "anniversary",
+    "ipa": "[æ̀nəvə́ːrsəri]",
+    "pos": "n.",
+    "meaning": "기념일, ~주년"
+   },
+   {
+    "word": "provide",
+    "ipa": "[prəváɪd]",
+    "pos": "v.",
+    "meaning": "제공하다, 주다"
+   },
+   {
+    "word": "devastated",
+    "ipa": "[dévəstèɪtɪd]",
+    "pos": "adj.",
+    "meaning": "황폐해진, 큰 피해를 입은"
+   },
+   {
+    "word": "shortage",
+    "ipa": "[ʃɔ́ːrtɪdʒ]",
+    "pos": "n.",
+    "meaning": "부족, 모자람"
+   },
+   {
+    "word": "funding",
+    "ipa": "[fʌ́ndɪŋ]",
+    "pos": "n.",
+    "meaning": "자금 지원, 지원금"
+   },
+   {
+    "word": "soar",
+    "ipa": "[sɔːr]",
+    "pos": "v.",
+    "meaning": "급증하다, 치솟다"
+   },
+   {
+    "word": "humanitarian",
+    "ipa": "[hjuːmæ̀nətέəriən]",
+    "pos": "adj.",
+    "meaning": "인도주의적인"
+   },
+   {
+    "word": "decade",
+    "ipa": "[dékeɪd]",
+    "pos": "n.",
+    "meaning": "10년"
+   },
+   {
+    "word": "urgent",
+    "ipa": "[ə́ːrdʒənt]",
+    "pos": "adj.",
+    "meaning": "긴급한, 시급한"
+   }
+  ],
+  "grammar": [
+   {
+    "name": "수동태 (be + p.p.)",
+    "explain": "주어가 동작을 '받는' 쪽일 때 '~되다, ~받다'로 씁니다. be expected to + 동사원형은 '~할 것으로 예상된다'는 뜻으로 뉴스에 자주 나옵니다.",
+    "examples": [
+     {
+      "en": "The old library <mark class=\"g1\">was built</mark> in 1950.",
+      "ko": "그 오래된 도서관은 1950년에 지어졌다."
+     },
+     {
+      "en": "Heavy snow <mark class=\"g1\">is expected to fall</mark> tonight.",
+      "ko": "오늘 밤 폭설이 내릴 것으로 예상된다."
+     }
+    ]
+   },
+   {
+    "name": "help + (목적어) + 동사원형",
+    "explain": "'(~가) …하도록 돕다'. help 뒤에는 to 없이 동사원형을 바로 쓸 수 있어요(help cut). 목적어를 넣어 help children grow처럼도 씁니다.",
+    "examples": [
+     {
+      "en": "Regular exercise <mark class=\"g2\">helps you sleep better</mark>.",
+      "ko": "규칙적인 운동은 잠을 더 잘 자도록 도와준다."
+     },
+     {
+      "en": "The new app <mark class=\"g2\">helped students learn</mark> faster.",
+      "ko": "새 앱은 학생들이 더 빨리 배우도록 도왔다."
+     }
+    ]
+   }
+  ],
+  "translation_marked": [
+   "이번 달, 유엔아동기금 유니세프가 창립 80<u>주년</u>을 맞는다. 이 기구는 제2차 세계대전으로 <u>황폐해진</u> 나라의 아이들에게 식량과 의약품을 <u>제공하기</u> 위해 1946년 12월에 <mark class=\"g1\">만들어졌다</mark>. 시간이 흐르면서 그 활동은 전 세계 아이들을 위한 백신, 깨끗한 물, 학교 교육까지 넓어졌다.",
+   "이 오랜 노력은 실제로 큰 변화를 만들어 냈다. 유니세프는 여러 협력 기관과 함께 1990년 이후 <mark class=\"g2\">아동 사망을 60퍼센트 줄이는 데 기여했다</mark>. 그러나 이 기구는 지금 심각한 자금 <u>부족</u>에 직면해 있다. 지난해 공여국 정부들로부터 받은 <u>지원금</u>이 23퍼센트 줄었는데, 이는 기록상 가장 큰 감소 폭이다.",
+   "동시에 도움의 수요는 <u>급증하고</u> 있다. 내년에는 2억 명이 넘는 아이들에게 <mark class=\"g1\"><u>인도주의적</u> 지원이 필요할 것으로 예상된다</mark>. 유니세프의 캐서린 러셀 총재는 PBS 뉴스아워와의 인터뷰에서 <u>80년</u>에 걸친 활동과 아직 남아 있는 <u>시급한</u> 문제들을 돌아보았다. 이 기구의 목표는 변하지 않았다. <mark class=\"g2\">모든 아이가 살아남아 자라도록 돕는</mark> 것이다."
+  ],
+  "workbook": {
+   "cloze": {
+    "bank": [
+     "soaring",
+     "funding",
+     "anniversary",
+     "urgent",
+     "humanitarian",
+     "provide",
+     "shortage"
+    ],
+    "items": [
+     "UNICEF is marking its 80th ___ this month.",
+     "It was created to ___ food and medicine to children after the war.",
+     "The agency now faces a serious ___ of money.",
+     "Last year, its ___ from donor governments dropped by 23 percent.",
+     "More than 200 million children will need ___ aid next year."
+    ],
+    "answers": [
+     "anniversary",
+     "provide",
+     "shortage",
+     "funding",
+     "humanitarian"
+    ]
+   },
+   "transform": [
+    {
+     "g": 1,
+     "task": "수동태로 바꾸기",
+     "given": "The United Nations created UNICEF in 1946.",
+     "template": "UNICEF ___ by the United Nations in 1946.",
+     "answer": "was created"
+    },
+    {
+     "g": 2,
+     "task": "help + 목적어 + 동사원형으로 바꾸기",
+     "given": "Thanks to clean water, children stay healthy.",
+     "template": "Clean water ___ healthy.",
+     "answer": "helps children stay"
+    }
+   ],
+   "ko2en": [
+    {
+     "ko": "유니세프는 1946년에 만들어졌다.",
+     "hint": "was created",
+     "answer": "UNICEF was created in 1946."
+    },
+    {
+     "ko": "백신은 아이들이 살아남도록 돕는다.",
+     "hint": "help children survive",
+     "answer": "Vaccines help children survive."
+    }
+   ]
+  },
+  "translation": [
+   "이번 달, 유엔아동기금 유니세프가 창립 80주년을 맞는다. 이 기구는 제2차 세계대전으로 황폐해진 나라의 아이들에게 식량과 의약품을 제공하기 위해 1946년 12월에 만들어졌다. 시간이 흐르면서 그 활동은 전 세계 아이들을 위한 백신, 깨끗한 물, 학교 교육까지 넓어졌다.",
+   "이 오랜 노력은 실제로 큰 변화를 만들어 냈다. 유니세프는 여러 협력 기관과 함께 1990년 이후 아동 사망을 60퍼센트 줄이는 데 기여했다. 그러나 이 기구는 지금 심각한 자금 부족에 직면해 있다. 지난해 공여국 정부들로부터 받은 지원금이 23퍼센트 줄었는데, 이는 기록상 가장 큰 감소 폭이다.",
+   "동시에 도움의 수요는 급증하고 있다. 내년에는 2억 명이 넘는 아이들에게 인도주의적 지원이 필요할 것으로 예상된다. 유니세프의 캐서린 러셀 총재는 PBS 뉴스아워와의 인터뷰에서 80년에 걸친 활동과 아직 남아 있는 시급한 문제들을 돌아보았다. 이 기구의 목표는 변하지 않았다. 모든 아이가 살아남아 자라도록 돕는 것이다."
+  ],
+  "date": "2026-12-19",
+  "pdf": "pdf/2026-12-19.pdf",
+  "mp3": "audio/2026-12-19.mp3",
+  "mp3_normal_at": "1:43",
+  "mp3_marks": {
+   "slow": [
+    [
+     6.47,
+     38.26
+    ],
+    [
+     39.22,
+     68.3
+    ],
+    [
+     69.26,
+     99.92
+    ]
+   ],
+   "normal": [
+    [
+     107.64,
+     131.05
+    ],
+    [
+     131.61,
+     152.97
+    ],
+    [
+     153.53,
+     175.99
+    ]
+   ],
+   "title": [
+    [
+     0.28,
+     5.41
+    ],
+    [
+     102.88,
+     106.58
+    ]
+   ]
+  },
+  "mp3_words": {
+   "slow": [
+    [
+     6.59,
+     7.06,
+     7.86,
+     8.75,
+     9.13,
+     9.76,
+     10.48,
+     11.37,
+     12.09,
+     12.38,
+     13.1,
+     13.48,
+     13.95,
+     15.96,
+     16.37,
+     17.06,
+     17.47,
+     18.25,
+     18.57,
+     19.44,
+     19.94,
+     20.26,
+     21.04,
+     21.54,
+     21.95,
+     22.82,
+     23.14,
+     24.01,
+     24.33,
+     25.29,
+     26.34,
+     26.66,
+     27.25,
+     27.66,
+     29.0,
+     29.41,
+     30.06,
+     30.41,
+     30.82,
+     31.17,
+     31.66,
+     31.93,
+     32.58,
+     33.53,
+     34.02,
+     34.52,
+     34.86,
+     35.66,
+     36.01,
+     36.73,
+     37.3,
+     37.64
+    ],
+    [
+     39.34,
+     39.72,
+     40.11,
+     40.63,
+     40.94,
+     41.33,
+     41.5,
+     41.88,
+     43.42,
+     44.2,
+     44.7,
+     45.21,
+     46.35,
+     47.04,
+     47.45,
+     48.14,
+     48.55,
+     49.15,
+     49.84,
+     50.16,
+     50.48,
+     51.26,
+     51.86,
+     53.17,
+     54.12,
+     54.49,
+     55.1,
+     55.47,
+     56.01,
+     56.21,
+     56.91,
+     57.69,
+     57.98,
+     59.5,
+     59.94,
+     60.62,
+     60.98,
+     61.67,
+     62.11,
+     62.63,
+     63.64,
+     64.32,
+     64.6,
+     64.88,
+     65.81,
+     66.17,
+     66.85,
+     67.3,
+     67.58
+    ],
+    [
+     69.38,
+     69.64,
+     69.97,
+     70.37,
+     70.99,
+     71.47,
+     71.8,
+     73.14,
+     73.57,
+     74.0,
+     74.35,
+     75.01,
+     75.75,
+     76.1,
+     76.84,
+     77.11,
+     77.54,
+     78.59,
+     78.94,
+     79.37,
+     80.72,
+     80.98,
+     81.25,
+     82.04,
+     82.45,
+     82.79,
+     83.73,
+     84.29,
+     84.78,
+     85.57,
+     86.21,
+     86.77,
+     87.18,
+     87.45,
+     87.93,
+     88.57,
+     88.84,
+     89.25,
+     89.59,
+     89.93,
+     90.49,
+     91.2,
+     91.62,
+     93.05,
+     93.43,
+     94.15,
+     94.62,
+     95.0,
+     95.38,
+     96.36,
+     96.66,
+     97.13,
+     97.68,
+     98.23,
+     98.95,
+     99.33
+    ]
+   ],
+   "normal": [
+    [
+     107.76,
+     108.1,
+     108.7,
+     109.35,
+     109.63,
+     110.1,
+     110.63,
+     111.28,
+     111.81,
+     112.03,
+     112.56,
+     112.84,
+     113.18,
+     114.72,
+     115.01,
+     115.51,
+     115.8,
+     116.36,
+     116.59,
+     117.22,
+     117.58,
+     117.81,
+     118.37,
+     118.73,
+     119.03,
+     119.65,
+     119.88,
+     120.51,
+     120.74,
+     121.43,
+     122.19,
+     122.42,
+     122.85,
+     123.14,
+     124.17,
+     124.48,
+     124.96,
+     125.21,
+     125.52,
+     125.77,
+     126.14,
+     126.34,
+     126.82,
+     127.52,
+     127.89,
+     128.25,
+     128.51,
+     129.1,
+     129.35,
+     129.89,
+     130.31,
+     130.56
+    ],
+    [
+     131.73,
+     132.01,
+     132.3,
+     132.68,
+     132.92,
+     133.2,
+     133.33,
+     133.61,
+     134.78,
+     135.34,
+     135.71,
+     136.07,
+     136.9,
+     137.4,
+     137.7,
+     138.19,
+     138.49,
+     138.92,
+     139.42,
+     139.65,
+     139.88,
+     140.45,
+     140.88,
+     141.88,
+     142.56,
+     142.82,
+     143.27,
+     143.53,
+     143.92,
+     144.06,
+     144.56,
+     145.13,
+     145.33,
+     146.46,
+     146.78,
+     147.28,
+     147.55,
+     148.05,
+     148.38,
+     148.76,
+     149.5,
+     150.01,
+     150.22,
+     150.42,
+     151.1,
+     151.37,
+     151.87,
+     152.2,
+     152.41
+    ],
+    [
+     153.65,
+     153.83,
+     154.07,
+     154.36,
+     154.81,
+     155.15,
+     155.38,
+     156.38,
+     156.69,
+     157.0,
+     157.26,
+     157.74,
+     158.28,
+     158.54,
+     159.08,
+     159.28,
+     159.59,
+     160.36,
+     160.62,
+     160.93,
+     161.99,
+     162.18,
+     162.37,
+     162.95,
+     163.25,
+     163.5,
+     164.18,
+     164.59,
+     164.95,
+     165.52,
+     165.99,
+     166.4,
+     166.7,
+     166.89,
+     167.24,
+     167.71,
+     167.9,
+     168.2,
+     168.45,
+     168.69,
+     169.1,
+     169.62,
+     169.93,
+     171.03,
+     171.31,
+     171.82,
+     172.16,
+     172.43,
+     172.71,
+     173.41,
+     173.62,
+     173.95,
+     174.35,
+     174.74,
+     175.26,
+     175.54
+    ]
+   ]
+  }
  }
 ]
