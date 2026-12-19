@@ -1,0 +1,518 @@
+{
+ "lang": "en",
+ "date": "2026-12-20",
+ "no": "T15",
+ "title": "영어 복습 테스트 T15",
+ "pass": 80,
+ "sections": [
+  {
+   "id": "A",
+   "title": "단어 뜻 고르기",
+   "guide": "영어 단어의 뜻을 고르세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "<b>schooner</b>",
+     "from": "#049",
+     "choices": [
+      "똑바로 (선 채로)",
+      "부족, 모자람",
+      "(버려질 것을) 건져 내다, 구해 내다",
+      "스쿠너(돛대가 두 개 이상인 범선)"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>remarkably</b>",
+     "from": "#049",
+     "choices": [
+      "(건물·다리의) 기초, 토대",
+      "놀라울 만큼, 현저히",
+      "잘 자라다, 번성하다",
+      "침식, 깎여 나감"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>upright</b>",
+     "from": "#049",
+     "choices": [
+      "스쿠너(돛대가 두 개 이상인 범선)",
+      "똑바로 (선 채로)",
+      "부족, 모자람",
+      "(건물·다리의) 기초, 토대"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>salvage</b>",
+     "from": "#050",
+     "choices": [
+      "놀라울 만큼, 현저히",
+      "인도주의적인",
+      "(버려질 것을) 건져 내다, 구해 내다",
+      "잘 자라다, 번성하다"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>erosion</b>",
+     "from": "#050",
+     "choices": [
+      "침식, 깎여 나감",
+      "(건물·다리의) 기초, 토대",
+      "(버려질 것을) 건져 내다, 구해 내다",
+      "놀라울 만큼, 현저히"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>thrive</b>",
+     "from": "#050",
+     "choices": [
+      "부족, 모자람",
+      "똑바로 (선 채로)",
+      "스쿠너(돛대가 두 개 이상인 범선)",
+      "잘 자라다, 번성하다"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>foundation</b>",
+     "from": "#050",
+     "choices": [
+      "(건물·다리의) 기초, 토대",
+      "인도주의적인",
+      "똑바로 (선 채로)",
+      "스쿠너(돛대가 두 개 이상인 범선)"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>devastated</b>",
+     "from": "#051",
+     "choices": [
+      "놀라울 만큼, 현저히",
+      "잘 자라다, 번성하다",
+      "(버려질 것을) 건져 내다, 구해 내다",
+      "황폐해진, 큰 피해를 입은"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>humanitarian</b>",
+     "from": "#051",
+     "choices": [
+      "스쿠너(돛대가 두 개 이상인 범선)",
+      "인도주의적인",
+      "황폐해진, 큰 피해를 입은",
+      "(버려질 것을) 건져 내다, 구해 내다"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>shortage</b>",
+     "from": "#051",
+     "choices": [
+      "부족, 모자람",
+      "똑바로 (선 채로)",
+      "황폐해진, 큰 피해를 입은",
+      "인도주의적인"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "단어 쓰기",
+   "guide": "한국어 뜻에 맞는 영어 단어를 쓰세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "text",
+     "q": "사라지다, 자취를 감추다",
+     "hint": "v… (6글자)",
+     "from": "#049",
+     "answer": "vanish"
+    },
+    {
+     "kind": "text",
+     "q": "(사고 등에서) 살아남다",
+     "hint": "s… (7글자)",
+     "from": "#049",
+     "answer": "survive"
+    },
+    {
+     "kind": "text",
+     "q": "확인하다",
+     "hint": "c… (7글자)",
+     "from": "#049",
+     "answer": "confirm"
+    },
+    {
+     "kind": "text",
+     "q": "음파 탐지기",
+     "hint": "s… (5글자)",
+     "from": "#049",
+     "answer": "sonar"
+    },
+    {
+     "kind": "text",
+     "q": "늘리다, 북돋우다",
+     "hint": "b… (5글자)",
+     "from": "#050",
+     "answer": "boost"
+    },
+    {
+     "kind": "text",
+     "q": "교각, (다리를 받치는) 기둥",
+     "hint": "p… (5글자)",
+     "from": "#050",
+     "answer": "pylon"
+    },
+    {
+     "kind": "text",
+     "q": "시범 운영, 시험",
+     "hint": "t… (5글자)",
+     "from": "#050",
+     "answer": "trial"
+    },
+    {
+     "kind": "text",
+     "q": "기념일, ~주년",
+     "hint": "a… (11글자)",
+     "from": "#051",
+     "answer": "anniversary"
+    },
+    {
+     "kind": "text",
+     "q": "10년",
+     "hint": "d… (6글자)",
+     "from": "#051",
+     "answer": "decade"
+    },
+    {
+     "kind": "text",
+     "q": "긴급한, 시급한",
+     "hint": "u… (6글자)",
+     "from": "#051",
+     "answer": "urgent"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "빈칸 채우기",
+   "guide": "보기에서 알맞은 단어를 고르세요. (남는 단어 있음)",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "The ship was loaded with more than 2,000 ___ of black powder when the storm hit.",
+     "from": "#049",
+     "choices": [
+      "monitored",
+      "kegs",
+      "provide",
+      "soaring",
+      "rescued",
+      "upright",
+      "funding",
+      "fragmented"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "The captain and a young crewman were ___ by a passing steamboat.",
+     "from": "#049",
+     "choices": [
+      "monitored",
+      "kegs",
+      "provide",
+      "soaring",
+      "rescued",
+      "upright",
+      "funding",
+      "fragmented"
+     ],
+     "answer": 4
+    },
+    {
+     "kind": "choice",
+     "q": "Each large sponge was ___ into small pieces before going onto a reef mat.",
+     "from": "#050",
+     "choices": [
+      "monitored",
+      "kegs",
+      "provide",
+      "soaring",
+      "rescued",
+      "upright",
+      "funding",
+      "fragmented"
+     ],
+     "answer": 7
+    },
+    {
+     "kind": "choice",
+     "q": "The sponges will be closely ___ for the next 12 months.",
+     "from": "#050",
+     "choices": [
+      "monitored",
+      "kegs",
+      "provide",
+      "soaring",
+      "rescued",
+      "upright",
+      "funding",
+      "fragmented"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "UNICEF's ___ from donor governments fell by 23 percent last year.",
+     "from": "#051",
+     "choices": [
+      "monitored",
+      "kegs",
+      "provide",
+      "soaring",
+      "rescued",
+      "upright",
+      "funding",
+      "fragmented"
+     ],
+     "answer": 6
+    },
+    {
+     "kind": "choice",
+     "q": "With needs ___, more than 200 million children will need help next year.",
+     "from": "#051",
+     "choices": [
+      "monitored",
+      "kegs",
+      "provide",
+      "soaring",
+      "rescued",
+      "upright",
+      "funding",
+      "fragmented"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "문법 고르기",
+   "guide": "빈칸에 알맞은 것을 고르세요.",
+   "each": 3,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "___ the wreck is very old, it is in good condition.",
+     "from": "#049",
+     "choices": [
+      "Although",
+      "Despite",
+      "Because of",
+      "So"
+     ],
+     "answer": 0,
+     "explain": "뒤에 '주어+동사'가 오고 '~지만'의 뜻 → Although (despite·because of 뒤엔 명사)"
+    },
+    {
+     "kind": "choice",
+     "q": "The Tom Boy ___ black powder to mines around the lake.",
+     "from": "#049",
+     "choices": [
+      "used to carrying",
+      "uses to carry",
+      "use to carried",
+      "used to carry"
+     ],
+     "answer": 3,
+     "explain": "과거의 습관 used to + 동사원형"
+    },
+    {
+     "kind": "choice",
+     "q": "The sponges ___ to a local college in large tanks.",
+     "from": "#050",
+     "choices": [
+      "carried",
+      "were carried",
+      "was carried",
+      "are carry"
+     ],
+     "answer": 1,
+     "explain": "해면이 '옮겨진' 것, 복수 주어 → 과거 수동태 were + p.p."
+    },
+    {
+     "kind": "choice",
+     "q": "Students looked after the sponges ___ them alive.",
+     "from": "#050",
+     "choices": [
+      "keep",
+      "kept",
+      "for keep",
+      "to keep"
+     ],
+     "answer": 3,
+     "explain": "목적(~하기 위해) → to + 동사원형"
+    },
+    {
+     "kind": "choice",
+     "q": "More than 200 million children ___ to need aid next year.",
+     "from": "#051",
+     "choices": [
+      "expects",
+      "expecting",
+      "are expected",
+      "is expected"
+     ],
+     "answer": 2,
+     "explain": "복수 주어 + be expected to (~할 것으로 예상된다)"
+    },
+    {
+     "kind": "choice",
+     "q": "Clean water helps children ___ healthy.",
+     "from": "#051",
+     "choices": [
+      "stay",
+      "staying",
+      "stays",
+      "stayed"
+     ],
+     "answer": 0,
+     "explain": "help + 목적어 + 동사원형 (to 없이)"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "문법 바꿔 쓰기",
+   "guide": "빈칸에 들어갈 말을 쓰세요.",
+   "each": 4,
+   "items": [
+    {
+     "kind": "text",
+     "q": "<span class='sub'>used to를 써서 바꾸기</span>In the past, there were many mines around the lake. Now there aren't.<br>→ There ___ many mines around the lake.",
+     "from": "#049",
+     "answer": "used to be",
+     "explain": "예전엔 있었지만 지금은 없음 → There used to be"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>과거 수동태로 바꾸기</span>Workers fragmented the sponges into small pieces.<br>→ The sponges ___ into small pieces.",
+     "from": "#050",
+     "answer": "were fragmented",
+     "explain": "복수 주어 + were + p.p."
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>help + 목적어 + 동사원형으로 바꾸기</span>Because of the food, many children survived the war.<br>→ The food ___ the war.",
+     "from": "#051",
+     "answer": "helped many children survive",
+     "explain": "과거 helped + 목적어 + 동사원형(survive)"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "기사 내용 O / X",
+   "guide": "맞으면 O, 틀리면 X",
+   "each": 1,
+   "items": [
+    {
+     "kind": "ox",
+     "q": "The team was looking for the Tom Boy when its sonar found the ship.",
+     "from": "#049",
+     "answer": "X",
+     "explain": "실종된 공군 제트기를 찾던 중"
+    },
+    {
+     "kind": "ox",
+     "q": "Captain Daniels and his crewman both escaped the sinking ship.",
+     "from": "#049",
+     "answer": "O",
+     "explain": "작은 보트로 탈출, 증기선에 구조"
+    },
+    {
+     "kind": "ox",
+     "q": "The wreck was found lying on its side with broken masts.",
+     "from": "#049",
+     "answer": "X",
+     "explain": "똑바로 서 있고 두 돛대도 서 있음"
+    },
+    {
+     "kind": "ox",
+     "q": "The old Fremantle Traffic Bridge stood for 86 years.",
+     "from": "#050",
+     "answer": "O",
+     "explain": "86년 동안 서 있었음"
+    },
+    {
+     "kind": "ox",
+     "q": "The sponges were taken to a local college before going back into the river.",
+     "from": "#050",
+     "answer": "O",
+     "explain": "수조에 담아 대학으로 옮김"
+    },
+    {
+     "kind": "ox",
+     "q": "The sponges will be watched for the next five years.",
+     "from": "#050",
+     "answer": "X",
+     "explain": "5년이 아니라 12개월"
+    },
+    {
+     "kind": "ox",
+     "q": "UNICEF was created in December 1946.",
+     "from": "#051",
+     "answer": "O",
+     "explain": "1946년 12월 창설"
+    },
+    {
+     "kind": "ox",
+     "q": "Last year, UNICEF's funding from donor governments rose by 23 percent.",
+     "from": "#051",
+     "answer": "X",
+     "explain": "늘어난 게 아니라 23% 줄어듦"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "한국어 → 영어",
+   "guide": "힌트 표현을 넣어 영작하고, 모범 답과 비교해 스스로 채점하세요.",
+   "each": 5,
+   "items": [
+    {
+     "kind": "self",
+     "q": "그 다리는 비록 낡았지만, 여전히 튼튼하다.",
+     "hint": "힌트: Although · still",
+     "answer": "Although the bridge is old, it is still strong."
+    },
+    {
+     "kind": "self",
+     "q": "그 해면들은 다리를 보호하기 위해 강바닥에 놓였다.",
+     "hint": "힌트: were placed · to protect",
+     "answer": "The sponges were placed on the riverbed to protect the bridge."
+    }
+   ]
+  }
+ ]
+}

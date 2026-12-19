@@ -185,5 +185,18 @@
   ],
   "pdf": "tests/2026-12-17.pdf",
   "quiz": "tests/2026-12-17.quiz.json"
+ },
+ {
+  "date": "2026-12-20",
+  "no": "T15",
+  "range_start": "2026-12-17",
+  "range_end": "2026-12-19",
+  "covers": [
+   "049",
+   "050",
+   "051"
+  ],
+  "pdf": "tests/2026-12-20.pdf",
+  "quiz": "tests/2026-12-20.quiz.json"
  }
 ]
