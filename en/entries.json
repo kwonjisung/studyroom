@@ -30774,5 +30774,573 @@
     ]
    ]
   }
+ },
+ {
+  "no": "054",
+  "date_display": "2026. 12. 23",
+  "weekday": "수요일 · WED",
+  "title": "NASA's Mars Odyssey Sends Its Final Images After 25 Years",
+  "title_ko": "NASA 화성 오디세이, 25년 임무 끝에 마지막 사진을 보내다",
+  "source": "CBS News (Kerry Breen · Space)",
+  "published_display": "2026년 12월 22일",
+  "url": "https://www.cbsnews.com/news/odyssey-mars-final-images-mission-gale-crater-mount-sharp/",
+  "listen_url": "https://claude.ai/artifact/KowuZ7etgncTnpuZngJXUC#d20261223",
+  "passage": [
+   "NASA has shared the final images from its Mars Odyssey <u>orbiter</u>, <mark class=\"g1\">which ran out of fuel earlier this month</mark>. The pictures show sand <u>dunes</u> and land covered with craters near Gale Crater, <mark class=\"g1\">where NASA's Curiosity rover is exploring</mark>.",
+   "The images were taken by a special camera that <u>detects</u> heat as well as visible light. Because rocks, sand and dust <u>release</u> heat at different rates, scientists can use these pictures to learn what the surface is made of. Engineers also found a <u>clever</u> way to flip the spacecraft <mark class=\"g2\">so that the camera could view the Martian <u>horizon</u></mark> and study its clouds.",
+   "Launched in April 2001, Odyssey completed 110,816 <u>orbits</u> and captured about 1.5 million images. Its maps helped scientists choose landing sites <mark class=\"g2\">so that later missions could touch down safely</mark>. On December 6, engineers saw that its <u>propellant</u> was nearly gone, and they sent a final command the next day. The 25-year mission is the longest ever at Mars, and the quiet spacecraft will <u>remain</u> in orbit around the planet."
+  ],
+  "vocab": [
+   {
+    "word": "orbiter",
+    "ipa": "[ɔ́ːrbɪtər]",
+    "pos": "n.",
+    "meaning": "궤도선(행성 주위를 도는 탐사선)"
+   },
+   {
+    "word": "dune",
+    "ipa": "[djuːn]",
+    "pos": "n.",
+    "meaning": "모래 언덕, 사구"
+   },
+   {
+    "word": "detect",
+    "ipa": "[dɪtékt]",
+    "pos": "v.",
+    "meaning": "감지하다, 찾아내다"
+   },
+   {
+    "word": "release",
+    "ipa": "[rɪlíːs]",
+    "pos": "v.",
+    "meaning": "(열·빛을) 내보내다, 방출하다"
+   },
+   {
+    "word": "clever",
+    "ipa": "[klévər]",
+    "pos": "adj.",
+    "meaning": "기발한, 영리한"
+   },
+   {
+    "word": "horizon",
+    "ipa": "[həráɪzn]",
+    "pos": "n.",
+    "meaning": "지평선, 수평선"
+   },
+   {
+    "word": "orbit",
+    "ipa": "[ɔ́ːrbɪt]",
+    "pos": "n.",
+    "meaning": "궤도, (궤도) 한 바퀴"
+   },
+   {
+    "word": "propellant",
+    "ipa": "[prəpélənt]",
+    "pos": "n.",
+    "meaning": "추진제(로켓·우주선의 연료)"
+   },
+   {
+    "word": "remain",
+    "ipa": "[rɪméɪn]",
+    "pos": "v.",
+    "meaning": "남아 있다, 계속 ~이다"
+   }
+  ],
+  "grammar": [
+   {
+    "name": "관계사의 계속적 용법 (, which / , where)",
+    "explain": "콤마 뒤의 which·where가 앞 명사를 덧붙여 설명합니다. which는 사물, where는 장소를 받으며 '그런데 그것은 / 그곳에서는'처럼 풀어 읽습니다.",
+    "examples": [
+     {
+      "en": "We visited the old museum, <mark class=\"g1\">which opened in 1901</mark>.",
+      "ko": "우리는 그 오래된 박물관을 방문했는데, 그곳은 1901년에 문을 열었다."
+     },
+     {
+      "en": "She moved to Busan, <mark class=\"g1\">where her parents live</mark>.",
+      "ko": "그녀는 부산으로 이사했는데, 그곳에 부모님이 사신다."
+     }
+    ]
+   },
+   {
+    "name": "so that + 주어 + can/could (목적)",
+    "explain": "'~가 …할 수 있도록'이라는 목적을 나타냅니다. 과거 이야기에서는 can 대신 could를 씁니다.",
+    "examples": [
+     {
+      "en": "Please speak slowly <mark class=\"g2\">so that everyone can follow</mark>.",
+      "ko": "모두가 따라올 수 있도록 천천히 말해 주세요."
+     },
+     {
+      "en": "He left early <mark class=\"g2\">so that he could catch the first train</mark>.",
+      "ko": "그는 첫 기차를 탈 수 있도록 일찍 출발했다."
+     }
+    ]
+   }
+  ],
+  "translation_marked": [
+   "NASA가 화성 탐사선 오디세이 <u>궤도선</u>의 마지막 사진들을 공개했는데, <mark class=\"g1\">이 궤도선은 이달 초 연료가 바닥났다</mark>. 사진에는 <mark class=\"g1\">NASA의 큐리오시티 탐사차가 탐사 중인</mark> 게일 크레이터 근처의 <u>모래 언덕</u>과 크레이터로 뒤덮인 땅이 담겼다.",
+   "이 사진들은 가시광선뿐 아니라 열도 <u>감지하는</u> 특수 카메라로 촬영되었다. 암석과 모래, 먼지는 저마다 다른 속도로 열을 <u>내보내기</u> 때문에, 과학자들은 이 사진으로 표면이 무엇으로 이루어졌는지 알아낼 수 있다. 엔지니어들은 또한 <mark class=\"g2\">카메라가 화성의 <u>지평선</u>을 볼 수 있도록</mark> 우주선을 뒤집어 그곳의 구름을 연구하는 <u>기발한</u> 방법을 찾아냈다.",
+   "2001년 4월에 발사된 오디세이는 11만 816바퀴 <u>궤도</u>를 돌며 약 150만 장의 사진을 찍었다. 오디세이의 지도는 <mark class=\"g2\">이후 탐사선들이 안전하게 착륙할 수 있도록</mark> 과학자들이 착륙 지점을 고르는 데 도움을 주었다. 12월 6일, 엔지니어들은 <u>추진제</u>가 거의 바닥난 것을 확인하고 다음 날 마지막 명령을 보냈다. 25년에 걸친 이 임무는 화성에서 진행된 것 중 가장 긴 임무이며, 조용해진 우주선은 앞으로도 화성 궤도에 <u>남아 있을</u> 것이다."
+  ],
+  "workbook": {
+   "cloze": {
+    "bank": [
+     "remain",
+     "dunes",
+     "propellant",
+     "orbiter",
+     "clever",
+     "horizon",
+     "detects"
+    ],
+    "items": [
+     "NASA shared the final images from its Mars Odyssey ___.",
+     "The pictures show sand ___ near Gale Crater.",
+     "The special camera ___ heat as well as visible light.",
+     "Engineers flipped the spacecraft so the camera could view the ___.",
+     "Engineers saw that Odyssey's ___ was nearly gone."
+    ],
+    "answers": [
+     "orbiter",
+     "dunes",
+     "detects",
+     "horizon",
+     "propellant"
+    ]
+   },
+   "transform": [
+    {
+     "g": 1,
+     "task": "계속적 용법의 which로 한 문장 만들기",
+     "given": "Odyssey ran out of fuel. It worked for 25 years.",
+     "template": "Odyssey, ___ for 25 years, ran out of fuel.",
+     "answer": "which worked"
+    },
+    {
+     "g": 2,
+     "task": "so that ~ could로 목적을 나타내기",
+     "given": "Engineers flipped the spacecraft. The camera could view the horizon.",
+     "template": "Engineers flipped the spacecraft ___ view the horizon.",
+     "answer": "so that the camera could"
+    }
+   ],
+   "ko2en": [
+    {
+     "ko": "그 카메라는 열을 감지할 수 있다.",
+     "hint": "detect",
+     "answer": "The camera can detect heat."
+    },
+    {
+     "ko": "우리는 지평선을 볼 수 있도록 언덕에 올라갔다.",
+     "hint": "so that ... could",
+     "answer": "We climbed the hill so that we could see the horizon."
+    }
+   ]
+  },
+  "image": "img/2026-12-23.png",
+  "translation": [
+   "NASA가 화성 탐사선 오디세이 궤도선의 마지막 사진들을 공개했는데, 이 궤도선은 이달 초 연료가 바닥났다. 사진에는 NASA의 큐리오시티 탐사차가 탐사 중인 게일 크레이터 근처의 모래 언덕과 크레이터로 뒤덮인 땅이 담겼다.",
+   "이 사진들은 가시광선뿐 아니라 열도 감지하는 특수 카메라로 촬영되었다. 암석과 모래, 먼지는 저마다 다른 속도로 열을 내보내기 때문에, 과학자들은 이 사진으로 표면이 무엇으로 이루어졌는지 알아낼 수 있다. 엔지니어들은 또한 카메라가 화성의 지평선을 볼 수 있도록 우주선을 뒤집어 그곳의 구름을 연구하는 기발한 방법을 찾아냈다.",
+   "2001년 4월에 발사된 오디세이는 11만 816바퀴 궤도를 돌며 약 150만 장의 사진을 찍었다. 오디세이의 지도는 이후 탐사선들이 안전하게 착륙할 수 있도록 과학자들이 착륙 지점을 고르는 데 도움을 주었다. 12월 6일, 엔지니어들은 추진제가 거의 바닥난 것을 확인하고 다음 날 마지막 명령을 보냈다. 25년에 걸친 이 임무는 화성에서 진행된 것 중 가장 긴 임무이며, 조용해진 우주선은 앞으로도 화성 궤도에 남아 있을 것이다."
+  ],
+  "date": "2026-12-23",
+  "pdf": "pdf/2026-12-23.pdf",
+  "mp3": "audio/2026-12-23.mp3",
+  "mp3_normal_at": "1:47",
+  "mp3_marks": {
+   "slow": [
+    [
+     8.34,
+     29.19
+    ],
+    [
+     30.15,
+     60.45
+    ],
+    [
+     61.41,
+     104.8
+    ]
+   ],
+   "normal": [
+    [
+     114.01,
+     129.42
+    ],
+    [
+     129.98,
+     152.3
+    ],
+    [
+     152.86,
+     185.11
+    ]
+   ],
+   "title": [
+    [
+     0.28,
+     7.28
+    ],
+    [
+     107.76,
+     112.95
+    ]
+   ]
+  },
+  "mp3_words": {
+   "slow": [
+    [
+     8.46,
+     8.88,
+     9.23,
+     9.81,
+     10.16,
+     10.66,
+     11.24,
+     11.66,
+     12.01,
+     12.43,
+     13.09,
+     13.98,
+     14.48,
+     14.82,
+     15.17,
+     15.44,
+     15.87,
+     16.52,
+     16.95,
+     18.38,
+     18.75,
+     19.54,
+     19.99,
+     20.44,
+     20.98,
+     21.35,
+     21.81,
+     22.51,
+     22.96,
+     23.66,
+     24.12,
+     24.57,
+     25.44,
+     25.97,
+     26.51,
+     27.38,
+     27.91,
+     28.2
+    ],
+    [
+     30.27,
+     30.6,
+     31.14,
+     31.54,
+     32.01,
+     32.26,
+     32.44,
+     33.06,
+     33.6,
+     34.0,
+     34.61,
+     35.01,
+     35.26,
+     35.66,
+     35.92,
+     36.53,
+     37.84,
+     38.48,
+     39.19,
+     39.61,
+     39.95,
+     40.36,
+     41.01,
+     41.42,
+     41.68,
+     42.48,
+     43.19,
+     44.06,
+     44.4,
+     44.74,
+     45.23,
+     45.95,
+     46.21,
+     46.7,
+     47.12,
+     47.46,
+     48.1,
+     48.36,
+     48.78,
+     49.98,
+     50.76,
+     51.17,
+     51.65,
+     51.84,
+     52.39,
+     52.73,
+     52.99,
+     53.39,
+     53.73,
+     54.58,
+     54.84,
+     55.25,
+     55.58,
+     56.14,
+     56.62,
+     57.03,
+     57.36,
+     57.99,
+     58.62,
+     58.96,
+     59.44,
+     59.77
+    ],
+    [
+     61.53,
+     62.38,
+     62.69,
+     63.27,
+     64.02,
+     64.78,
+     65.72,
+     66.39,
+     67.05,
+     67.45,
+     68.3,
+     68.88,
+     69.19,
+     69.95,
+     71.18,
+     71.57,
+     72.04,
+     72.7,
+     73.7,
+     74.35,
+     75.09,
+     75.65,
+     75.95,
+     76.43,
+     77.0,
+     77.82,
+     78.39,
+     78.95,
+     79.43,
+     80.52,
+     80.91,
+     81.96,
+     82.56,
+     83.72,
+     84.22,
+     84.82,
+     85.32,
+     86.59,
+     87.09,
+     87.91,
+     88.85,
+     89.35,
+     89.95,
+     90.56,
+     90.83,
+     91.55,
+     92.49,
+     92.99,
+     93.59,
+     95.16,
+     95.5,
+     96.08,
+     96.73,
+     97.0,
+     97.35,
+     98.0,
+     98.42,
+     98.69,
+     99.34,
+     99.69,
+     100.03,
+     100.53,
+     101.42,
+     101.84,
+     102.41,
+     102.68,
+     103.18,
+     103.76,
+     104.1
+    ]
+   ],
+   "normal": [
+    [
+     114.13,
+     114.44,
+     114.69,
+     115.1,
+     115.35,
+     115.71,
+     116.13,
+     116.44,
+     116.69,
+     116.99,
+     117.47,
+     118.11,
+     118.47,
+     118.72,
+     118.97,
+     119.16,
+     119.47,
+     119.94,
+     120.25,
+     121.35,
+     121.63,
+     122.21,
+     122.55,
+     122.89,
+     123.28,
+     123.56,
+     123.9,
+     124.42,
+     124.76,
+     125.28,
+     125.62,
+     125.95,
+     126.6,
+     127.0,
+     127.4,
+     128.04,
+     128.44,
+     128.66
+    ],
+    [
+     130.1,
+     130.33,
+     130.71,
+     130.99,
+     131.32,
+     131.49,
+     131.62,
+     132.05,
+     132.43,
+     132.71,
+     133.14,
+     133.42,
+     133.6,
+     133.88,
+     134.06,
+     134.49,
+     135.46,
+     135.94,
+     136.48,
+     136.79,
+     137.05,
+     137.36,
+     137.84,
+     138.15,
+     138.35,
+     138.94,
+     139.47,
+     140.12,
+     140.38,
+     140.63,
+     141.0,
+     141.54,
+     141.73,
+     142.1,
+     142.41,
+     142.67,
+     143.15,
+     143.34,
+     143.66,
+     144.58,
+     145.15,
+     145.45,
+     145.81,
+     145.94,
+     146.35,
+     146.6,
+     146.79,
+     147.09,
+     147.33,
+     147.96,
+     148.15,
+     148.45,
+     148.69,
+     149.1,
+     149.46,
+     149.76,
+     150.0,
+     150.46,
+     150.93,
+     151.17,
+     151.53,
+     151.77
+    ],
+    [
+     152.98,
+     153.6,
+     153.83,
+     154.26,
+     154.82,
+     155.38,
+     156.07,
+     156.56,
+     157.05,
+     157.35,
+     157.97,
+     158.4,
+     158.63,
+     159.19,
+     160.1,
+     160.39,
+     160.75,
+     161.24,
+     161.98,
+     162.47,
+     163.02,
+     163.44,
+     163.67,
+     164.03,
+     164.45,
+     165.07,
+     165.49,
+     165.91,
+     166.27,
+     167.07,
+     167.35,
+     168.13,
+     168.57,
+     169.43,
+     169.79,
+     170.24,
+     170.61,
+     171.54,
+     171.91,
+     172.52,
+     173.21,
+     173.58,
+     174.02,
+     174.47,
+     174.67,
+     175.2,
+     175.9,
+     176.26,
+     176.71,
+     177.92,
+     178.17,
+     178.6,
+     179.09,
+     179.29,
+     179.54,
+     180.03,
+     180.34,
+     180.54,
+     181.03,
+     181.28,
+     181.54,
+     181.91,
+     182.57,
+     182.88,
+     183.31,
+     183.51,
+     183.88,
+     184.31,
+     184.56
+    ]
+   ]
+  }
  }
 ]
