@@ -1,0 +1,527 @@
+{
+ "lang": "en",
+ "date": "2026-12-24",
+ "no": "T16",
+ "title": "영어 복습 테스트 T16",
+ "pass": 80,
+ "sections": [
+  {
+   "id": "A",
+   "title": "단어 뜻 고르기",
+   "guide": "영어 단어의 뜻을 고르세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "<b>ultraviolet</b>",
+     "from": "#052",
+     "choices": [
+      "지평선, 수평선",
+      "신호를 보내다, 알리다",
+      "측정하다, 재다",
+      "자외선의"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>cull</b>",
+     "from": "#052",
+     "choices": [
+      "(개체 수 조절을 위해) 도태시키다, 솎아 내다",
+      "모래 언덕, 사구",
+      "보수, 개조 공사",
+      "지평선, 수평선"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>breeding</b>",
+     "from": "#052",
+     "choices": [
+      "번식, 짝짓기",
+      "지평선, 수평선",
+      "(~할) 예정인",
+      "자외선의"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>promoter</b>",
+     "from": "#053",
+     "choices": [
+      "측정하다, 재다",
+      "(열·빛을) 내보내다, 방출하다",
+      "(개체 수 조절을 위해) 도태시키다, 솎아 내다",
+      "(공연) 기획사, 주최자"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>renovation</b>",
+     "from": "#053",
+     "choices": [
+      "(공연·경기) 장소",
+      "(열·빛을) 내보내다, 방출하다",
+      "보수, 개조 공사",
+      "포식자, 천적"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>acoustics</b>",
+     "from": "#053",
+     "choices": [
+      "음향 (효과)",
+      "(~할) 예정인",
+      "끌어올리다, 활성화하다",
+      "부족, 결핍"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>estimate</b>",
+     "from": "#053",
+     "choices": [
+      "지평선, 수평선",
+      "자외선의",
+      "추산하다, 추정하다",
+      "부족, 결핍"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>dune</b>",
+     "from": "#054",
+     "choices": [
+      "감지하다, 찾아내다",
+      "모래 언덕, 사구",
+      "자외선의",
+      "(공연·경기) 장소"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>propellant</b>",
+     "from": "#054",
+     "choices": [
+      "추진제(로켓·우주선의 연료)",
+      "(개체 수 조절을 위해) 도태시키다, 솎아 내다",
+      "모래 언덕, 사구",
+      "(공연) 기획사, 주최자"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>remain</b>",
+     "from": "#054",
+     "choices": [
+      "부족, 결핍",
+      "남아 있다, 계속 ~이다",
+      "추진제(로켓·우주선의 연료)",
+      "추산하다, 추정하다"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "단어 쓰기",
+   "guide": "한국어 뜻에 맞는 영어 단어를 쓰세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "text",
+     "q": "분비샘, 샘",
+     "hint": "g… (5글자)",
+     "from": "#052",
+     "answer": "gland"
+    },
+    {
+     "kind": "text",
+     "q": "측정하다, 재다",
+     "hint": "m… (7글자)",
+     "from": "#052",
+     "answer": "measure"
+    },
+    {
+     "kind": "text",
+     "q": "포식자, 천적",
+     "hint": "p… (8글자)",
+     "from": "#052",
+     "answer": "predator"
+    },
+    {
+     "kind": "text",
+     "q": "(건물) 단지, 복합 시설",
+     "hint": "c… (7글자)",
+     "from": "#053",
+     "answer": "complex"
+    },
+    {
+     "kind": "text",
+     "q": "부족, 결핍",
+     "hint": "s… (8글자)",
+     "from": "#053",
+     "answer": "shortage"
+    },
+    {
+     "kind": "text",
+     "q": "(공연·경기) 장소",
+     "hint": "v… (5글자)",
+     "from": "#053",
+     "answer": "venue"
+    },
+    {
+     "kind": "text",
+     "q": "궤도선(행성 주위를 도는 탐사선)",
+     "hint": "o… (7글자)",
+     "from": "#054",
+     "answer": "orbiter"
+    },
+    {
+     "kind": "text",
+     "q": "감지하다, 찾아내다",
+     "hint": "d… (6글자)",
+     "from": "#054",
+     "answer": "detect"
+    },
+    {
+     "kind": "text",
+     "q": "기발한, 영리한",
+     "hint": "c… (6글자)",
+     "from": "#054",
+     "answer": "clever"
+    },
+    {
+     "kind": "text",
+     "q": "지평선, 수평선",
+     "hint": "h… (7글자)",
+     "from": "#054",
+     "answer": "horizon"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "빈칸 채우기",
+   "guide": "보기에서 알맞은 단어를 고르세요. (남는 단어 있음)",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "Under UV light, the deer's tail shows a bright ___, a bit like Rudolph's nose.",
+     "from": "#052",
+     "choices": [
+      "release",
+      "dimmer",
+      "signal",
+      "scheduled",
+      "orbits",
+      "glow",
+      "craters",
+      "boost"
+     ],
+     "answer": 5
+    },
+    {
+     "kind": "choice",
+     "q": "Young fawns are ___ than adult deer, so predators may not spot them easily.",
+     "from": "#052",
+     "choices": [
+      "release",
+      "dimmer",
+      "signal",
+      "scheduled",
+      "orbits",
+      "glow",
+      "craters",
+      "boost"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "The new concert arena in Goyang is ___ to open in 2032.",
+     "from": "#053",
+     "choices": [
+      "release",
+      "dimmer",
+      "signal",
+      "scheduled",
+      "orbits",
+      "glow",
+      "craters",
+      "boost"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "Officials hope more world tours will ___ the local economy.",
+     "from": "#053",
+     "choices": [
+      "release",
+      "dimmer",
+      "signal",
+      "scheduled",
+      "orbits",
+      "glow",
+      "craters",
+      "boost"
+     ],
+     "answer": 7
+    },
+    {
+     "kind": "choice",
+     "q": "Rocks, sand and dust ___ heat at different rates.",
+     "from": "#054",
+     "choices": [
+      "release",
+      "dimmer",
+      "signal",
+      "scheduled",
+      "orbits",
+      "glow",
+      "craters",
+      "boost"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "Odyssey completed more than 110,000 ___ around Mars.",
+     "from": "#054",
+     "choices": [
+      "release",
+      "dimmer",
+      "signal",
+      "scheduled",
+      "orbits",
+      "glow",
+      "craters",
+      "boost"
+     ],
+     "answer": 4
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "문법 고르기",
+   "guide": "빈칸에 알맞은 것을 고르세요.",
+   "each": 3,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "The glow might ___ that a deer is ready to mate.",
+     "from": "#052",
+     "choices": [
+      "shows",
+      "showed",
+      "show",
+      "showing"
+     ],
+     "answer": 2,
+     "explain": "추측의 조동사 might 뒤에는 항상 동사원형 → show"
+    },
+    {
+     "kind": "choice",
+     "q": "Adult deer shine much ___ than young fawns.",
+     "from": "#052",
+     "choices": [
+      "bright",
+      "brighter",
+      "brightest",
+      "more brightest"
+     ],
+     "answer": 1,
+     "explain": "than이 있으면 비교급, much는 '훨씬' → much brighter than"
+    },
+    {
+     "kind": "choice",
+     "q": "The new arena will ___ only for live music.",
+     "from": "#053",
+     "choices": [
+      "be designed",
+      "design",
+      "designing",
+      "been designed"
+     ],
+     "answer": 0,
+     "explain": "아레나가 '설계되는' 것 → 조동사 수동태 will be + p.p."
+    },
+    {
+     "kind": "choice",
+     "q": "Small arenas hold only 15,000 people, ___ makes them too small for top artists.",
+     "from": "#053",
+     "choices": [
+      "that",
+      "what",
+      "it",
+      "which"
+     ],
+     "answer": 3,
+     "explain": "콤마 뒤에서 앞 문장 전체를 받는 계속적 용법 → , which (that은 콤마 뒤에 못 씀)"
+    },
+    {
+     "kind": "choice",
+     "q": "The rover is exploring Gale Crater, ___ there are many sand dunes.",
+     "from": "#054",
+     "choices": [
+      "which",
+      "where",
+      "what",
+      "who"
+     ],
+     "answer": 1,
+     "explain": "장소(Gale Crater)를 받고 뒤 문장이 완전함 → , where (그곳에는)"
+    },
+    {
+     "kind": "choice",
+     "q": "Engineers flipped the spacecraft so that the camera ___ view the horizon.",
+     "from": "#054",
+     "choices": [
+      "will",
+      "has",
+      "to",
+      "could"
+     ],
+     "answer": 3,
+     "explain": "so that + 주어 + can/could (~할 수 있도록), 과거 이야기라 could"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "문법 바꿔 쓰기",
+   "guide": "빈칸에 들어갈 말을 쓰세요.",
+   "each": 4,
+   "items": [
+    {
+     "kind": "text",
+     "q": "<span class='sub'>최상급으로 바꾸기</span>The glow is stronger in the fall than in any other season.<br>→ The glow is ___ in the fall.",
+     "from": "#052",
+     "answer": "the strongest",
+     "accept": [
+      "the strongest"
+     ],
+     "explain": "셋 이상 중 최고 → the + 최상급(-est)"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>조동사 수동태로 바꾸기</span>Two baseball teams will use the stadium from 2027.<br>→ The stadium ___ by two baseball teams from 2027.",
+     "from": "#053",
+     "answer": "will be used",
+     "accept": [
+      "will be used"
+     ],
+     "explain": "will + be + p.p. (~될 것이다), 행위자는 by ~"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>so that + could로 한 문장 만들기</span>Engineers flipped the spacecraft. They wanted the camera to see the horizon.<br>→ Engineers flipped the spacecraft ___ see the horizon.",
+     "from": "#054",
+     "answer": "so that the camera could",
+     "accept": [
+      "so that the camera could"
+     ],
+     "explain": "so that + 주어 + could + 동사원형 (~할 수 있도록, 과거)"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "기사 내용 O / X",
+   "guide": "맞으면 O, 틀리면 X",
+   "each": 1,
+   "items": [
+    {
+     "kind": "ox",
+     "q": "The deer's brightest spots are the tail and glands on the back legs.",
+     "from": "#052",
+     "answer": "O",
+     "explain": "꼬리와 뒷다리 안쪽 분비샘이 가장 밝음"
+    },
+    {
+     "kind": "ox",
+     "q": "Young fawns glow brighter than adult deer.",
+     "from": "#052",
+     "answer": "X",
+     "explain": "다 자란 사슴이 훨씬 더 밝게 빛남"
+    },
+    {
+     "kind": "ox",
+     "q": "The deer's glow is strongest in December.",
+     "from": "#052",
+     "answer": "X",
+     "explain": "가을에 가장 강하고 12월(겨울)에 가장 약함"
+    },
+    {
+     "kind": "ox",
+     "q": "The new arena in Goyang will have about 20,000 seats.",
+     "from": "#053",
+     "answer": "O",
+     "explain": "2만 석 규모"
+    },
+    {
+     "kind": "ox",
+     "q": "Jamsil Olympic Stadium has been closed for renovation since 2023.",
+     "from": "#053",
+     "answer": "O",
+     "explain": "2023년부터 보수 공사로 폐쇄"
+    },
+    {
+     "kind": "ox",
+     "q": "Seoul Arena is scheduled to be completed in 2032.",
+     "from": "#053",
+     "answer": "X",
+     "explain": "서울아레나는 2027년 초 완공 예정(2032년은 고양 아레나)"
+    },
+    {
+     "kind": "ox",
+     "q": "Odyssey's camera could detect heat as well as visible light.",
+     "from": "#054",
+     "answer": "O",
+     "explain": "가시광선뿐 아니라 열도 감지"
+    },
+    {
+     "kind": "ox",
+     "q": "Odyssey ran out of fuel after about 15 years at Mars.",
+     "from": "#054",
+     "answer": "X",
+     "explain": "15년이 아니라 25년 임무"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "한국어 → 영어",
+   "guide": "힌트 표현을 넣어 영작하고, 모범 답과 비교해 스스로 채점하세요.",
+   "each": 5,
+   "items": [
+    {
+     "kind": "self",
+     "q": "그 새 공연장은 내년에 완공될 것이다.",
+     "hint": "힌트: will be + p.p. · complete",
+     "answer": "The new venue will be completed next year."
+    },
+    {
+     "kind": "self",
+     "q": "그녀는 별을 볼 수 있도록 불을 껐다.",
+     "hint": "힌트: so that · could",
+     "answer": "She turned off the lights so that she could see the stars."
+    }
+   ]
+  }
+ ]
+}
