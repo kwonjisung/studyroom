@@ -32550,5 +32550,569 @@
     ]
    ]
   }
+ },
+ {
+  "no": "057",
+  "date_display": "2026. 12. 26",
+  "weekday": "토요일 · SAT",
+  "title": "We Are Speaking Fewer Words Every Year",
+  "title_ko": "우리는 해마다 말을 덜 하고 있다",
+  "source": "Science News (Laura Sanders · Health & Medicine)",
+  "published_display": "2026년 12월 22일",
+  "url": "https://www.sciencenews.org/article/talking-less-words-disconnect-podcast",
+  "listen_url": "https://claude.ai/artifact/KowuZ7etgncTnpuZngJXUC#d20261226",
+  "image": "img/2026-12-26.png",
+  "passage": [
+   "Psychologists have found that we <mark class=\"g1\">speak fewer words than we did two decades ago</mark>. Researcher Valeria Pfeifer and a colleague <u>combined</u> data from 22 studies that used a small <u>device</u> to record short audio clips throughout the day. The average person spoke almost 16,000 words a day in 2005, but only about 11,900 in 2019. That is a <u>decline</u> of 28 percent.",
+   "Younger people are losing words <mark class=\"g1\">faster than older adults</mark>. The scientists point to several possible reasons. During the <u>pandemic</u>, delivery apps and contactless services <u>replaced</u> many small chats. Phones also pull our <u>attention</u> away from the people around us, and <mark class=\"g2\">starting a conversation with a stranger</mark> has become less common.",
+   "Why does this matter? <mark class=\"g2\">Talking face to face</mark> is linked to greater happiness for both shy and outgoing people. Even brief <u>interactions</u> can give us a sense of <u>belonging</u>, and spoken words carry tone and facial expressions that text messages lack. Pfeifer's own <u>solution</u> is simple: she tries to have one extra conversation every day."
+  ],
+  "vocab": [
+   {
+    "word": "combine",
+    "ipa": "[kəmbáɪn]",
+    "pos": "v.",
+    "meaning": "합치다, 결합하다"
+   },
+   {
+    "word": "device",
+    "ipa": "[dɪváɪs]",
+    "pos": "n.",
+    "meaning": "장치, 기기"
+   },
+   {
+    "word": "decline",
+    "ipa": "[dɪkláɪn]",
+    "pos": "n.",
+    "meaning": "감소, 하락"
+   },
+   {
+    "word": "pandemic",
+    "ipa": "[pændémɪk]",
+    "pos": "n.",
+    "meaning": "세계적 대유행병, 팬데믹"
+   },
+   {
+    "word": "replace",
+    "ipa": "[rɪpléɪs]",
+    "pos": "v.",
+    "meaning": "대신하다, 대체하다"
+   },
+   {
+    "word": "attention",
+    "ipa": "[əténʃən]",
+    "pos": "n.",
+    "meaning": "주의, 관심"
+   },
+   {
+    "word": "interaction",
+    "ipa": "[ìntərǽkʃən]",
+    "pos": "n.",
+    "meaning": "교류, 상호 작용"
+   },
+   {
+    "word": "belonging",
+    "ipa": "[bɪlɔ́ːŋɪŋ]",
+    "pos": "n.",
+    "meaning": "소속감"
+   },
+   {
+    "word": "solution",
+    "ipa": "[səlúːʃən]",
+    "pos": "n.",
+    "meaning": "해결책"
+   }
+  ],
+  "grammar": [
+   {
+    "name": "비교급 + than (~보다 더 …한/하게)",
+    "explain": "두 대상을 비교할 때 형용사·부사의 비교급 뒤에 than을 씁니다. 셀 수 있는 명사에는 fewer, 셀 수 없는 명사에는 less를 씁니다.",
+    "examples": [
+     {
+      "en": "Today's test was <mark class=\"g1\">easier than yesterday's</mark>.",
+      "ko": "오늘 시험은 어제 시험보다 더 쉬웠다."
+     },
+     {
+      "en": "Our school has <mark class=\"g1\">fewer students than last year</mark>.",
+      "ko": "우리 학교는 작년보다 학생 수가 더 적다."
+     }
+    ]
+   },
+   {
+    "name": "동명사 주어 (-ing: ~하는 것은)",
+    "explain": "동사에 -ing를 붙이면 '~하는 것'이라는 명사가 되어 문장의 주어로 쓸 수 있습니다. 동명사 주어는 단수로 취급해 is·has를 씁니다.",
+    "examples": [
+     {
+      "en": "<mark class=\"g2\">Reading before bed</mark> helps me sleep.",
+      "ko": "자기 전에 책을 읽는 것은 내가 잠드는 데 도움이 된다."
+     },
+     {
+      "en": "<mark class=\"g2\">Learning a new language</mark> takes time.",
+      "ko": "새 언어를 배우는 것은 시간이 걸린다."
+     }
+    ]
+   }
+  ],
+  "translation": [
+   "심리학자들은 우리가 20년 전보다 더 적은 단어를 말한다는 사실을 알아냈다. 연구자 발레리아 파이퍼와 동료는 하루 동안 짧은 소리를 녹음하는 작은 장치를 사용한 22개 연구의 자료를 합쳤다. 보통 사람은 2005년에 하루 약 1만 6천 단어를 말했지만 2019년에는 약 1만 1,900단어에 그쳤다. 28퍼센트가 감소한 것이다.",
+   "젊은 사람들은 나이 든 성인들보다 더 빠르게 말을 잃고 있다. 과학자들은 몇 가지 가능한 이유를 지적한다. 팬데믹 기간에 배달 앱과 비대면 서비스가 많은 짧은 대화를 대신했다. 휴대전화도 우리의 주의를 주변 사람들에게서 빼앗으며, 낯선 사람과 대화를 시작하는 것은 덜 흔한 일이 되었다.",
+   "이것이 왜 중요할까? 얼굴을 마주하고 이야기하는 것은 수줍은 사람과 외향적인 사람 모두에게 더 큰 행복과 관련이 있다. 짧은 교류조차 소속감을 줄 수 있고, 말에는 문자 메시지에 없는 어조와 표정이 담긴다. 파이퍼 자신의 해결책은 간단하다. 그녀는 매일 대화를 하나 더 하려고 노력한다."
+  ],
+  "translation_marked": [
+   "심리학자들은 우리가 <mark class=\"g1\">20년 전보다 더 적은 단어를 말한다</mark>는 사실을 알아냈다. 연구자 발레리아 파이퍼와 동료는 하루 동안 짧은 소리를 녹음하는 작은 <u>장치</u>를 사용한 22개 연구의 자료를 <u>합쳤다</u>. 보통 사람은 2005년에 하루 약 1만 6천 단어를 말했지만 2019년에는 약 1만 1,900단어에 그쳤다. 28퍼센트가 <u>감소</u>한 것이다.",
+   "젊은 사람들은 <mark class=\"g1\">나이 든 성인들보다 더 빠르게</mark> 말을 잃고 있다. 과학자들은 몇 가지 가능한 이유를 지적한다. <u>팬데믹</u> 기간에 배달 앱과 비대면 서비스가 많은 짧은 대화를 <u>대신했다</u>. 휴대전화도 우리의 <u>주의</u>를 주변 사람들에게서 빼앗으며, <mark class=\"g2\">낯선 사람과 대화를 시작하는 것</mark>은 덜 흔한 일이 되었다.",
+   "이것이 왜 중요할까? <mark class=\"g2\">얼굴을 마주하고 이야기하는 것</mark>은 수줍은 사람과 외향적인 사람 모두에게 더 큰 행복과 관련이 있다. 짧은 <u>교류</u>조차 <u>소속감</u>을 줄 수 있고, 말에는 문자 메시지에 없는 어조와 표정이 담긴다. 파이퍼 자신의 <u>해결책</u>은 간단하다. 그녀는 매일 대화를 하나 더 하려고 노력한다."
+  ],
+  "workbook": {
+   "cloze": {
+    "bank": [
+     "attention",
+     "solution",
+     "combined",
+     "belonging",
+     "replaced",
+     "device",
+     "decline"
+    ],
+    "items": [
+     "Researchers ___ data from 22 earlier studies.",
+     "A small ___ recorded short audio clips during the day.",
+     "Spoken words showed a ___ of 28 percent.",
+     "Phones pull our ___ away from the people around us.",
+     "Even brief chats can give us a sense of ___."
+    ],
+    "answers": [
+     "combined",
+     "device",
+     "decline",
+     "attention",
+     "belonging"
+    ]
+   },
+   "transform": [
+    {
+     "g": 1,
+     "task": "비교급 + than으로 한 문장 만들기",
+     "given": "Older adults lose words slowly. Younger people lose words quickly.",
+     "template": "Younger people lose words ___ older adults.",
+     "answer": "faster than"
+    },
+    {
+     "g": 2,
+     "task": "동명사 주어로 바꾸기",
+     "given": "It is good for us to talk face to face.",
+     "template": "___ is good for us.",
+     "answer": "Talking face to face"
+    }
+   ],
+   "ko2en": [
+    {
+     "ko": "나는 작년보다 더 적은 단어를 말한다.",
+     "hint": "fewer words than",
+     "answer": "I speak fewer words than I did last year."
+    },
+    {
+     "ko": "낯선 사람과 대화를 시작하는 것은 쉽지 않다.",
+     "hint": "Starting a conversation",
+     "answer": "Starting a conversation with a stranger is not easy."
+    }
+   ]
+  },
+  "date": "2026-12-26",
+  "pdf": "pdf/2026-12-26.pdf",
+  "mp3": "audio/2026-12-26.mp3",
+  "mp3_normal_at": "1:45",
+  "mp3_marks": {
+   "slow": [
+    [
+     4.63,
+     40.86
+    ],
+    [
+     41.82,
+     71.71
+    ],
+    [
+     72.67,
+     102.87
+    ]
+   ],
+   "normal": [
+    [
+     109.3,
+     135.87
+    ],
+    [
+     136.43,
+     158.36
+    ],
+    [
+     158.92,
+     181.31
+    ]
+   ],
+   "title": [
+    [
+     0.28,
+     3.57
+    ],
+    [
+     105.83,
+     108.24
+    ]
+   ]
+  },
+  "mp3_words": {
+   "slow": [
+    [
+     4.75,
+     6.22,
+     6.78,
+     7.44,
+     8.0,
+     8.36,
+     9.02,
+     9.68,
+     10.34,
+     10.9,
+     11.26,
+     11.72,
+     12.17,
+     13.04,
+     14.01,
+     15.24,
+     16.15,
+     17.06,
+     17.55,
+     17.81,
+     18.94,
+     19.96,
+     20.55,
+     21.14,
+     21.51,
+     22.42,
+     23.01,
+     23.6,
+     23.87,
+     24.57,
+     25.37,
+     25.75,
+     26.55,
+     27.25,
+     27.95,
+     28.64,
+     29.87,
+     30.36,
+     31.46,
+     31.71,
+     32.16,
+     32.56,
+     32.91,
+     33.31,
+     33.66,
+     34.01,
+     34.14,
+     34.38,
+     34.57,
+     35.02,
+     35.26,
+     35.56,
+     35.91,
+     36.25,
+     36.44,
+     37.56,
+     38.05,
+     38.37,
+     38.59,
+     39.35,
+     39.66,
+     39.98
+    ],
+    [
+     41.94,
+     42.63,
+     43.24,
+     43.6,
+     44.21,
+     44.73,
+     45.34,
+     45.79,
+     46.31,
+     47.73,
+     48.06,
+     48.92,
+     49.4,
+     49.66,
+     50.29,
+     50.99,
+     52.33,
+     52.97,
+     53.35,
+     54.42,
+     55.22,
+     55.69,
+     56.07,
+     57.14,
+     57.95,
+     58.75,
+     59.22,
+     59.77,
+     61.24,
+     61.79,
+     62.18,
+     62.58,
+     62.91,
+     63.67,
+     64.07,
+     64.46,
+     64.79,
+     65.33,
+     65.87,
+     66.34,
+     66.67,
+     67.36,
+     67.54,
+     68.52,
+     68.91,
+     69.09,
+     69.78,
+     70.11,
+     70.65,
+     71.05
+    ],
+    [
+     72.79,
+     73.06,
+     73.38,
+     73.71,
+     74.75,
+     75.4,
+     75.81,
+     76.08,
+     76.5,
+     76.77,
+     77.34,
+     77.61,
+     78.26,
+     79.06,
+     79.4,
+     79.82,
+     80.16,
+     80.51,
+     81.23,
+     82.67,
+     83.11,
+     83.62,
+     84.68,
+     85.03,
+     85.46,
+     85.74,
+     85.93,
+     86.44,
+     86.72,
+     87.78,
+     88.13,
+     88.72,
+     89.23,
+     89.74,
+     90.17,
+     90.53,
+     91.12,
+     92.1,
+     92.53,
+     92.96,
+     93.71,
+     95.06,
+     95.85,
+     96.22,
+     97.01,
+     97.29,
+     98.16,
+     98.53,
+     99.07,
+     99.36,
+     99.82,
+     100.19,
+     100.72,
+     101.84,
+     102.38
+    ]
+   ],
+   "normal": [
+    [
+     109.42,
+     110.49,
+     110.9,
+     111.38,
+     111.79,
+     112.04,
+     112.53,
+     113.01,
+     113.49,
+     113.89,
+     114.15,
+     114.48,
+     114.82,
+     115.45,
+     116.17,
+     117.07,
+     117.73,
+     118.39,
+     118.74,
+     118.93,
+     119.75,
+     120.48,
+     120.91,
+     121.34,
+     121.61,
+     122.27,
+     122.7,
+     123.12,
+     123.32,
+     123.82,
+     124.41,
+     124.68,
+     125.26,
+     125.76,
+     126.27,
+     126.77,
+     127.67,
+     128.02,
+     128.86,
+     129.04,
+     129.37,
+     129.66,
+     129.92,
+     130.21,
+     130.47,
+     130.72,
+     130.82,
+     131.0,
+     131.14,
+     131.47,
+     131.65,
+     131.86,
+     132.12,
+     132.37,
+     132.51,
+     133.4,
+     133.76,
+     133.99,
+     134.16,
+     134.72,
+     134.95,
+     135.19
+    ],
+    [
+     136.55,
+     137.03,
+     137.46,
+     137.72,
+     138.15,
+     138.52,
+     138.95,
+     139.26,
+     139.63,
+     140.67,
+     140.91,
+     141.51,
+     141.86,
+     142.04,
+     142.49,
+     142.98,
+     143.97,
+     144.44,
+     144.73,
+     145.51,
+     146.1,
+     146.45,
+     146.73,
+     147.51,
+     148.1,
+     148.7,
+     149.04,
+     149.45,
+     150.54,
+     150.95,
+     151.24,
+     151.54,
+     151.78,
+     152.35,
+     152.64,
+     152.94,
+     153.18,
+     153.58,
+     153.99,
+     154.34,
+     154.58,
+     155.09,
+     155.23,
+     155.95,
+     156.25,
+     156.38,
+     156.89,
+     157.14,
+     157.54,
+     157.84
+    ],
+    [
+     159.04,
+     159.21,
+     159.42,
+     159.64,
+     160.38,
+     160.86,
+     161.17,
+     161.36,
+     161.67,
+     161.87,
+     162.29,
+     162.49,
+     162.97,
+     163.56,
+     163.82,
+     164.13,
+     164.38,
+     164.63,
+     165.17,
+     166.25,
+     166.57,
+     166.95,
+     167.74,
+     168.01,
+     168.33,
+     168.53,
+     168.68,
+     169.06,
+     169.26,
+     170.05,
+     170.31,
+     170.75,
+     171.13,
+     171.51,
+     171.83,
+     172.1,
+     172.54,
+     173.27,
+     173.59,
+     173.91,
+     174.46,
+     175.5,
+     176.08,
+     176.36,
+     176.94,
+     177.15,
+     177.8,
+     178.07,
+     178.47,
+     178.68,
+     179.02,
+     179.29,
+     179.69,
+     180.52,
+     180.91
+    ]
+   ]
+  }
  }
 ]
