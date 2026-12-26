@@ -1,0 +1,528 @@
+{
+ "lang": "en",
+ "date": "2026-12-27",
+ "no": "T17",
+ "title": "영어 복습 테스트 T17",
+ "pass": 80,
+ "sections": [
+  {
+   "id": "A",
+   "title": "단어 뜻 고르기",
+   "guide": "영어 단어의 뜻을 고르세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "<b>semiconductor</b>",
+     "from": "#055",
+     "choices": [
+      "관세, 세금",
+      "소속감",
+      "반도체",
+      "먼, 멀리 떨어진"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>incentive</b>",
+     "from": "#055",
+     "choices": [
+      "합치다, 결합하다",
+      "장려책, 혜택",
+      "소속감",
+      "처리하다, 다루다"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>guarantee</b>",
+     "from": "#055",
+     "choices": [
+      "공급업체, 납품업자",
+      "교류, 상호 작용",
+      "이중창, 듀엣",
+      "보장, 약속"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>consult</b>",
+     "from": "#055",
+     "choices": [
+      "반도체",
+      "새로 떠오르는, 신흥의",
+      "의견을 묻다, 상의하다",
+      "직통 전화, 상담 전화"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>tradition</b>",
+     "from": "#056",
+     "choices": [
+      "전통",
+      "장치, 기기",
+      "공급업체, 납품업자",
+      "이의를 제기하다"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>playful</b>",
+     "from": "#056",
+     "choices": [
+      "~을 고대하다, 기대하다",
+      "장난스러운, 재미있는",
+      "반도체",
+      "졸업생들 (alumnus의 복수)"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>alumni</b>",
+     "from": "#056",
+     "choices": [
+      "대신하다, 대체하다",
+      "장난스러운, 재미있는",
+      "졸업생들 (alumnus의 복수)",
+      "교류, 상호 작용"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>decline</b>",
+     "from": "#057",
+     "choices": [
+      "전통",
+      "감소, 하락",
+      "직통 전화, 상담 전화",
+      "보장, 약속"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>interaction</b>",
+     "from": "#057",
+     "choices": [
+      "관세, 세금",
+      "교류, 상호 작용",
+      "자원봉사자",
+      "합치다, 결합하다"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>belonging</b>",
+     "from": "#057",
+     "choices": [
+      "세계적 대유행병, 팬데믹",
+      "소속감",
+      "~을 고대하다, 기대하다",
+      "보장, 약속"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "단어 쓰기",
+   "guide": "한국어 뜻에 맞는 영어 단어를 쓰세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "text",
+     "q": "중심지, 거점",
+     "hint": "h… (3글자)",
+     "from": "#055",
+     "answer": "hub"
+    },
+    {
+     "kind": "text",
+     "q": "공급업체, 납품업자",
+     "hint": "s… (8글자)",
+     "from": "#055",
+     "answer": "supplier"
+    },
+    {
+     "kind": "text",
+     "q": "비판하는 사람, 비평가",
+     "hint": "c… (6글자)",
+     "from": "#055",
+     "answer": "critic"
+    },
+    {
+     "kind": "text",
+     "q": "자원봉사자",
+     "hint": "v… (9글자)",
+     "from": "#056",
+     "answer": "volunteer"
+    },
+    {
+     "kind": "text",
+     "q": "처리하다, 다루다",
+     "hint": "h… (6글자)",
+     "from": "#056",
+     "answer": "handle"
+    },
+    {
+     "kind": "text",
+     "q": "먼, 멀리 떨어진",
+     "hint": "d… (7글자)",
+     "from": "#056",
+     "answer": "distant"
+    },
+    {
+     "kind": "text",
+     "q": "장치, 기기",
+     "hint": "d… (6글자)",
+     "from": "#057",
+     "answer": "device"
+    },
+    {
+     "kind": "text",
+     "q": "대신하다, 대체하다",
+     "hint": "r… (7글자)",
+     "from": "#057",
+     "answer": "replace"
+    },
+    {
+     "kind": "text",
+     "q": "해결책",
+     "hint": "s… (8글자)",
+     "from": "#057",
+     "answer": "solution"
+    },
+    {
+     "kind": "text",
+     "q": "주의, 관심",
+     "hint": "a… (9글자)",
+     "from": "#057",
+     "answer": "attention"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "빈칸 채우기",
+   "guide": "보기에서 알맞은 단어를 고르세요. (남는 단어 있음)",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "The new law covers projects in ___ fields such as semiconductors and biotechnology.",
+     "from": "#055",
+     "choices": [
+      "duet",
+      "combined",
+      "emerging",
+      "challenge",
+      "hotline",
+      "pandemic",
+      "consulted",
+      "duties"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "Companies would not have to pay import and export ___.",
+     "from": "#055",
+     "choices": [
+      "duet",
+      "combined",
+      "emerging",
+      "challenge",
+      "hotline",
+      "pandemic",
+      "consulted",
+      "duties"
+     ],
+     "answer": 7
+    },
+    {
+     "kind": "choice",
+     "q": "Anyone can call the ___ and ask the students to sing a carol.",
+     "from": "#056",
+     "choices": [
+      "duet",
+      "combined",
+      "emerging",
+      "challenge",
+      "hotline",
+      "pandemic",
+      "consulted",
+      "duties"
+     ],
+     "answer": 4
+    },
+    {
+     "kind": "choice",
+     "q": "Some callers want to sing a ___ with the students on the phone.",
+     "from": "#056",
+     "choices": [
+      "duet",
+      "combined",
+      "emerging",
+      "challenge",
+      "hotline",
+      "pandemic",
+      "consulted",
+      "duties"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "Pfeifer and a colleague ___ the data from 22 studies into one analysis.",
+     "from": "#057",
+     "choices": [
+      "duet",
+      "combined",
+      "emerging",
+      "challenge",
+      "hotline",
+      "pandemic",
+      "consulted",
+      "duties"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "During the ___, delivery apps replaced many small chats.",
+     "from": "#057",
+     "choices": [
+      "duet",
+      "combined",
+      "emerging",
+      "challenge",
+      "hotline",
+      "pandemic",
+      "consulted",
+      "duties"
+     ],
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "문법 고르기",
+   "guide": "빈칸에 알맞은 것을 고르세요.",
+   "each": 3,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "The law covers fields ___ are still new to the country.",
+     "from": "#055",
+     "choices": [
+      "what",
+      "where",
+      "which",
+      "who"
+     ],
+     "answer": 2,
+     "explain": "사물 선행사(fields) + 바로 뒤 동사 → 주격 관계대명사 which(that)"
+    },
+    {
+     "kind": "choice",
+     "q": "The new tax rate is ___ than the standard rate of 35 percent.",
+     "from": "#055",
+     "choices": [
+      "far lower",
+      "very lower",
+      "far low",
+      "the lowest"
+     ],
+     "answer": 0,
+     "explain": "비교급 강조는 far/much + 비교급 + than (very는 비교급을 꾸미지 못함)"
+    },
+    {
+     "kind": "choice",
+     "q": "The Dial-A-Carol tradition ___ since 1960.",
+     "from": "#056",
+     "choices": [
+      "continues",
+      "continued",
+      "is continuing",
+      "has continued"
+     ],
+     "answer": 3,
+     "explain": "since(~부터 지금까지) → 현재완료 has + p.p."
+    },
+    {
+     "kind": "choice",
+     "q": "Many calls come from alumni ___ sang in the program years ago.",
+     "from": "#056",
+     "choices": [
+      "which",
+      "who",
+      "what",
+      "whose"
+     ],
+     "answer": 1,
+     "explain": "사람 선행사(alumni) + 바로 뒤 동사 → 주격 관계대명사 who"
+    },
+    {
+     "kind": "choice",
+     "q": "Today we speak ___ words than we did two decades ago.",
+     "from": "#057",
+     "choices": [
+      "fewer",
+      "less",
+      "fewest",
+      "few"
+     ],
+     "answer": 0,
+     "explain": "셀 수 있는 명사(words) + than → fewer"
+    },
+    {
+     "kind": "choice",
+     "q": "___ face to face is linked to greater happiness.",
+     "from": "#057",
+     "choices": [
+      "Talk",
+      "Talks",
+      "Talking",
+      "Talked"
+     ],
+     "answer": 2,
+     "explain": "문장의 주어 자리 → 동명사 Talking(~하는 것은), 단수 취급해 is"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "문법 바꿔 쓰기",
+   "guide": "빈칸에 들어갈 말을 쓰세요.",
+   "each": 4,
+   "items": [
+    {
+     "kind": "text",
+     "q": "<span class='sub'>주격 관계대명사 that으로 한 문장 만들기</span>Congress approved a law. The law offers big tax breaks.<br>→ Congress approved a law ___ big tax breaks.",
+     "from": "#055",
+     "answer": "that offers",
+     "accept": [
+      "that offers",
+      "which offers"
+     ],
+     "explain": "that + 동사, 선행사 a law가 단수라 offers"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>현재완료로 바꾸기 (since 사용)</span>The program started in 1960, and it still continues.<br>→ The program ___ since 1960.",
+     "from": "#056",
+     "answer": "has continued",
+     "accept": [
+      "has continued"
+     ],
+     "explain": "과거부터 지금까지 계속 → has + p.p."
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>동명사 주어로 바꾸기</span>It has become less common to start a conversation with a stranger.<br>→ ___ a conversation with a stranger has become less common.",
+     "from": "#057",
+     "answer": "Starting",
+     "accept": [
+      "Starting"
+     ],
+     "explain": "to부정사 가주어 구문 → 동명사 Starting이 주어"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "기사 내용 O / X",
+   "guide": "맞으면 O, 틀리면 X",
+   "each": 1,
+   "items": [
+    {
+     "kind": "ox",
+     "q": "Under the new law, companies would pay a 15 percent corporate tax rate.",
+     "from": "#055",
+     "answer": "O",
+     "explain": "법인세율 15%"
+    },
+    {
+     "kind": "ox",
+     "q": "The law sets clear limits on how much water data centres can use.",
+     "from": "#055",
+     "answer": "X",
+     "explain": "물·전기 사용 한도를 정하지 않음"
+    },
+    {
+     "kind": "ox",
+     "q": "Companies must buy at least 20 percent of their goods from local suppliers.",
+     "from": "#055",
+     "answer": "O",
+     "explain": "최소 20%를 현지 업체에서 구매"
+    },
+    {
+     "kind": "ox",
+     "q": "Dial-A-Carol has been running since 1960.",
+     "from": "#056",
+     "answer": "O",
+     "explain": "1960년부터 이어진 전통"
+    },
+    {
+     "kind": "ox",
+     "q": "The students take carol requests only during the daytime.",
+     "from": "#056",
+     "answer": "X",
+     "explain": "하루 24시간 신청을 받음"
+    },
+    {
+     "kind": "ox",
+     "q": "This year, all the calls came from places in the United States.",
+     "from": "#056",
+     "answer": "X",
+     "explain": "파나마·호주·필리핀에서도 전화가 옴"
+    },
+    {
+     "kind": "ox",
+     "q": "The average person spoke about 16,000 words a day in 2019.",
+     "from": "#057",
+     "answer": "X",
+     "explain": "1만 6천은 2005년, 2019년엔 약 1만 1,900"
+    },
+    {
+     "kind": "ox",
+     "q": "Pfeifer tries to have one extra conversation every day.",
+     "from": "#057",
+     "answer": "O",
+     "explain": "매일 대화를 하나 더 하려고 노력함"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "한국어 → 영어",
+   "guide": "힌트 표현을 넣어 영작하고, 모범 답과 비교해 스스로 채점하세요.",
+   "each": 5,
+   "items": [
+    {
+     "kind": "self",
+     "q": "그녀는 작년보다 훨씬 더 많은 책을 읽었다.",
+     "hint": "힌트: far + 비교급 + than",
+     "answer": "She read far more books than last year."
+    },
+    {
+     "kind": "self",
+     "q": "나는 3년 동안 자원봉사자로 일해 왔다.",
+     "hint": "힌트: 현재완료 · volunteer",
+     "answer": "I have worked as a volunteer for three years."
+    }
+   ]
+  }
+ ]
+}
