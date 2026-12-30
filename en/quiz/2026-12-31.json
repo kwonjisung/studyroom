@@ -1,0 +1,528 @@
+{
+ "lang": "en",
+ "date": "2026-12-31",
+ "no": "T18",
+ "title": "영어 복습 테스트 T18",
+ "pass": 80,
+ "sections": [
+  {
+   "id": "A",
+   "title": "단어 뜻 고르기",
+   "guide": "영어 단어의 뜻을 고르세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "<b>beloved</b>",
+     "from": "#058",
+     "choices": [
+      "눈덩이처럼 불어나다",
+      "어려움을 겪다, 애쓰다",
+      "통기성이 좋은",
+      "사랑받는, 소중한"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>demonstrator</b>",
+     "from": "#058",
+     "choices": [
+      "코팅, 얇은 막",
+      "(제품) 시연자",
+      "가구, 세대",
+      "따로, 분리하여"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>breathable</b>",
+     "from": "#058",
+     "choices": [
+      "지침, 가이드라인",
+      "열정, 몹시 좋아하는 것",
+      "통기성이 좋은",
+      "털실, 뜨개실"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>invasive</b>",
+     "from": "#059",
+     "choices": [
+      "따로, 분리하여",
+      "지침, 가이드라인",
+      "(제품) 시연자",
+      "(외래종이) 침입하는, 침입종의"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>antibacterial</b>",
+     "from": "#059",
+     "choices": [
+      "항균의, 세균을 막는",
+      "열정, 몹시 좋아하는 것",
+      "가구, 세대",
+      "수공예, 공예"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>infestation</b>",
+     "from": "#059",
+     "choices": [
+      "항균의, 세균을 막는",
+      "(해충의) 대량 발생, 들끓음",
+      "지침, 가이드라인",
+      "따로, 분리하여"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>separately</b>",
+     "from": "#060",
+     "choices": [
+      "(외래종이) 침입하는, 침입종의",
+      "수공예, 공예",
+      "따로, 분리하여",
+      "사랑받는, 소중한"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>guideline</b>",
+     "from": "#060",
+     "choices": [
+      "(외래종이) 침입하는, 침입종의",
+      "코팅, 얇은 막",
+      "(꽃의) 꿀, 화밀",
+      "지침, 가이드라인"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>coating</b>",
+     "from": "#060",
+     "choices": [
+      "(해충의) 대량 발생, 들끓음",
+      "사랑받는, 소중한",
+      "(외래종이) 침입하는, 침입종의",
+      "코팅, 얇은 막"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>struggle</b>",
+     "from": "#060",
+     "choices": [
+      "어려움을 겪다, 애쓰다",
+      "(외래종이) 침입하는, 침입종의",
+      "항균의, 세균을 막는",
+      "털실, 뜨개실"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "단어 쓰기",
+   "guide": "한국어 뜻에 맞는 영어 단어를 쓰세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "text",
+     "q": "수공예, 공예",
+     "hint": "c… (5글자)",
+     "from": "#058",
+     "answer": "craft"
+    },
+    {
+     "kind": "text",
+     "q": "털실, 뜨개실",
+     "hint": "y… (4글자)",
+     "from": "#058",
+     "answer": "yarn"
+    },
+    {
+     "kind": "text",
+     "q": "열정, 몹시 좋아하는 것",
+     "hint": "p… (7글자)",
+     "from": "#058",
+     "answer": "passion"
+    },
+    {
+     "kind": "text",
+     "q": "눈덩이처럼 불어나다",
+     "hint": "s… (8글자)",
+     "from": "#058",
+     "answer": "snowball"
+    },
+    {
+     "kind": "text",
+     "q": "(꽃의) 꿀, 화밀",
+     "hint": "n… (6글자)",
+     "from": "#059",
+     "answer": "nectar"
+    },
+    {
+     "kind": "text",
+     "q": "단점, 불리한 면",
+     "hint": "d… (8글자)",
+     "from": "#059",
+     "answer": "downside"
+    },
+    {
+     "kind": "text",
+     "q": "발견하다, 감지하다",
+     "hint": "d… (6글자)",
+     "from": "#059",
+     "answer": "detect"
+    },
+    {
+     "kind": "text",
+     "q": "가구, 세대",
+     "hint": "h… (9글자)",
+     "from": "#060",
+     "answer": "household"
+    },
+    {
+     "kind": "text",
+     "q": "(물로) 헹구다",
+     "hint": "r… (5글자)",
+     "from": "#060",
+     "answer": "rinse"
+    },
+    {
+     "kind": "text",
+     "q": "수입하다",
+     "hint": "i… (6글자)",
+     "from": "#060",
+     "answer": "import"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "빈칸 채우기",
+   "guide": "보기에서 알맞은 단어를 고르세요. (남는 단어 있음)",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "The department stores did not ___ the colourful materials she wanted.",
+     "from": "#058",
+     "choices": [
+      "flatten",
+      "fines",
+      "sap",
+      "stock",
+      "drops",
+      "pulp",
+      "unique",
+      "fibres"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "Ms Noll prefers natural ___ like wool because they are more breathable.",
+     "from": "#058",
+     "choices": [
+      "flatten",
+      "fines",
+      "sap",
+      "stock",
+      "drops",
+      "pulp",
+      "unique",
+      "fibres"
+     ],
+     "answer": 7
+    },
+    {
+     "kind": "choice",
+     "q": "The spotted lanternfly feeds on the sugary ___ of trees and grapevines.",
+     "from": "#059",
+     "choices": [
+      "flatten",
+      "fines",
+      "sap",
+      "stock",
+      "drops",
+      "pulp",
+      "unique",
+      "fibres"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "Beekeepers say they are enjoying a ___ moment.",
+     "from": "#059",
+     "choices": [
+      "flatten",
+      "fines",
+      "sap",
+      "stock",
+      "drops",
+      "pulp",
+      "unique",
+      "fibres"
+     ],
+     "answer": 6
+    },
+    {
+     "kind": "choice",
+     "q": "Now residents only need to rinse and ___ their cartons.",
+     "from": "#060",
+     "choices": [
+      "flatten",
+      "fines",
+      "sap",
+      "stock",
+      "drops",
+      "pulp",
+      "unique",
+      "fibres"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "Cartons contain high-quality wood ___, which can be made into toilet paper.",
+     "from": "#060",
+     "choices": [
+      "flatten",
+      "fines",
+      "sap",
+      "stock",
+      "drops",
+      "pulp",
+      "unique",
+      "fibres"
+     ],
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "문법 고르기",
+   "guide": "빈칸에 알맞은 것을 고르세요.",
+   "each": 3,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "She had the yarn ___ from Italy to Australia.",
+     "from": "#058",
+     "choices": [
+      "ship",
+      "shipping",
+      "shipped",
+      "to ship"
+     ],
+     "answer": 2,
+     "explain": "have + 목적어 + p.p.: 털실이 '배송되는' 것이므로 과거분사 shipped"
+    },
+    {
+     "kind": "choice",
+     "q": "She closed the shop ___ she could spend more time with her family.",
+     "from": "#058",
+     "choices": [
+      "because of",
+      "so that",
+      "in order to",
+      "so as to"
+     ],
+     "answer": 1,
+     "explain": "뒤에 주어+동사(she could)가 오므로 목적의 so that (~할 수 있도록)"
+    },
+    {
+     "kind": "choice",
+     "q": "A new kind of honey is being ___ in the northeastern U.S.",
+     "from": "#059",
+     "choices": [
+      "make",
+      "making",
+      "makes",
+      "made"
+     ],
+     "answer": 3,
+     "explain": "진행형 수동태 is being + p.p. → made"
+    },
+    {
+     "kind": "choice",
+     "q": "Its power to stop bacteria was as strong ___ that of manuka honey.",
+     "from": "#059",
+     "choices": [
+      "as",
+      "than",
+      "so",
+      "like"
+     ],
+     "answer": 0,
+     "explain": "as + 원급 + as (~만큼 …한)"
+    },
+    {
+     "kind": "choice",
+     "q": "Cartons mixed with ordinary paper may ___ by the city instead.",
+     "from": "#060",
+     "choices": [
+      "burn",
+      "be burned",
+      "burning",
+      "have burn"
+     ],
+     "answer": 1,
+     "explain": "조동사 + be + p.p. → may be burned (소각될 수도 있다)"
+    },
+    {
+     "kind": "choice",
+     "q": "Cartons contain wood pulp, ___ can be made into toilet paper.",
+     "from": "#060",
+     "choices": [
+      "that",
+      "what",
+      "which",
+      "who"
+     ],
+     "answer": 2,
+     "explain": "콤마 뒤 계속적 용법에는 that을 못 쓰고, 사물이므로 which"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "문법 바꿔 쓰기",
+   "guide": "빈칸에 들어갈 말을 쓰세요.",
+   "each": 4,
+   "items": [
+    {
+     "kind": "text",
+     "q": "<span class='sub'>have + 목적어 + p.p.로 바꾸기</span>She asked a company to deliver the fabric to her shop.<br>→ She ___ to her shop.",
+     "from": "#058",
+     "answer": "had the fabric delivered",
+     "accept": [
+      "had the fabric delivered"
+     ],
+     "explain": "원단이 '배달되는' 것 → had + the fabric + delivered"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>much + 비교급 + than으로 바꾸기</span>Today's supply is big. The future supply will be a lot smaller.<br>→ The future supply will be ___ today's supply.",
+     "from": "#059",
+     "answer": "much smaller than",
+     "accept": [
+      "much smaller than",
+      "far smaller than"
+     ],
+     "explain": "'훨씬 더 작은' → much + 비교급 + than"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>수동태로 바꾸기</span>People recycled only 14.1 percent of beverage cartons in 2024.<br>→ Only 14.1 percent of beverage cartons ___ in 2024.",
+     "from": "#060",
+     "answer": "were recycled",
+     "accept": [
+      "were recycled"
+     ],
+     "explain": "과거 수동태 were + p.p. (주어가 복수 cartons)"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "기사 내용 O / X",
+   "guide": "맞으면 O, 틀리면 X",
+   "each": 1,
+   "items": [
+    {
+     "kind": "ox",
+     "q": "Barbara Noll closed her craft shop for the last time on Boxing Day.",
+     "from": "#058",
+     "answer": "O",
+     "explain": "박싱데이에 마지막으로 문을 닫음"
+    },
+    {
+     "kind": "ox",
+     "q": "Ms Noll started her career as a fashion designer.",
+     "from": "#058",
+     "answer": "X",
+     "explain": "재봉틀 시연자로 시작"
+    },
+    {
+     "kind": "ox",
+     "q": "Ms Noll plans to stop working completely after closing the shop.",
+     "from": "#058",
+     "answer": "X",
+     "explain": "뜨개질·바느질 수업을 할 계획"
+    },
+    {
+     "kind": "ox",
+     "q": "The spotted lanternfly is native to China.",
+     "from": "#059",
+     "answer": "O",
+     "explain": "중국 원산의 침입종"
+    },
+    {
+     "kind": "ox",
+     "q": "Lanternfly honey is light in color and tastes like flowers.",
+     "from": "#059",
+     "answer": "X",
+     "explain": "짙은 색, 스모키한 맛"
+    },
+    {
+     "kind": "ox",
+     "q": "In tests, the honey stopped bacteria as well as or better than manuka honey.",
+     "from": "#059",
+     "answer": "O",
+     "explain": "마누카 꿀만큼 또는 더 강함"
+    },
+    {
+     "kind": "ox",
+     "q": "The new rule covers apartment complexes with 300 or more households.",
+     "from": "#060",
+     "answer": "O",
+     "explain": "300가구 이상 단지(+조건 갖춘 150가구 이상)"
+    },
+    {
+     "kind": "ox",
+     "q": "Residents must now rinse, dry and flatten their cartons.",
+     "from": "#060",
+     "answer": "X",
+     "explain": "이제 말릴 필요 없이 헹구고 펴기만"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "한국어 → 영어",
+   "guide": "힌트 표현을 넣어 영작하고, 모범 답과 비교해 스스로 채점하세요.",
+   "each": 5,
+   "items": [
+    {
+     "kind": "self",
+     "q": "나는 어제 내 컴퓨터를 수리받았다.",
+     "hint": "힌트: have + 목적어 + p.p. · repair",
+     "answer": "I had my computer repaired yesterday."
+    },
+    {
+     "kind": "self",
+     "q": "이 상자들은 매주 월요일에 수거된다.",
+     "hint": "힌트: 수동태 · collect",
+     "answer": "These boxes are collected every Monday."
+    }
+   ]
+  }
+ ]
+}
