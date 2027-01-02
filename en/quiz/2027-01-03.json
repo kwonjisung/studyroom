@@ -1,0 +1,527 @@
+{
+ "lang": "en",
+ "date": "2027-01-03",
+ "no": "T19",
+ "title": "영어 복습 테스트 T19",
+ "pass": 80,
+ "sections": [
+  {
+   "id": "A",
+   "title": "단어 뜻 고르기",
+   "guide": "영어 단어의 뜻을 고르세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "<b>urgent</b>",
+     "from": "#061",
+     "choices": [
+      "떼어 내다, 분리하다",
+      "회전하는, 도는",
+      "긴급한, 시급한",
+      "조립"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>detach</b>",
+     "from": "#061",
+     "choices": [
+      "생태계",
+      "떼어 내다, 분리하다",
+      "내성이 있는, 저항력 있는",
+      "회전하는, 도는"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>assembly</b>",
+     "from": "#061",
+     "choices": [
+      "조립",
+      "떼어 내다, 분리하다",
+      "회전하는, 도는",
+      "부, 재산"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>merchant</b>",
+     "from": "#062",
+     "choices": [
+      "상인, 무역상",
+      "긴급한, 시급한",
+      "초대받지 않은, 불청의",
+      "회전하는, 도는"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "<b>wealth</b>",
+     "from": "#062",
+     "choices": [
+      "상인, 무역상",
+      "내성이 있는, 저항력 있는",
+      "부, 재산",
+      "떼어 내다, 분리하다"
+     ],
+     "answer": 2
+    },
+    {
+     "kind": "choice",
+     "q": "<b>rotating</b>",
+     "from": "#062",
+     "choices": [
+      "긴급한, 시급한",
+      "부, 재산",
+      "떼어 내다, 분리하다",
+      "회전하는, 도는"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>uninvited</b>",
+     "from": "#063",
+     "choices": [
+      "조립",
+      "가끔의, 이따금씩의",
+      "부, 재산",
+      "초대받지 않은, 불청의"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>occasional</b>",
+     "from": "#063",
+     "choices": [
+      "떼어 내다, 분리하다",
+      "가끔의, 이따금씩의",
+      "상인, 무역상",
+      "초대받지 않은, 불청의"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "<b>resistant</b>",
+     "from": "#063",
+     "choices": [
+      "긴급한, 시급한",
+      "떼어 내다, 분리하다",
+      "가끔의, 이따금씩의",
+      "내성이 있는, 저항력 있는"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "<b>ecosystem</b>",
+     "from": "#063",
+     "choices": [
+      "내성이 있는, 저항력 있는",
+      "초대받지 않은, 불청의",
+      "가끔의, 이따금씩의",
+      "생태계"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "단어 쓰기",
+   "guide": "한국어 뜻에 맞는 영어 단어를 쓰세요.",
+   "each": 2,
+   "items": [
+    {
+     "kind": "text",
+     "q": "필수적인, 매우 중요한",
+     "hint": "v… (5글자)",
+     "from": "#061",
+     "answer": "vital"
+    },
+    {
+     "kind": "text",
+     "q": "과열되다",
+     "hint": "o… (8글자)",
+     "from": "#061",
+     "answer": "overheat"
+    },
+    {
+     "kind": "text",
+     "q": "예비의, 여분의",
+     "hint": "s… (5글자)",
+     "from": "#061",
+     "answer": "spare"
+    },
+    {
+     "kind": "text",
+     "q": "경험이 많은, 숙련된",
+     "hint": "e… (11글자)",
+     "from": "#061",
+     "answer": "experienced"
+    },
+    {
+     "kind": "text",
+     "q": "혼합물, 섞은 것",
+     "hint": "m… (7글자)",
+     "from": "#062",
+     "answer": "mixture"
+    },
+    {
+     "kind": "text",
+     "q": "재료, 성분",
+     "hint": "i… (10글자)",
+     "from": "#062",
+     "answer": "ingredient"
+    },
+    {
+     "kind": "text",
+     "q": "상징",
+     "hint": "s… (6글자)",
+     "from": "#062",
+     "answer": "symbol"
+    },
+    {
+     "kind": "text",
+     "q": "장식, 장식품",
+     "hint": "d… (10글자)",
+     "from": "#062",
+     "answer": "decoration"
+    },
+    {
+     "kind": "text",
+     "q": "생물, 동물",
+     "hint": "c… (8글자)",
+     "from": "#063",
+     "answer": "creature"
+    },
+    {
+     "kind": "text",
+     "q": "무해한, 해가 없는",
+     "hint": "h… (8글자)",
+     "from": "#063",
+     "answer": "harmless"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "빈칸 채우기",
+   "guide": "보기에서 알맞은 단어를 고르세요. (남는 단어 있음)",
+   "each": 2,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "After the pump failed, the station had only one working cooling ___.",
+     "from": "#061",
+     "choices": [
+      "jammed",
+      "observations",
+      "spares",
+      "exchange",
+      "loop",
+      "depend",
+      "ecosystems",
+      "customers"
+     ],
+     "answer": 4
+    },
+    {
+     "kind": "choice",
+     "q": "The astronauts could not remove a coolant line because a connector was ___.",
+     "from": "#061",
+     "choices": [
+      "jammed",
+      "observations",
+      "spares",
+      "exchange",
+      "loop",
+      "depend",
+      "ecosystems",
+      "customers"
+     ],
+     "answer": 0
+    },
+    {
+     "kind": "choice",
+     "q": "Before the New Year, people in Germany ___ small marzipan pigs with friends.",
+     "from": "#062",
+     "choices": [
+      "jammed",
+      "observations",
+      "spares",
+      "exchange",
+      "loop",
+      "depend",
+      "ecosystems",
+      "customers"
+     ],
+     "answer": 3
+    },
+    {
+     "kind": "choice",
+     "q": "Many ___ keep the pigs wrapped as decorations instead of eating them.",
+     "from": "#062",
+     "choices": [
+      "jammed",
+      "observations",
+      "spares",
+      "exchange",
+      "loop",
+      "depend",
+      "ecosystems",
+      "customers"
+     ],
+     "answer": 7
+    },
+    {
+     "kind": "choice",
+     "q": "The Never Home Alone project collected more than 23,700 ___.",
+     "from": "#063",
+     "choices": [
+      "jammed",
+      "observations",
+      "spares",
+      "exchange",
+      "loop",
+      "depend",
+      "ecosystems",
+      "customers"
+     ],
+     "answer": 1
+    },
+    {
+     "kind": "choice",
+     "q": "Some species ___ on warm indoor spaces and could not live outside.",
+     "from": "#063",
+     "choices": [
+      "jammed",
+      "observations",
+      "spares",
+      "exchange",
+      "loop",
+      "depend",
+      "ecosystems",
+      "customers"
+     ],
+     "answer": 5
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "문법 고르기",
+   "guide": "빈칸에 알맞은 것을 고르세요.",
+   "each": 3,
+   "items": [
+    {
+     "kind": "choice",
+     "q": "By December 29, the cooling system ___ out of service for eight days.",
+     "from": "#061",
+     "choices": [
+      "is",
+      "has been",
+      "had been",
+      "was being"
+     ],
+     "answer": 2,
+     "explain": "12월 29일이라는 과거 시점까지 이어진 상태 → 과거완료 had been"
+    },
+    {
+     "kind": "choice",
+     "q": "Kutryk, ___ is Canada's most experienced spacewalker, worked for hours.",
+     "from": "#061",
+     "choices": [
+      "that",
+      "who",
+      "which",
+      "what"
+     ],
+     "answer": 1,
+     "explain": "사람 + 쉼표 뒤 계속적 용법 → who (that은 쓸 수 없음)"
+    },
+    {
+     "kind": "choice",
+     "q": "The pigs' eyes are painted ___ chocolate paste.",
+     "from": "#062",
+     "choices": [
+      "with",
+      "by",
+      "at",
+      "from"
+     ],
+     "answer": 0,
+     "explain": "도구·재료는 with → be painted with (by는 행위자)"
+    },
+    {
+     "kind": "choice",
+     "q": "People give marzipan pigs to friends, ___ to bring good luck.",
+     "from": "#062",
+     "choices": [
+      "hope",
+      "hoped",
+      "to hoping",
+      "hoping"
+     ],
+     "answer": 3,
+     "explain": "'~을 바라며' 동시 동작 → 분사구문 hoping"
+    },
+    {
+     "kind": "choice",
+     "q": "About half of the bugs ___ harmless to people.",
+     "from": "#063",
+     "choices": [
+      "is",
+      "are",
+      "was",
+      "be"
+     ],
+     "answer": 1,
+     "explain": "half of + 복수 명사(the bugs) → 복수 동사 are"
+    },
+    {
+     "kind": "choice",
+     "q": "___ is almost impossible to remove all the bugs.",
+     "from": "#063",
+     "choices": [
+      "That",
+      "This",
+      "What",
+      "It"
+     ],
+     "answer": 3,
+     "explain": "가주어 It + is ~ + to부정사 (…하는 것은 ~하다)"
+    }
+   ]
+  },
+  {
+   "id": "E",
+   "title": "문법 바꿔 쓰기",
+   "guide": "빈칸에 들어갈 말을 쓰세요.",
+   "each": 4,
+   "items": [
+    {
+     "kind": "text",
+     "q": "<span class='sub'>과거완료로 바꾸기</span>The pump failed on December 22. Later, the astronauts replaced it.<br>→ The astronauts replaced the pump that ___ on December 22.",
+     "from": "#061",
+     "answer": "had failed",
+     "accept": [
+      "had failed"
+     ],
+     "explain": "교체보다 더 먼저 고장 남 → had + p.p."
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>수동태로 바꾸기</span>Medieval merchants carried the ingredients to Lübeck.<br>→ The ingredients ___ to Lübeck by medieval merchants.",
+     "from": "#062",
+     "answer": "were carried",
+     "accept": [
+      "were carried"
+     ],
+     "explain": "과거 + 복수 주어 → were + p.p., 행위자는 by"
+    },
+    {
+     "kind": "text",
+     "q": "<span class='sub'>가주어 it ~ to부정사로 바꾸기</span>To learn about our tiny neighbors is wiser.<br>→ ___ about our tiny neighbors.",
+     "from": "#063",
+     "answer": "It is wiser to learn",
+     "accept": [
+      "It is wiser to learn"
+     ],
+     "explain": "긴 to부정사 주어를 뒤로, 앞에 가주어 It"
+    }
+   ]
+  },
+  {
+   "id": "F",
+   "title": "기사 내용 O / X",
+   "guide": "맞으면 O, 틀리면 X",
+   "each": 1,
+   "items": [
+    {
+     "kind": "ox",
+     "q": "The ammonia pump broke down on Christmas Eve.",
+     "from": "#061",
+     "answer": "X",
+     "explain": "12월 22일에 고장 남"
+    },
+    {
+     "kind": "ox",
+     "q": "The old pump weighed about 780 pounds.",
+     "from": "#061",
+     "answer": "O",
+     "explain": "약 780파운드"
+    },
+    {
+     "kind": "ox",
+     "q": "Kutryk is now Canada's most experienced spacewalker.",
+     "from": "#061",
+     "answer": "O",
+     "explain": "캐나다 최다 경험 우주유영자"
+    },
+    {
+     "kind": "ox",
+     "q": "Lübeck, where many marzipan pigs come from, is in southern Germany.",
+     "from": "#062",
+     "answer": "X",
+     "explain": "남부가 아니라 북부 도시"
+    },
+    {
+     "kind": "ox",
+     "q": "Marzipan began in ancient Persia as both a treat and a medicine.",
+     "from": "#062",
+     "answer": "O",
+     "explain": "간식이자 약으로 시작"
+    },
+    {
+     "kind": "ox",
+     "q": "At Niederegger, every pig is made completely by machine.",
+     "from": "#062",
+     "answer": "X",
+     "explain": "작업자가 하나하나 손으로 마무리"
+    },
+    {
+     "kind": "ox",
+     "q": "About 60 percent of the indoor species are insects.",
+     "from": "#063",
+     "answer": "O",
+     "explain": "약 60%가 곤충"
+    },
+    {
+     "kind": "ox",
+     "q": "Scientists say spraying chemicals is the best way to remove all the bugs.",
+     "from": "#063",
+     "answer": "X",
+     "explain": "내성 벌레가 살아남아 자주 실패"
+    }
+   ]
+  },
+  {
+   "id": "G",
+   "title": "한국어 → 영어",
+   "guide": "힌트 표현을 넣어 영작하고, 모범 답과 비교해 스스로 채점하세요.",
+   "each": 5,
+   "items": [
+    {
+     "kind": "self",
+     "q": "회의 전에 나는 이미 보고서를 끝냈었다.",
+     "hint": "힌트: had + p.p. · finish the report",
+     "answer": "I had already finished the report before the meeting."
+    },
+    {
+     "kind": "self",
+     "q": "매일 영어를 공부하는 것은 중요하다.",
+     "hint": "힌트: It is ~ to · every day",
+     "answer": "It is important to study English every day."
+    }
+   ]
+  }
+ ]
+}

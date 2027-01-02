@@ -237,5 +237,18 @@
   ],
   "pdf": "tests/2026-12-31.pdf",
   "quiz": "tests/2026-12-31.quiz.json"
+ },
+ {
+  "date": "2027-01-03",
+  "no": "T19",
+  "range_start": "2026-12-31",
+  "range_end": "2027-01-02",
+  "covers": [
+   "061",
+   "062",
+   "063"
+  ],
+  "pdf": "tests/2027-01-03.pdf",
+  "quiz": "tests/2027-01-03.quiz.json"
  }
 ]
